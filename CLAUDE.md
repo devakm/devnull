@@ -8,3 +8,25 @@ Claude Code is a tool, not a co-author. **NEVER** add a `Co-Authored-By: Claude 
 trailer or a `Generated with Claude Code` line to any commit message or pull-request
 description. A `commit-msg` git hook strips these automatically as a backstop, but do
 not write them in the first place.
+
+## Status sources (read before writing about OOO Remastered progress)
+
+Do not guess what is done. Read the trackers the source projects generate (local, read-only here):
+
+| What | Machine-readable | Page |
+|------|------------------|------|
+| SpawnClone creatures (new creature forms) | `X:\dev\OblivionRemastered_SpawnClone\work\pub\creature-tracker.json` | `creature-tracker.html` beside it |
+| ItemClone armor/weapon sets | — | `X:\dev\OblivionRemastered_ItemClone\docs\item-tracker.html` |
+| MapClone zone validation | — | `X:\dev\OblivionRemastered_MapClone\docs\phase9-unify-tracker.md` |
+| Everything, one page | — | OOO Hub: `X:\dev\OblivionRemastered_OOO\program\dashboard.html` |
+
+Creature Tracker JSON (schema 1), per creature: `stage` (recon, design, build, in_game, accepted,
+parked), `readiness` (released, ready_for_release, in_progress, planning, parked), `in_release`,
+`ruling` / `ruling_date`, `flags`. Rules for public pages:
+
+- Describe a creature as in a release only when `in_release` is true. "accepted" or
+  "ready_for_release" means finished but not shipped yet: say "coming", not "available".
+- Use `public_blurb` for player-facing text, and only when `public` is true; every other field is
+  internal (branch names, hashes, verbatim rulings never go on the site).
+- Check `generated_at`. If it is older than the work you are describing, ask for a re-run
+  (`python tools/gen_creature_tracker.py` in SpawnClone) instead of trusting it.
