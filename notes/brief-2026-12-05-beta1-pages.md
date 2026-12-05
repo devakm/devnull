@@ -52,9 +52,8 @@ unless the user decides otherwise.
 **SpawnClone Creature Tracker JSON** (`generated_at` 2026-11-28T12:34:19): Snow Leopard, Tundra Wolf,
 Arctic Bear, Gargoyle, Hell Hound, Golems, Bog Ogre — all `stage: accepted`, `readiness: released`,
 `in_release: true`, `public: false` — wrong. User, 2026-12-05: *"The only creature still restricted is the one
-not finished yet (Seducer), The others should get the correct status."* The fix is `public = true` for the seven
-in SpawnClone `docs/creatures.toml`, then a tracker re-run (request below). Once done, the site may use their
-`public_blurb`. Seducer stays `public = false`: not in beta1, do not mention.
+not finished yet (Seducer), The others should get the correct status."* **Fixed 2026-12-05:** the tracker JSON (`generated_at`
+2026-12-05T10:09:26) has `public: true` for all seven, so the site may use their `public_blurb`. Seducer stays `public = false`: not in beta1, do not mention.
 
 **Creature screenshots:** `X:/dev/OblivionRemastered_SpawnClone/original/UE5_OOO_CreatureReference/`
 (user, 2026-12-05). Latest per creature: SnowLeopard v16 (attack, curious, leap), TundraWolf v16 (overhead,
@@ -128,8 +127,5 @@ creature status per the user (all but Seducer public); rename + redirect approve
 
 - **ItemClone:** regenerate `docs/item-tracker.html` + `item-tracker-assets/` at the beta1 build; report any
   beta1 set without an icon or screenshot; decode the Deluxe Shadowscale armor icons if they still differ.
-- **SpawnClone (a session there; its checkout is on `claude/seducer-neck-shoulders`):** on its own branch, set
-  `public = true` in `docs/creatures.toml` for Snow Leopard, Tundra Wolf, Arctic Bear, Gargoyle, Hell Hound,
-  Golems and Bog Ogre (Seducer stays false); run `python tools/gen_creature_tracker.py` and its tests; commit.
-  Re-run the tracker again after beta1 is tagged.
+- **SpawnClone:** `public` flags done 2026-12-05. Re-run the tracker after beta1 is tagged.
 - **OOO:** commit `release-highlights/beta1.md` and write `per-release/beta1.md` at the tag.
