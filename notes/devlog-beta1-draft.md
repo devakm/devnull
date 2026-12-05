@@ -14,15 +14,15 @@ Image paths are the source files (the user's in-game screenshots). They would ne
 
 ### Intro paragraph
 
-beta1 was released on [TODO: release date]. [TODO: one or two lines on what the move from alpha to
-beta means for players, as noted in the release highlights.] It gives seven groups of OOO creatures
+beta1 was released on [TODO: release date]. It gives seven groups of OOO creatures
 their own look in place of a borrowed vanilla creature: snow leopards, ice wolves, polar bears,
 gargoyles, Hell Hounds, ten kinds of golem and Bog Ogres. It adds the Heaven's Fury armor, the Ancient
 Mithril weapons, the Heaven's Fury Longsword, the Shadowscale armor and weapons (called Ancient
 Harbinger in alpha93), the Worn Iron, Durable Iron and Worn Dwemer armor and the seven Goblin Tribal
 Shields. Weapons keep their full detail up close, armor dropped on the ground shows its own set's
-model, the Path of Iron quest objects and OOO's 35 wall notices stay where they belong, and the OOO
-camps are fitted to the Remastered ground.
+model, the Path of Iron quest objects and OOO's 35 wall notices stay where they belong, and the work
+of fitting the OOO camps to the Remastered ground continues. RAX now stops NPCs woken by combat from
+fighting without their cuirass.
 
 ### Arc cards
 
@@ -35,14 +35,16 @@ camps are fitted to the Remastered ground.
 2. **Heaven's Fury and the Path of Iron** — anchor `a-b1-heavensfury` (points at milestone 2026-11-06)
    The Heaven's Fury armor, the nine Ancient Mithril weapons in the same style and the Heaven's Fury
    Longsword were built from 2026-11-05 to 2026-11-08. The quest objects of the Path of Iron
-   followed: the two swords stand in the altar, the six armor pieces stand on armor stands, and
-   Vena's grave slab matches its gravestone.
+   followed: the two swords stand upright in the altar, and Vena's grave slab matches her
+   gravestone.
 
 3. **Shadowscale** — anchor `a-b1-shadowscale` (points at milestone 2026-11-14)
    The set called Ancient Harbinger in alpha93 became Shadowscale: black armor and weapons with
-   blood-red glowing gems. The armor was completed in five days. The weapons took two weeks, most of
-   it on the glow in sunlight, see-through gaps in the warhammer and gems that changed shape at a
-   short distance.
+   blood-red glowing gems, with or without the Deluxe Edition patch. The name ties it to the
+   Shadowscales of the Dark Brotherhood, and a letter in the Cheydinhal Sanctuary starts a hidden
+   search for the set. The armor was completed in five days. The weapons took two weeks, most of it
+   on the glow in sunlight, see-through gaps in the warhammer and gems that changed shape at a short
+   distance.
 
 4. **Worn, durable and tribal** — anchor `a-b1-tiers` (points at milestone 2026-11-02)
    Worn Iron, Durable Iron and Worn Dwemer armor, which used the plain Iron and Dwarven armor in
@@ -60,8 +62,9 @@ camps are fitted to the Remastered ground.
    now stay on their walls, open in the reader, and carry an Imperial Notice header.
 
 7. **The camps** — anchor `a-b1-camps` (points at milestone 2026-11-15)
-   The Remastered ground does not follow the ground OOO shaped for its camps. The camps were fitted
-   to the Remastered ground, the campfires burn, and the grass and snow under the tents are gone.
+   The Remastered ground does not follow the ground OOO shaped for its camps. Camps were moved onto
+   the Remastered ground, the campfires burn, and at four camps the grass and snow under the tents
+   are gone. The work continues at Ice Dragon Clan Camp, where two tents still stand on steep ground.
 
 ### Milestones
 
@@ -185,13 +188,14 @@ and was replaced with a flat one. Both were confirmed in game on 2026-11-09.
 
 #### 2026-11-14 — Shadowscale armor  (id `a-b1-shadowscale`)
 
-In a Deluxe install the Ancient Harbinger armor used the Deluxe Edition Cataclysm models. It is now a
-darkened set of its own: near-black plate and leather with iron trim, and blood-red details. The
+In alpha93 the Ancient Harbinger armor used the Deluxe Edition Cataclysm models with the Deluxe
+patch, and the Obsidian armor without it. In both installs it is now a darkened set of its own:
+near-black plate and leather with iron trim, and blood-red details. The
 first build in game read grey in sunlight and brown in the red; the dark plate then looked like
 plastic, until every piece was given one shared set of black and trim materials. The helmet was
 fitted to Khajiit heads. The armor was approved in game on 2026-11-14.
 
-- Images: none found (no Shadowscale armor screenshot in `UE5_OOO_ArmorReference`)
+- Images: none
 - Icons: `Shadowscale_Cuirass.png`, `Shadowscale_Helmet.png`, `Shadowscale_Shield.png` (Deluxe variants: `*_DE.png`)
 - New Stuff: `#Shadowscale`
 
@@ -200,37 +204,75 @@ fitted to Khajiit heads. The armor was approved in game on 2026-11-14.
 An OOO campfire showed only logs in the remaster. A vanilla campfire with flames, smoke and light
 was added at Smoke Hole, Strid River, West Kvatch, Ice Dragon Clan Camp and Arctic Wolves' Clan Camp,
 and the fires at Smoke Hole, Ice Dragon Clan and Arctic Wolves' Clan were confirmed in game on
-2026-11-15. OOO dug a flat pad into the ground at Strid River, and the Remastered ground sits up to
+2026-11-15. The Strid River fire also burns in game. OOO dug a flat pad into the ground at Strid River, and the Remastered ground sits up to
 58 units above it, with a border wall across the camp; the camp was moved clear of the wall onto the
 Remastered ground, and the grass under its bedrolls removed. The same day, Strid River and the West
 Kvatch camp, moved again on 2026-11-12, were confirmed in game, with the rangers asleep
 flat on their bedrolls.
 
-- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-places-OOO-StridRiverCamp-night.png` (already on New Stuff as `images/quests/OBR-places-OOO-StridRiverCamp-night.jpg`)
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-places-OOO-StridRiverCamp-night.png` (the fire at night; already on New Stuff as `images/quests/OBR-places-OOO-StridRiverCamp-night.jpg`. The file on disk is spelled `StridRiverCamp`, not `StridRuverCamp`)
 - Icons: none
 - New Stuff: `#camps`
 
 #### 2026-11-17 — Ancient Harbinger becomes Shadowscale
 
 The set was renamed Shadowscale, with the same items, on 2026-11-16, and the new names were confirmed
-in game. The weapons' glow color, a dark blood red, was confirmed the same day. On 2026-11-17 the
-grips, the bowstring and the scabbards were confirmed free of stray glow.
+in game. The Shadowscales are the Argonian members of the Dark Brotherhood, and the new name ties the
+set to them for the hidden search that Ocheeva's letter starts (2026-11-22). The weapons' glow color,
+a dark blood red, was confirmed the same day. On 2026-11-17 the grips, the bowstring and the
+scabbards were confirmed free of stray glow.
 
 - Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-OOO-item-Shadowscale-Shortsword-v74-sunlight-profile-sheathed-near.png`
 - Icons: `Shadowscale_Longsword.png`, `Shadowscale_Shortsword.png`
+- New Stuff: `#Shadowscale`
+
+#### 2026-11-19 — RAX: NPCs no longer lose their cuirass
+
+An NPC asleep in a one-piece outfit and woken by combat, for example OOO's Bosmer rangers, put on
+greaves, gauntlets and boots but no cuirass, and fought bare-chested until their sleep package ended,
+although their inventory showed the cuirass equipped. The game started loading the cuirass, then
+cancelled the load when it took the outfit off; RAX now sends the cancelled equip again. The fix was
+confirmed in game on 2026-11-18 and turned on by default on 2026-11-19. The same day the RAX debug
+settings moved to the options folder, so the default install has every fix on and every debug log
+off, and two new debug logs were added for testers: one for what nearby NPCs equip and wear, one for
+the game's map-streaming list.
+
+- Images: none
+- Icons: none
+- New Stuff: none (the changelog and the README cover RAX)
+
+#### 2026-11-22 — The Imperial Notice header
+
+The remaster had given OOO's posted notices the Black Horse Courier front page. These notices are
+posted by the local count or countess, and in classic OOO they carried an Imperial Notice header with
+the Imperial dragon seal. The Remastered paper and text columns were kept and the masthead replaced
+with the Imperial dragon and "Imperial Notice" lettering. The new header was confirmed in game on
+2026-11-22.
+
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-item-OOO-Notices-Bravil-lamp-near.png` (before: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-item-OOO-Notices-Cheydinhal-gate-close.png` shows the old Black Horse Courier masthead)
+- Icons: none
+- New Stuff: `#notices`
+
+#### 2026-11-22 — Ocheeva's letter
+
+An "Old Letter to Teinaava and Scar-Tail" now lies on the table in Ocheeva's quarters in the
+Cheydinhal Sanctuary. With the Shadowscale name, it starts a hidden quest with no journal entry: to
+find the Shadowscale armor and weapons in the game. Each Shadowscale, an Argonian member of the
+Dark Brotherhood, carries a Shadowscale Dagger, and the rest of the set must be found as random loot
+in rare containers. The letter was confirmed in game on 2026-11-22.
+
+- Images: none
+- Icons: `Shadowscale_Dagger.png`
 - New Stuff: `#Shadowscale`
 
 #### 2026-11-24 — The wall notices  (id `a-b1-notices`)
 
 OOO's posted notices fell to the ground, because OOO bound them to the form of a loose item, and the
 form decides the physics. They now use a fixed notice form: they stay on the wall, open in the
-reader, and cannot be taken. The remaster had given them the Black Horse Courier front page; in
-classic OOO they carried an Imperial Notice header, so they now have an Imperial dragon and
-"Imperial Notice" lettering, confirmed in game on 2026-11-22. Each notice was then fitted to its
-Remastered wall, post, pillar or tree, and by 2026-11-24 the 32 notices a player can see were
-confirmed in game; the 3 Anvil notices that appear only during a quest were closed without a visit.
+reader, and cannot be taken. Each notice was then fitted to its Remastered wall, post, pillar or
+tree. By 2026-11-24 all 35 notices were verified in game.
 
-- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-item-OOO-Notices-Bravil-lamp-near.png`, `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-item-OOO-Notices-Skingrad-HollowayTree-near.png` (avoid `OBR-item-OOO-Notices-Cheydinhal-gate-close.png`: it shows the old Black Horse Courier masthead)
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-item-OOO-Notices-Skingrad-HollowayTree-near.png`, `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-item-OOO-Notices-WhiteStallion-near.png`
 - Icons: none
 - New Stuff: `#notices`
 
@@ -270,16 +312,39 @@ Dawn.
 - Icons: `HeavensFuryLongsword_WeapHeavensFuryLongsword.png`, `Obsidian_Longsword.png`
 - New Stuff: `#HeavensFuryLongsword`, `#Ayleid`, `#Obsidian`, `#LightOfDawn`
 
-#### 2026-11-29 — Path of Iron: the armor stands and the grave
+#### 2026-11-29 — Path of Iron: Vena's grave
 
-OOO places the six Heaven's Fury armor pieces in six dungeons, and like the swords they fell as loose
-items. They now stand on armor stands made from the vanilla Knights of the Nine stands, confirmed in
-game on 2026-11-29. The same day, a dead bush that grew out of the middle of Vena's grave slab was
-removed, along with the grass around the slab, and this was confirmed in game.
+A dead bush grew out of the middle of Vena's grave slab, and grass grew through it. The bush was
+removed, and the grass is cleared along the outline of the slab. This was confirmed in game on
+2026-11-29.
 
-- Images: none found for the armor stands; grave: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-OOO-quest-PathofIron-MelusGrave-v2-night.png`
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-OOO-quest-PathofIron-MelusGrave-v2-night.png`
 - Icons: none
 - New Stuff: `#path-of-iron`
+
+#### 2026-12-01 — Light of Dawn and the Ayleid pommel stones
+
+The fully tainted Light of Dawn looked shiny in sunlight where it should look tarnished and dull, and
+the restored stages leaned orange. Every stage now uses a metal material with a tarnish that fades as
+the sword is restored; when this made the restored blade look almost black, the blade was kept as
+dark as the tainted stages so the flame etching keeps its contrast. The Ayleid pommel stones did not keep
+one consistent shape and bled into the metal around them, and the longsword's etching bled into the
+plain blade; the pommel stones now follow one shape and the etching keeps clean lines. Both were approved in
+game on 2026-12-01.
+
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-item-OOO-LightOfDawn-FullyTainted-23-dropped.png`, `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-item-OOO-LightOfDawn-FullyRestored-23-sheathed.png` (no screenshot of the 2026-12-01 builds was found; the latest Ayleid shots are `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-item-OOO-AyleidWeapons-v39-BattleAxe-interior-light-near.png` and the v38 Claymore)
+- Icons: `Ayleid_LongSword.png`, `Ayleid_Claymore.png` (already on the site under `images/item-tracker-assets/`)
+- New Stuff: `#LightOfDawn`, `#Ayleid`
+
+#### 2026-12-02 — The back of the Ancestral shield
+
+On the back of the Ancestral shield the straps and the filigree trim were painted blue. The straps
+and the trim now keep their own color, and the band strokes of the vanilla shield are laid over in
+the trim tone. This was approved in game on 2026-12-02.
+
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ArmorReference\OBR-OOO-item-Ancestral-Armor_M-v13-profile-shield.png` (latest shield shot found; it predates this fix)
+- Icons: `Ancestral_Shield.png`
+- New Stuff: `#Ancestral`
 
 #### 2026-12-03 — Arctic Wolves' Clan Camp
 
@@ -287,9 +352,10 @@ Snow and grass grew through the tents and bedrolls at Arctic Wolves' Clan Camp, 
 bedroll. The snow under the camp now melts to the frozen dirt beneath it, with a gradual edge, the
 grass is cleared, and the rocks are gone. The earlier edits had landed about 4,000 units from the
 camp, because they used coordinates from an old copy of the OOO plugin. The camp was confirmed in
-game on 2026-12-03.
+game on 2026-12-03. Work on the camps continues: at Ice Dragon Clan Camp two tents still stand on
+steep ground, and a move is planned.
 
-- Images: none found
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-places-OOO-ArcticWolvesCamp-day.png`
 - Icons: none
 - New Stuff: `#camps`
 
@@ -300,16 +366,17 @@ game on 2026-12-04. The same day the Ancestral gauntlets were approved in game: 
 their silver trim, with white specks and broken trim between the finger plates, and the trim now
 follows the hand-made silver masks of the set.
 
-- Images: none found for Smoke Hole or the gauntlets; set shot: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ArmorReference\OBR-OOO-item-Ancestral-Armor_M-v14-sunlight.png`
+- Images: set shot: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ArmorReference\OBR-OOO-item-Ancestral-Armor_M-v14-sunlight.png`
 - Icons: `Ancestral_Gauntlets.png`
 - New Stuff: `#camps`, `#Ancestral`
 
 #### 2026-12-05 — Armor on the ground
 
 Armor dropped on the ground showed the vanilla armor it was cloned from, for example vanilla Amelion
-for Ancestral, because each armor form still named the vanilla ground model. The forms of 32 armor sets
-were pointed at their own ground, shield and helmet models on 2026-12-04, and Shadowscale and the Gray
-Fox bracer, the last two, on 2026-12-05. They were confirmed in game on 2026-12-05.
+for Ancestral, because each armor form still named the vanilla ground model. On 2026-12-04 the forms
+of all 35 armor sets, the 3 Ancestral sets among them, were pointed at their own ground, shield and
+helmet models. On 2026-12-05 Shadowscale got its own five ground models, and the Gray Fox bracer was
+pointed at its own. They were confirmed in game on 2026-12-05.
 
 - Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_WeaponReferences\OBR-OOO-item-Shadowscale-Longsword-v74-sunlight-GND.png`, `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ArmorReference\OBR-OOO-item-WornDwemer_M-v1-GND-shadows-near.png`
 - Icons: none
@@ -334,54 +401,7 @@ steps until only a small clip at the cheek remained. This was confirmed in game 
 
 ## Open questions for the user
 
-1. **Release date and the "beta" line.** beta1 is not tagged; the intro and the last milestone have
-   `[TODO]` placeholders, and the release highlights still carry the author note on what "beta"
-   means for players.
-2. **Wall notices: 35 or 32 checked.** The release highlights say "All 35 were checked in game".
-   ItemClone (`docs/wall-notices-method.md`, backlog) says 32 were verified in game and the 3 Anvil
-   "Solved" notices were closed by the user without an in-game check. The draft follows ItemClone.
-3. **Imperial Notice art.** The new notice header (Imperial dragon, "Imperial Notice") is in the
-   notices pak and was confirmed in game on 2026-11-22, but the release highlights do not mention
-   it. Keep it in the devlog (and add it to the highlights), or drop it?
-4. **Ground models: 32 or 35 sets.** The highlights say 32 armor sets. ItemClone says the forms of 35
-   sets named the vanilla ground model: the Ancestral family (3 sets) was fixed on its own branch and
-   the "other 32 sets" on 2026-12-04. Should the count be 35?
-5. **Shadowscale without the Deluxe patch.** The highlights say Shadowscale has its own look "with or
-   without the Deluxe Edition patch". The ItemClone backlog (2026-11-09) says standard installs keep
-   the Obsidian look from 2026-10-21. No source read settles which is true for beta1, so the
-   2026-11-14 milestone describes only the Deluxe side.
-6. **Ancient Mithril dragon eyes.** The highlights name the mace, war axe and warhammer. ItemClone
-   commit of 2026-11-07 (v5) adds dragon eyes to the battle axe as well. The draft says four weapons.
-7. **Grave Ground Cave rock.** The highlights list the rock moved from the Grave Ground Cave entrance
-   as beta1 work, but that fix was confirmed in game on 2026-05-21 and shipped in alpha91
-   (`overview.html`, alpha91 devlog). Left out of the draft. Is there newer Grave Ground work?
-8. **Strid River fire.** The fire was added at Strid River on 2026-11-10, but no source records an
-   in-game check of that fire (Smoke Hole, Ice Dragon Clan, Arctic Wolves' Clan and West Kvatch fires
-   are confirmed on 2026-11-15). The draft does not claim it.
-9. **Floating sleepers.** The MapClone camp handoff notes one ranger floating above a bedroll at Strid
-   River and two at West Kvatch (work stopped until the build can change the ground height), while
-   the same file says the West Kvatch rangers sleep flat. Not in the highlights' known quirks. Should
-   it be a quirk?
-10. **RAX torso fix and debug options.** The highlights have a RAX section (torso fix on by default;
-    debug settings moved to the options folder). It was outside the listed sources, so no milestone
-    was drafted. OOO commits date the README and options change to 2026-11-19. Add a milestone?
-11. **Light of Dawn and Ayleid polish (2026-12-01).** ItemClone approved Light of Dawn v27 (tainted
-    stage less shiny, color less orange) and Ayleid v43 (hilt gem masks) in game on 2026-12-01, and
-    the Ancestral shield back on 2026-12-02. None is in the highlights. Include?
-12. **Ocheeva's letter.** MapClone added a Shadowscale letter from Ocheeva to the Cheydinhal Sanctuary
-    (confirmed in game 2026-11-22). Not in the highlights. Include?
-13. **Blood Golem and Greater Hell Hound names.** The highlights say Blood Golems now show as Blood
-    Golem (they showed as Flesh Golem) and Greater Hell Hounds now show their name. No source read
-    gives a date for these record changes, so they are only in the intro scope, not a milestone.
-14. **Why the rename to Shadowscale.** Sources give the date (2026-11-16) and that the items are the
-    same, not the reason. A reason would help the 2026-11-17 milestone.
-15. **Creature tracker status.** `creature-tracker.json` (generated 2026-12-05) marks all seven
-    creature groups `in_release: true`, `readiness: released`, although beta1 is not released yet.
-    The draft treats them as beta1 content only.
-16. **Missing screenshots.** No in-game screenshot was found for: Shadowscale armor, Ancient Mithril
-    weapons (other than the Heaven's Fury Claymore), the Path of Iron armor stands, the full-detail
-    weapon builds, Smoke Hole, Arctic Wolves' Clan Camp, Ice Dragon Clan Camp, and the Ancestral
-    gauntlet trim.
+- Release date: still `[TODO]` (intro and last milestone). The "what beta means" line is left out (user, 2026-12-05).
 
 ## Sources read
 
@@ -404,7 +424,7 @@ steps until only a small clip at the cheek remained. This was confirmed in game 
   `docs\creatures.toml` was not read directly; its rulings and dates came through the tracker JSON.
 - **Camps:** MapClone `docs\phase9-camps-handoff-2026-11-08.md` (status table to 2026-11-15),
   `docs\phase9-exterior-camps.md`, `docs\camps-ground-paint-tracker.md` (2026-12-02 to 2026-12-05),
-  `docs\phase9-exterior-foliage-workflow.md` (Grave Ground), MapClone git log since 2026-10-31
+  `docs\ooo-notes.md` (Ocheeva's letter), MapClone git log since 2026-10-31
   (136 commits, first 2026-11-08 camps audit, last 2026-12-05 Ice Dragon relocation plot). OOO git log
   since 2026-10-31 (19 commits; no camp or creature-name commits).
 - **Screenshots and icons:** directory listings of ItemClone `original\UE5_OOO_ArmorReference\`,
@@ -414,4 +434,8 @@ steps until only a small clip at the cheek remained. This was confirmed in game 
   of Iron objects, Worn Dwemer, Goblin shields before approval, the full-detail sweep, the ground
   models or the Elven fix; those milestones rest on commit messages and `backlog.md`. No SpawnClone
   handoff covers the final Snow Leopard, Tundra Wolf and Arctic Bear rounds or the Bog Ogres; those
-  rest on commit messages and the tracker JSON. RAX sources were not read.
+  rest on commit messages and the tracker JSON.
+- **RAX:** the RAX section of the release highlights; `X:\dev\RAX` git log (torso fix verified in game
+  2026-11-18, on by default 2026-11-19); OOO commits of 2026-11-19 (debug settings to the options folder).
+- **User rulings of 2026-12-05** (relayed): Shadowscale with or without Deluxe, 35 ground-model sets,
+  35 notices verified, Strid River fire works, Path of Iron scope, reason for the Shadowscale rename.
