@@ -105,6 +105,8 @@ alpha versions now each have a unique look inspired by classic OOO.""*
   Ancient Mithril into Items; Ancient Gargoyle into Creatures. Update links to `#other-new-content` (the intro
   paragraph, overview, devlog cards).
 - Intro sentence replaced with the user's wording above.
+- Not a changelog (user, 2026-12-05: *"The New Stuff page is not a devlog entry"*): say what the content is and
+  where to find it. Path of Iron text is the user's own (start at the grave near Brindle Home; UESP link for spoilers).
 - File name (approved 2026-12-05): new `new-stuff.html`; `new-Items.html` becomes a small redirect that keeps
   the `#anchor`, so the devlog and outside links keep working. Site links change to `new-stuff.html`.
 
