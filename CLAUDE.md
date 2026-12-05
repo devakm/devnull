@@ -19,6 +19,12 @@ Do not guess what is done. Read the trackers the source projects generate (local
 | ItemClone armor/weapon sets | — | `X:\dev\OblivionRemastered_ItemClone\docs\item-tracker.html` |
 | MapClone zone validation | — | `X:\dev\OblivionRemastered_MapClone\docs\phase9-unify-tracker.md` |
 | Everything, one page | — | OOO Hub: `X:\dev\OblivionRemastered_OOO\program\dashboard.html` |
+| New in OOORF vs classic OOO 1.3.8 | `X:\dev\OblivionRemastered_OOO\work\_inv_classic\<file>.records\*.json` | — |
+
+"New in OOORF" (badge, credit wording) is checked here, not asked: match the record's FormID index
+(then EditorID) against the classic inventories. In classic = "…with inspiration from classic OOO artists.";
+not in classic = new in OOORF. (User, 2026-12-05: "this is something you can check yourself by comparing to
+the classic OOO ESM 1.38".)
 
 Creature Tracker JSON (schema 1), per creature: `stage` (recon, design, build, in_game, accepted,
 parked), `readiness` (released, ready_for_release, in_progress, planning, parked), `in_release`,

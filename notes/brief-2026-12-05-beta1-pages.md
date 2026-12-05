@@ -7,8 +7,7 @@ Update this brief when the tag and `docs/per-release/beta1.md` exist.
 
 - `X:/dev/OblivionRemastered_OOO/docs/release-highlights/beta1.md` — **untracked in OOO** (not committed), so
   it can still change. Re-read it before building any page.
-- It opens with an author TODO: *what "beta" means for players*. The home page and changelog intro wait on
-  that text. Do not write it for the author.
+- It opens with an author TODO note (*what "beta" means for players*). The site leaves it out.
 - Status sources (devnull `CLAUDE.md`): SpawnClone Creature Tracker JSON, ItemClone `docs/item-tracker.html`.
 
 ## What beta1 adds (from the highlights)
@@ -30,9 +29,10 @@ Update this brief when the tag and `docs/per-release/beta1.md` exist.
 4. **overview.html** — New-in-OOORF list: rename Ancient Harbinger → **Shadowscale**; known issues gain the
    Blood Golem vapour, untested Gargoyle corpse eyes, Ice Dragon Clan tents, and the old-save camp positions.
    Gallery stays alphabetical by in-game name.
-5. **new-Items.html** — re-sync from the ItemClone tracker (rules below); new/changed cards:
-   Heaven's Fury, Heaven's Fury Longsword, Ancient Mithril, Worn Iron, Durable Iron, Worn Dwemer,
-   Shadowscale, Goblin Tribal Shields. Update the h1 and "N sets · N items" line from the result.
+5. **New Items → New Stuff** (user ruling 2026-12-05, see "New Stuff page" below) — re-sync the item cards
+   from the ItemClone tracker (rules below); new/changed cards: Heaven's Fury, Heaven's Fury Longsword, Ancient
+   Mithril, Worn Iron, Durable Iron, Worn Dwemer, Shadowscale, Goblin Tribal Shields. Update the h1 and the
+   "N sets · N items" line from the result.
 6. **devlog.html** — beta1 section via the usual draft gate (`notes/devlog-beta1-draft.md`) → user review → build.
 7. **spawn-danger** — add beta1 data with `scripts/add_spawn_danger_release.py` if RAX produces it.
 
@@ -51,37 +51,74 @@ unless the user decides otherwise.
 
 **SpawnClone Creature Tracker JSON** (`generated_at` 2026-11-28T12:34:19): Snow Leopard, Tundra Wolf,
 Arctic Bear, Gargoyle, Hell Hound, Golems, Bog Ogre — all `stage: accepted`, `readiness: released`,
-`in_release: true`, but **`public: false`** for all seven. Under devnull `CLAUDE.md`, `public_blurb` may be used
-only when `public` is true, so the site cannot use the blurbs yet. The beta1 highlights carry the same text.
-Seducer is `design` / `planning`: not in beta1, do not mention.
+`in_release: true`, `public: false`. Creature text on the site comes from the beta1 release highlights (public
+release notes), not from the tracker's `public_blurb`. Seducer is `design` / `planning`: not in beta1, do not
+mention.
+
+**Creature screenshots:** `X:/dev/OblivionRemastered_SpawnClone/original/UE5_OOO_CreatureReference/`
+(user, 2026-12-05). Latest per creature: SnowLeopard v16 (attack, curious, leap), TundraWolf v16 (overhead,
+suspicious), ArcticBear v9 (charge), Gargoyle v16 (attack, dead, lunge), Hellhound v16 (attack, face; also
+`Hellhound.mp4`), GolemBlood v11 and GolemWater v9 (attack, dead), GolemEbony/Glass/Magma/Mud v1,
+GolemGold/Iron/Mithril/Silver v3. **No Bog Ogre screenshot** — placeholder until one exists. Leave out
+`Seducer-concept.jpg` and the three `OBR-creature-*.jpg` (vanilla creatures, not beta1).
+
+## Classic OOO check (done 2026-12-05)
+
+Compared the beta1 set records with classic OOO 1.3.8 (`X:/dev/OblivionRemastered_OOO/work/_inv_classic/`),
+by FormID index:
+
+| Set | In classic 1.3.8? | Credit |
+|---|---|---|
+| Heaven's Fury armor (004C84–8A), Longsword (007AE7), Claymore (007AE6) | yes, same names | "…with inspiration from classic OOO artists." |
+| Worn Iron (001C4F–54) | yes, same names | inspiration |
+| Worn Dwemer (`DwarvenBootsUsed` …, 0011EB–001213) | yes, same names | inspiration |
+| Goblin Tribal Shields (038E02–08: Bloody Hand, Rock Biter, Skull Breaker, White Skin, Three Feather, Sharp Tooth, Dust Eater) | yes, same names | inspiration |
+| Durable Iron (00DE28–2D) | no | new in OOORF (already listed) |
+| Shadowscale (00DE56–5B, 00DE67–6F) | no | new in OOORF (already listed as Ancient Harbinger) |
+| Ancient Mithril (00DE71–79) | no | new in OOORF (already listed) |
+
+Result: the new-in-OOORF list is unchanged since alpha93 except the name Ancient Harbinger → Shadowscale
+(matches the user's statement).
+
+## New Stuff page (user ruling 2026-12-05)
+
+User, verbatim: *"Rename New Items to New Stuff and add navigation or expandable sections for Items, Creatures,
+Dungeons and Quests. The old Other Stuff section can go away. Change "Items that used to look like ordinary
+vanilla gear now each have a unique look." to "Many items that looked like ordinary vanilla gear in the early
+alpha versions now each have a unique look inspired by classic OOO.""*
+
+- Title, h1 and nav label on every OBR page: **New Stuff**.
+- Four sections, each reachable from a section nav at the top: **Items** (the set gallery + set cards),
+  **Creatures** (the seven beta1 groups + Ancient Gargoyle), **Dungeons** (camps fitted to the Remastered ground;
+  Grave Ground Cave entrance), **Quests** (Path of Iron altar, stands and grave slab; the 35 wall notices).
+- The "Other new content" section goes. Its cards move: Durable Iron, Shadowscale (was Ancient Harbinger) and
+  Ancient Mithril into Items; Ancient Gargoyle into Creatures. Update links to `#other-new-content` (the intro
+  paragraph, overview, devlog cards).
+- Intro sentence replaced with the user's wording above.
+- File name: default is a new `new-stuff.html`, with `new-Items.html` left as a small redirect that keeps the
+  `#anchor`, so the devlog and outside links keep working. Change if the user prefers to keep the old file name.
 
 ## Re-sync rules to re-apply on New Items (from earlier releases)
 
 - In-game names only in visible text; set IDs only in the small "(<SetId> set based on <base>)" tag, anchors,
   and file names. Never "Royal" (Ancient Mithril) and, from beta1, never "Ancient Harbinger" or "Harbinger" in
   visible text (Shadowscale). Keep the set ID in the anchor if the tracker keeps it.
-- One `<p class="credit">` per card. Heaven's Fury, Shadowscale, Ancient Mithril, Goblin Tribal Shields,
-  Worn/Durable Iron, Worn Dwemer: credit wording and "New in OOORF" badge per set — see Q2.
+- One `<p class="credit">` per card, wording per the classic OOO check above; "New in OOORF" badge on Durable
+  Iron, Shadowscale and Ancient Mithril only.
 - Full-body screenshot per set (latest `-shadows`, else `-sunlight`/`-front`), never cuirass close-ups.
 - Drop Light of Dawn FlameTest/NoFlame rows; keep devnull's cropped steel cuirass icons; strip pipeline notes
   and the tracker's trailing `</div></body></html>`; keep the possessive set-name fixes.
 
 ## Open questions for the user
 
-1. **"Beta" text.** The author TODO in beta1.md: will you write it there, or give it here?
-2. **Credits and badges for the new sets.** Which of Heaven's Fury, Shadowscale, Goblin Tribal Shields,
-   Worn Iron, Worn Dwemer are new in OOORF (badge + "New armor set created by devakm.") and which existed in
-   classic OOO ("…with inspiration from classic OOO artists.")? Durable Iron, Ancient Mithril and Shadowscale
-   (as Ancient Harbinger) are already listed as new in OOORF.
-3. **Creatures on the site.** New Items has had only the Ancient Gargoyle card. Do the seven creature groups go
-   on New Items (a creature section), on overview only, or on a new page? Screenshots: SpawnClone `work/pub`
-   holds no creature images; where are the in-game shots (`original/UE5_OOO_Enemies/` in ItemClone has had them)?
-4. **Creature `public` flag.** Set `public: true` in SpawnClone for the seven (a SpawnClone session), or write
-   creature text on the site from the beta1 highlights alone?
+None open. Settled 2026-12-05: the beta1.md TODO line is left out (the site says "beta1" with no added
+explanation unless the release notes get one); credits from the classic OOO check; New Stuff layout as ruled;
+creature text from the release highlights.
 
 ## Requests to other projects (send when the user approves)
 
 - **ItemClone:** regenerate `docs/item-tracker.html` + `item-tracker-assets/` at the beta1 build; report any
   beta1 set without an icon or screenshot; decode the Deluxe Shadowscale armor icons if they still differ.
-- **SpawnClone:** re-run `python tools/gen_creature_tracker.py` after beta1 is tagged; set `public` per Q4.
+- **SpawnClone:** re-run `python tools/gen_creature_tracker.py` after beta1 is tagged; a Bog Ogre screenshot
+  is needed for the Creatures section.
 - **OOO:** commit `release-highlights/beta1.md` and write `per-release/beta1.md` at the tag.
