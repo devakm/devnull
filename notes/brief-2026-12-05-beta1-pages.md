@@ -27,7 +27,9 @@ Update this brief when the tag and `docs/per-release/beta1.md` exist.
    "Known quirks" lists.
 3. **install.html** — only if the beta1 per-release notes change files, patches or requirements. Unknown until tag.
 4. **overview.html** — New-in-OOORF list: rename Ancient Harbinger → **Shadowscale**; known issues gain the
-   Blood Golem vapour, untested Gargoyle corpse eyes, Ice Dragon Clan tents, and the old-save camp positions.
+   Blood Golem vapour, Ice Dragon Clan tents, and the old-save camp positions.
+   **Never publish** the beta1.md quirk "Whether a Gargoyle's eyes turn to stone on a corpse loaded from a save
+   has not been tested." (user, 2026-12-05: "I already told you to remove this claim") — on any page.
    Gallery stays alphabetical by in-game name.
 5. **New Items → New Stuff** (user ruling 2026-12-05, see "New Stuff page" below) — re-sync the item cards
    from the ItemClone tracker (rules below); new/changed cards: Heaven's Fury, Heaven's Fury Longsword, Ancient
