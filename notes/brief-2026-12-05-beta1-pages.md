@@ -51,16 +51,24 @@ unless the user decides otherwise.
 
 **SpawnClone Creature Tracker JSON** (`generated_at` 2026-11-28T12:34:19): Snow Leopard, Tundra Wolf,
 Arctic Bear, Gargoyle, Hell Hound, Golems, Bog Ogre — all `stage: accepted`, `readiness: released`,
-`in_release: true`, `public: false`. Creature text on the site comes from the beta1 release highlights (public
-release notes), not from the tracker's `public_blurb`. Seducer is `design` / `planning`: not in beta1, do not
-mention.
+`in_release: true`, `public: false` — wrong. User, 2026-12-05: *"The only creature still restricted is the one
+not finished yet (Seducer), The others should get the correct status."* The fix is `public = true` for the seven
+in SpawnClone `docs/creatures.toml`, then a tracker re-run (request below). Once done, the site may use their
+`public_blurb`. Seducer stays `public = false`: not in beta1, do not mention.
 
 **Creature screenshots:** `X:/dev/OblivionRemastered_SpawnClone/original/UE5_OOO_CreatureReference/`
 (user, 2026-12-05). Latest per creature: SnowLeopard v16 (attack, curious, leap), TundraWolf v16 (overhead,
 suspicious), ArcticBear v9 (charge), Gargoyle v16 (attack, dead, lunge), Hellhound v16 (attack, face; also
 `Hellhound.mp4`), GolemBlood v11 and GolemWater v9 (attack, dead), GolemEbony/Glass/Magma/Mud v1,
-GolemGold/Iron/Mithril/Silver v3. **No Bog Ogre screenshot** — placeholder until one exists. Leave out
-`Seducer-concept.jpg` and the three `OBR-creature-*.jpg` (vanilla creatures, not beta1).
+GolemGold/Iron/Mithril/Silver v3, BogOgre v3 (`taunt`, `blond-charge` — the two variants; added by the user
+2026-12-05). Leave out `Seducer-concept.jpg` and the three `OBR-creature-*.jpg` (vanilla creatures, not beta1).
+
+**Dungeon and Quest pictures:** `X:/dev/OblivionRemastered_ItemClone/original/UE5_OOO_ItemsReference/`
+(user, 2026-12-05: *"can be used as pictures for Dungeons and Quests since the notices and their quest dialogs
+start most of the action"*). 31 shots `OBR-item-OOO-Notices-<place>-<view>.png` across Anvil, Bravil, Bruma,
+Cheydinhal, the Imperial City, Skingrad and roadside spots; two Cheydinhal shots show the reading
+and the quest it starts: `Cheydinhal-gate-warning` = the notice text ("Announcement to travellers and citizens
+of Cheydinhal", slave trade decree), `Cheydinhal-gate-QUEST` = "Quest Added: Slavers and Smugglers". Later the user adds action shots and dungeon maps from MapRender: leave room for them.
 
 ## Classic OOO check (done 2026-12-05)
 
@@ -74,6 +82,7 @@ by FormID index:
 | Worn Dwemer (`DwarvenBootsUsed` …, 0011EB–001213) | yes, same names | inspiration |
 | Goblin Tribal Shields (038E02–08: Bloody Hand, Rock Biter, Skull Breaker, White Skin, Three Feather, Sharp Tooth, Dust Eater) | yes, same names | inspiration |
 | Durable Iron (00DE28–2D) | no | new in OOORF (already listed) |
+| Durable Steel (00DE2E–33) | no | new in OOORF (already badged on New Items and listed on overview since alpha92) |
 | Shadowscale (00DE56–5B, 00DE67–6F) | no | new in OOORF (already listed as Ancient Harbinger) |
 | Ancient Mithril (00DE71–79) | no | new in OOORF (already listed) |
 
@@ -95,8 +104,8 @@ alpha versions now each have a unique look inspired by classic OOO.""*
   Ancient Mithril into Items; Ancient Gargoyle into Creatures. Update links to `#other-new-content` (the intro
   paragraph, overview, devlog cards).
 - Intro sentence replaced with the user's wording above.
-- File name: default is a new `new-stuff.html`, with `new-Items.html` left as a small redirect that keeps the
-  `#anchor`, so the devlog and outside links keep working. Change if the user prefers to keep the old file name.
+- File name (approved 2026-12-05): new `new-stuff.html`; `new-Items.html` becomes a small redirect that keeps
+  the `#anchor`, so the devlog and outside links keep working. Site links change to `new-stuff.html`.
 
 ## Re-sync rules to re-apply on New Items (from earlier releases)
 
@@ -104,7 +113,7 @@ alpha versions now each have a unique look inspired by classic OOO.""*
   and file names. Never "Royal" (Ancient Mithril) and, from beta1, never "Ancient Harbinger" or "Harbinger" in
   visible text (Shadowscale). Keep the set ID in the anchor if the tracker keeps it.
 - One `<p class="credit">` per card, wording per the classic OOO check above; "New in OOORF" badge on Durable
-  Iron, Shadowscale and Ancient Mithril only.
+  Iron, Durable Steel, Shadowscale, Ancient Mithril and the three Ancestral sets only.
 - Full-body screenshot per set (latest `-shadows`, else `-sunlight`/`-front`), never cuirass close-ups.
 - Drop Light of Dawn FlameTest/NoFlame rows; keep devnull's cropped steel cuirass icons; strip pipeline notes
   and the tracker's trailing `</div></body></html>`; keep the possessive set-name fixes.
@@ -113,12 +122,14 @@ alpha versions now each have a unique look inspired by classic OOO.""*
 
 None open. Settled 2026-12-05: the beta1.md TODO line is left out (the site says "beta1" with no added
 explanation unless the release notes get one); credits from the classic OOO check; New Stuff layout as ruled;
-creature text from the release highlights.
+creature status per the user (all but Seducer public); rename + redirect approved.
 
 ## Requests to other projects (send when the user approves)
 
 - **ItemClone:** regenerate `docs/item-tracker.html` + `item-tracker-assets/` at the beta1 build; report any
   beta1 set without an icon or screenshot; decode the Deluxe Shadowscale armor icons if they still differ.
-- **SpawnClone:** re-run `python tools/gen_creature_tracker.py` after beta1 is tagged; a Bog Ogre screenshot
-  is needed for the Creatures section.
+- **SpawnClone (a session there; its checkout is on `claude/seducer-neck-shoulders`):** on its own branch, set
+  `public = true` in `docs/creatures.toml` for Snow Leopard, Tundra Wolf, Arctic Bear, Gargoyle, Hell Hound,
+  Golems and Bog Ogre (Seducer stays false); run `python tools/gen_creature_tracker.py` and its tests; commit.
+  Re-run the tracker again after beta1 is tagged.
 - **OOO:** commit `release-highlights/beta1.md` and write `per-release/beta1.md` at the tag.
