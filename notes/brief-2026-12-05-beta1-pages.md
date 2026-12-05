@@ -121,7 +121,7 @@ Open:
   `AncientMithril_*` / `Shadowscale_*` PNGs in ItemClone are the old vanilla/Obsidian/Mehrunes icons.
 - **No screenshots** of the Shadowscale armor alone (the Claymore shot shows the full armor) or of the Ancient
   Mithril weapons (the Heaven's Fury Claymore v8 shot is used; that claymore uses the Ancient Mithril Claymore).
-- **Path of Iron** has no picture.
+- Path of Iron picture: `OBR-OOO-quest-PathofIron-MelusGrave-v2-pray2` (user, 2026-12-05), added.
 - Creature tables show EDID / FormID / UE5 path only: OOO `release/` MagicLoader (2026-11-15) still names one
   Blood Golem summon "Flesh Golem", so per-record names wait for the beta1 tag.
 - Overview prose still says Ancient Harbinger (links go to `#Shadowscale`): beta1 overview pass.
