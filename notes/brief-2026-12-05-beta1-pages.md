@@ -106,6 +106,24 @@ alpha versions now each have a unique look inspired by classic OOO.""*
 - File name (approved 2026-12-05): new `new-stuff.html`; `new-Items.html` becomes a small redirect that keeps
   the `#anchor`, so the devlog and outside links keep working. Site links change to `new-stuff.html`.
 
+### Build state (2026-12-05, branch `beta1-pages`)
+
+Built: `new-stuff.html` (Items 45 sets · 394 items; Creatures 7 groups; Dungeons; Quests), `new-Items.html`
+redirect (keeps `#anchor`), nav + links on every OBR page and the devnull home, CONTRIBUTING.md. Pictures are
+web JPGs (≤1920 px; notices ≤1600 px) in `images/refs/`, `images/creatures/`, `images/quests/`. Anchors kept:
+`#AncientHarbinger` (in the Shadowscale card), `#AncientGargoyle` (in the Gargoyle card). Pruned 20 images the
+page no longer uses (old Ancient Gargoyle shots, Ancient Mithril / Ancient Harbinger `_DE` icons).
+
+Open:
+- **Icons:** the tracker has no beta1 icons for Ancient Mithril or Shadowscale (cells show "—"). The
+  `AncientMithril_*` / `Shadowscale_*` PNGs in ItemClone are the old vanilla/Obsidian/Mehrunes icons.
+- **No screenshots** of the Shadowscale armor alone (the Claymore shot shows the full armor) or of the Ancient
+  Mithril weapons (the Heaven's Fury Claymore v8 shot is used; that claymore uses the Ancient Mithril Claymore).
+- **Path of Iron** has no picture.
+- Creature tables show EDID / FormID / UE5 path only: OOO `release/` MagicLoader (2026-11-15) still names one
+  Blood Golem summon "Flesh Golem", so per-record names wait for the beta1 tag.
+- Overview prose still says Ancient Harbinger (links go to `#Shadowscale`): beta1 overview pass.
+
 ## Re-sync rules to re-apply on New Items (from earlier releases)
 
 - In-game names only in visible text; set IDs only in the small "(<SetId> set based on <base>)" tag, anchors,
@@ -125,7 +143,8 @@ creature status per the user (all but Seducer public); rename + redirect approve
 
 ## Requests to other projects (send when the user approves)
 
-- **ItemClone:** regenerate `docs/item-tracker.html` + `item-tracker-assets/` at the beta1 build; report any
-  beta1 set without an icon or screenshot; decode the Deluxe Shadowscale armor icons if they still differ.
+- **ItemClone:** regenerate `docs/item-tracker.html` + `item-tracker-assets/` at the beta1 build; emit the
+  beta1 inventory icons for Ancient Mithril and Shadowscale (the tracker cards show "—"); report any beta1 set
+  without an icon or screenshot.
 - **SpawnClone:** `public` flags done 2026-12-05. Re-run the tracker after beta1 is tagged.
 - **OOO:** commit `release-highlights/beta1.md` and write `per-release/beta1.md` at the tag.
