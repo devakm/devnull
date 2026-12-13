@@ -156,6 +156,9 @@ Built on `beta1-pages`:
   (standard = Deluxe), in-game names from the release MagicLoader `_CREA.json`; the user's screenshots from
   SpawnClone `original/UE5_OOO_CreatureReference` (Jaguar v3, Frost Titan v2, the others v1). Valen and Heavy
   Valen card (ItemClone tracker set `Valen`, 12 ARMO; classic OOO Braided/Heavy Braided = inspiration credit);
+  Valen picture (card and New Stuff and overview gallery tiles) = the user's front shot
+  `OBR-OOO-item-Valen-Armor_M-v1-front-sunlight` from ItemClone `original/UE5_OOO_ArmorReference`, as JPG in
+  `images/refs/` (2026-12-13); the two profile shots are not used, because no set card shows extra views.
   Items 46 sets · 406 items. Ice Dragon Clan Camp quirk removed (camp confirmed in game 2026-12-06).
 - **Overview:** beta1 section (13 creature groups, Valen, Arctic Wolves and Ice Dragon Clan camps, NPC
   navigation, road fix), quirk removed; New-in-OOORF list says Shadowscale; item gallery gains the nine beta1
@@ -180,7 +183,6 @@ in beta1, not mentioned.
 | `TODO-BETA1-counts`, `TODO-BETA1-file-lists`, SyncMap/ESP comment | changelog beta1 | `per-release/beta1.md` |
 | Begone fix comment | changelog beta1 | highlights, when the fix lands |
 | Camp navmesh / ground-paint comment | changelog and overview camps | highlights, when the fixes land |
-| Valen screenshot comments | New Stuff card + gallery, overview gallery | a user screenshot |
 | (devlog draft) `[TODO: release date]` | `notes/devlog-beta1-draft.md` | release date |
 
 ## Requests to other projects (send when the user approves)

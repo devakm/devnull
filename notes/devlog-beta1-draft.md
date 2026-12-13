@@ -527,7 +527,7 @@ game on 2026-12-12.
 The Valen and Heavy Valen armor of OOO's Sylvan rangers, 12 pieces, now shares one look: OOO's Elven Night armor with green-black cloth and slightly green metal,
 with their own inventory icons. The set was verified in game on 2026-12-12.
 
-- Images: none (ask the user)
+- Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ArmorReference\OBR-OOO-item-Valen-Armor_M-v1-front-sunlight.png` (other views in the same folder: `Valen-Armor_M-v1-profile-sunlight-attack`, `Valen-Armor_M-v1-profile-sunlight-charge`)
 - Icons: `Valen_Cuirass.png`, `Valen_Helmet.png`, `Valen_Shield.png`, `Valen_Gauntlets.png`, `Valen_Greaves.png`, `Valen_Boots.png` (one icon set serves both; no Heavy Valen files in the folder)
 - New Stuff: `#Valen`
 
@@ -543,7 +543,7 @@ with their own inventory icons. The set was verified in game on 2026-12-12.
 - Road fix: the release notes name 54 road points of the UORP road moved onto the Remastered ground. No
   game run has used them yet (MapClone `docs\handoff-digest.md`, 2026-12-13: "No run used the 54 Z fixes
   so far"), so the 2026-12-12 milestone leaves them out. Add them now, or after a run?
-- Screenshots: none found for Valen, Ice Dragon Clan Camp or the Smoke Hole rangers. Do you have any?
+- Screenshots: none found for Ice Dragon Clan Camp or the Smoke Hole rangers. Do you have any?
 
 ## Sources read
 
