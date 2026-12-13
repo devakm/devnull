@@ -145,10 +145,51 @@ None open. Settled 2026-12-05: the beta1.md TODO line is left out (the site says
 explanation unless the release notes get one); credits from the classic OOO check; New Stuff layout as ruled;
 creature status per the user (all but Seducer public); rename + redirect approved.
 
+## Update 2026-12-13: beta1 additions since 2026-12-05
+
+The OOO gather (2026-12-13) staged 10 more paks for beta1; `release-highlights/beta1.md` (still untracked in OOO)
+now lists them. `release.py` has not run: no tag, archive, size, file lists or date yet.
+
+Built on `beta1-pages`:
+- **New Stuff:** six creature cards (Jaguar, Snow Mountain Lion, Shadow Wolf, Frost Titan, Shivering Isles
+  Wisps, Dead Citizen of Passwall), alphabetical with the other seven; records from the staged release SyncMap
+  (standard = Deluxe), in-game names from the release MagicLoader `_CREA.json`; the user's screenshots from
+  SpawnClone `original/UE5_OOO_CreatureReference` (Jaguar v3, Frost Titan v2, the others v1). Valen and Heavy
+  Valen card (ItemClone tracker set `Valen`, 12 ARMO; classic OOO Braided/Heavy Braided = inspiration credit);
+  Items 46 sets · 406 items. Ice Dragon Clan Camp quirk removed (camp confirmed in game 2026-12-06).
+- **Overview:** beta1 section (13 creature groups, Valen, Arctic Wolves and Ice Dragon Clan camps, NPC
+  navigation, road fix), quirk removed; New-in-OOORF list says Shadowscale; item gallery gains the nine beta1
+  sets it lacked.
+- **Home, devnull home, changelog, install:** beta1 sections with TODO-BETA1 placeholders.
+- **Devlog draft:** new milestones for the creatures, Valen, Ice Dragon Clan Camp and NPC travel (review gate;
+  not on `devlog.html`).
+
+Creature status: SpawnClone `main:docs/creatures.toml` has `public = false` and no `public_blurb` for all six
+new groups (the tracker JSON of 2026-12-13T07:15 does not list them yet). Built on the 2026-12-05 ruling
+("The only creature still restricted is the one not finished yet (Seducer)"); user to confirm. Seducer: not
+in beta1, not mentioned.
+
+### TODO-BETA1 placeholders (`git grep -n TODO-BETA1 -- docs`)
+
+| Placeholder | Pages | Fill from |
+|---|---|---|
+| `TODO-BETA1-tag` | OBR index (Latest, release list), changelog Download, install, devnull home | the release tag |
+| `TODO-BETA1-archive-name`, `-file-count`, `-archive-size` | OBR index Latest | `per-release/beta1.md` / manifest |
+| `TODO-BETA1-install-type` | OBR index, install | release notes (full install over alpha93?) |
+| `TODO-BETA1-date` | devnull home announcement | release date |
+| `TODO-BETA1-counts`, `TODO-BETA1-file-lists`, SyncMap/ESP comment | changelog beta1 | `per-release/beta1.md` |
+| Begone fix comment | changelog beta1 | highlights, when the fix lands |
+| Camp navmesh / ground-paint comment | changelog and overview camps | highlights, when the fixes land |
+| Valen screenshot comments | New Stuff card + gallery, overview gallery | a user screenshot |
+| (devlog draft) `[TODO: release date]` | `notes/devlog-beta1-draft.md` | release date |
+
 ## Requests to other projects (send when the user approves)
 
 - **ItemClone:** regenerate `docs/item-tracker.html` + `item-tracker-assets/` at the beta1 build; emit the
   beta1 inventory icons for Ancient Mithril and Shadowscale (the tracker cards show "—"); report any beta1 set
   without an icon or screenshot.
 - **SpawnClone:** `public` flags done 2026-12-05. Re-run the tracker after beta1 is tagged.
+  2026-12-13: on the user's yes, set `public = true`, a `public_blurb` and `in_release` for leopard,
+  snowmountainlion, warg, wisps, frosttitan and passwallhuman in `docs/creatures.toml`, then re-run
+  `tools/gen_creature_tracker.py` (the JSON of 2026-12-13T07:15 lacks the six).
 - **OOO:** commit `release-highlights/beta1.md` and write `per-release/beta1.md` at the tag.
