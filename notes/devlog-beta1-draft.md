@@ -14,15 +14,17 @@ Image paths are the source files (the user's in-game screenshots). They would ne
 
 ### Intro paragraph
 
-beta1 was released on [TODO: release date]. It gives seven groups of OOO creatures
+beta1 was released on [TODO: release date]. It gives thirteen groups of OOO creatures
 their own look in place of a borrowed vanilla creature: snow leopards, ice wolves, polar bears,
-gargoyles, Hell Hounds, ten kinds of golem and Bog Ogres. It adds the Heaven's Fury armor, the Ancient
-Mithril weapons, the Heaven's Fury Longsword, the Shadowscale armor and weapons (called Ancient
-Harbinger in alpha93), the Worn Iron, Durable Iron and Worn Dwemer armor and the seven Goblin Tribal
-Shields. Weapons keep their full detail up close, armor dropped on the ground shows its own set's
-model, the Path of Iron quest objects and OOO's 35 wall notices stay where they belong, and the work
-of fitting the OOO camps to the Remastered ground continues. RAX now stops NPCs woken by combat from
-fighting without their cuirass.
+gargoyles, Hell Hounds, ten kinds of golem, Bog Ogres, Jaguars, Snow Mountain Lions, Shadow Wolves,
+Frost Titans, the Shivering Isles wisps and the Dead Citizens of Passwall. It adds the Heaven's Fury
+armor, the Ancient Mithril weapons, the Heaven's Fury Longsword, the Shadowscale armor and weapons
+(called Ancient Harbinger in alpha93), the Worn Iron, Durable Iron and Worn Dwemer armor, the seven
+Goblin Tribal Shields and the Valen and Heavy Valen armor. Weapons keep their full detail up close,
+armor dropped on the ground shows its own set's model, the Path of Iron quest objects and OOO's 35
+wall notices stay where they belong, and the OOO camps are fitted to the Remastered ground. NPCs walk
+around OOO objects in Tamriel, and the Smoke Hole rangers follow new road points to an Oblivion
+gate. RAX now stops NPCs woken by combat from fighting without their cuirass.
 
 ### Arc cards
 
@@ -64,7 +66,22 @@ fighting without their cuirass.
 7. **The camps** — anchor `a-b1-camps` (points at milestone 2026-11-15)
    The Remastered ground does not follow the ground OOO shaped for its camps. Camps were moved onto
    the Remastered ground, the campfires burn, and at four camps the grass and snow under the tents
-   are gone. The work continues at Ice Dragon Clan Camp, where two tents still stand on steep ground.
+   are gone. At Ice Dragon Clan Camp two tents on steep ground were moved to flatter ground, the
+   snow under the tents was melted, and the clan members no longer appear inside a tent or half
+   buried beside the fire.
+
+8. **More creatures with their own look** — anchor `a-b1-creatures2` (points at milestone 2026-12-11, Snow Mountain Lions and Shadow Wolves)
+   From 2026-12-10 to 2026-12-12 six more groups were made and accepted in game: Jaguars, Snow
+   Mountain Lions and Shadow Wolves with new coats, the eight families of Shivering Isles wisps in
+   their classic colors, each with its own death burst and corpse, the Frost Titans on the Minotaur
+   Lord body, and the Dead Citizens of Passwall, who appear in the game again.
+
+9. **NPC travel** — anchor `a-b1-travel` (points at milestone 2026-12-06, NPCs walk around OOO objects)
+   The game's navigation data does not include the objects OOO adds to Tamriel, so NPCs walked into
+   them and stopped. The data under OOO objects was rebuilt in 32 cells: the Arctic Wolves' clan
+   members walk through their camp and find their beds, and the Smoke Hole rangers no longer get
+   stuck in theirs. On their trip to an Oblivion gate the Smoke Hole rangers went west toward Anvil
+   and ran in circles there; new road points now lead them to the gate.
 
 ### Milestones
 
@@ -352,8 +369,8 @@ Snow and grass grew through the tents and bedrolls at Arctic Wolves' Clan Camp, 
 bedroll. The snow under the camp now melts to the frozen dirt beneath it, with a gradual edge, the
 grass is cleared, and the rocks are gone. The earlier edits had landed about 4,000 units from the
 camp, because they used coordinates from an old copy of the OOO plugin. The camp was confirmed in
-game on 2026-12-03. Work on the camps continues: at Ice Dragon Clan Camp two tents still stand on
-steep ground, and a move is planned.
+game on 2026-12-03. At Ice Dragon Clan Camp two tents were pitched on steep ground; they were moved
+to flatter ground, confirmed in game on 2026-12-06 (see that date).
 
 - Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\OBR-places-OOO-ArcticWolvesCamp-day.png`
 - Icons: none
@@ -393,6 +410,127 @@ steps until only a small clip at the cheek remained. This was confirmed in game 
 - Icons: `ElvenNight_Helmet.png`, `ElvenSky_Helmet.png`, `ElvenEldar_Helmet.png`
 - New Stuff: `#ElvenNight`, `#ElvenSky`, `#ElvenEldar`
 
+#### 2026-12-06 — NPCs walk around OOO objects  (id `a-b1-travel`)
+
+NPCs find their way on the game's navigation data, and that data does not include the objects OOO
+adds to Tamriel, so NPCs walked into OOO tents, clutter and dungeon entrances and stopped. The data
+under the Arctic Wolves' Clan Camp was rebuilt with the OOO objects cut out. On 2026-12-06 the clan
+members walked through the camp instead of around it, and every one of them found a bed and slept.
+The same rebuild was then made under OOO's camps, dungeon entrances and clutter across Tamriel, in
+32 cells.
+
+- Images: none found (`X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\` holds only two camp shots, `OBR-places-OOO-ArcticWolvesCamp-day.png` and `OBR-places-OOO-StridRiverCamp-night.png`, both used above)
+- Icons: none
+- New Stuff: none (the changelog covers NPC travel)
+
+#### 2026-12-06 — Ice Dragon Clan Camp
+
+At Ice Dragon Clan Camp two tents with their bedrolls were pitched on ground that slopes 20 to 27
+degrees. They were moved to flatter ground in an open space on the west side of the camp, and the
+snow was melted under the tents and the fire. The clutter of the two tents stayed at the old spots
+at first; it was moved with its tent and then off the tent poles. Bottles and jugs that went missing
+after the move, and a bowl at the fire, show again. One clan member appeared half buried beside a
+stool at the fire and another inside a tent, because the game picks an NPC's appear point at random
+around its spawn point; four spawn points were moved to clear ground. The camp was confirmed in game
+on 2026-12-06.
+
+- Images: none found (no Ice Dragon shot in `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\`)
+- Icons: none
+- New Stuff: `#camps`
+
+#### 2026-12-11 — Snow Mountain Lions and Shadow Wolves  (id `a-b1-creatures2`)
+
+OOO's Snow Mountain Lions, Jephre's Arctic Claws among them, used the vanilla mountain lion. They now
+have a plain near-white coat with a grey tail tip. OOO's Shadow Wolves, the Giant Shadow Wolf and Long
+Fang among them, used the dog model. They are now real wolves, cloned from the vanilla wolf, with a
+dark grey coat, the darker stripes of classic OOO's Shadow Wolf and reddish paws. Both were accepted
+in game on 2026-12-11.
+
+- Images: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-SnowMountainLion-v1-stalking.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-ShadowWolf-v1-stalk.png`
+- Icons: none
+- New Stuff: `#SnowMountainLion`, `#ShadowWolf`
+
+#### 2026-12-11 — The Shivering Isles wisps
+
+OOO's 21 Shivering Isles wisps, in eight families, all looked like the vanilla amber Will-o-the-Wisp
+in the remaster; in classic OOO each family had its own look. Each family now has its classic
+colors: Will-o-the-Wisp, Baleful Spirit, Blood Cloud, Eidolon, Higgs, Small God, Vatte-lys and
+Vafurlogi, with the Baleful Spirit and the Blood Cloud as dark clouds. The colors were accepted in
+game on 2026-12-11, but every family still died with the vanilla wisp's death burst and left the
+vanilla wisp's corpse. Each family now has its own death burst and corpse in its own colors,
+approved in game the same day.
+
+- Images: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-SmallGod-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-BalefulSpirit-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-BloodCloud-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-Eidolon-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-Higgs-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-Vafurlogi-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-VatteLys-v1-night.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-SI-OOO-creature-Wisp-v1-variant1.png` (no file name marks a shot of the death burst or corpse; the folder also holds `Wisp-v1-variant2` and ten `VatteLys` combat shots, two v1 and eight v2, not opened)
+- Icons: none
+- New Stuff: `#Wisps`
+
+#### 2026-12-11 — Jaguars
+
+OOO's Jaguars, with Ol' Lurker, Jephre's Shadow and Jephre's Jungle Guardian, used the mountain lion.
+They now have an orange coat with dark rosettes on the mountain lion body. In the first in-game look
+the white of the belly reached too far up the sides, and the pattern changed abruptly from the small
+spots of the head to the large rosettes of the neck. The white now stays under the belly, and the
+rosettes get smaller toward the head, with small spots on the neck. The tail then had a plain ring
+before its black tip; the tail spots now run into the tip. The Jaguars were approved in game on
+2026-12-11.
+
+- Images: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-Jaguar-v3-side-charge.png` (before: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-Jaguar-v1-side.png` shows the first coat, with the belly white too high)
+- Icons: none
+- New Stuff: `#Jaguar`
+
+#### 2026-12-12 — Smoke Hole: out of the camp and on to the gate
+
+The Smoke Hole camp lies across the border of two sections of the navigation data, and the first
+rebuild left no path across that border: the rangers circled the camp and got stuck at a tent. With
+the paths across the border restored, the rangers moved between the stools and the campfire on
+2026-12-07, but climbed over a tent at the camp's edge. That tent was then cut out of every section
+it reaches, and on 2026-12-08 no one walked on a tent. On their daily trip to an Oblivion gate the
+rangers went west toward Anvil and ran in circles there. No road runs near the camp, so the game sent
+them along the road by Anvil, and an NPC circles at a road point far above or below the Remastered
+ground, because the game gives it the next point only when it is within 100 units of the
+current one. 38 new road points, set on the Remastered ground, now lead the rangers from near their
+camp to the gate, and a bed exit inside a tent, which the tent's cut-out covered, is clear. On
+2026-12-12 no ranger got stuck in the camp, and all three rangers followed the new road points to
+the gate. The road is in the OOO plugin, based on the road of the Unofficial Oblivion Remastered
+Patch, so players with and without that patch get it.
+
+- Images: none found (no Smoke Hole shot in `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\`)
+- Icons: none
+- New Stuff: none (the changelog covers NPC travel)
+
+#### 2026-12-12 — Frost Titans
+
+OOO's eight Frost Titans looked like a plain minotaur. They now use the Minotaur Lord body in
+white-grey. In the first in-game look the horns were still the Minotaur Lord's black ones, the fur
+did not turn white, and the skin looked a little pink at dusk and dawn. The horns are now pale, the
+fur is white, and the pink is gone from the skin. The Frost Titans were approved in game on
+2026-12-12.
+
+- Images: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-FrostTitan-v2-side-rush.png`
+- Icons: none
+- New Stuff: `#FrostTitan`
+
+#### 2026-12-12 — Dead Citizens of Passwall
+
+The Remastered OOO plugin had none of classic OOO's six placements of the Dead Citizens of Passwall,
+so none appeared in the game. The six placements and the citizens' name are back in the OOO plugin.
+All ten citizens, human, Argonian and Orc, now use three grey zombie variants made from the vanilla
+zombies, one of them one-armed, with the skin color of classic OOO's citizens. They were verified in
+game on 2026-12-12.
+
+- Images: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-DeadCitizen-v1-tongue1.png` (other variants in the same folder: `DeadCitizen-v1-onearm`, `DeadCitizen-v1-notongue`)
+- Icons: none
+- New Stuff: `#Passwall`
+
+#### 2026-12-12 — Valen and Heavy Valen
+
+The Valen and Heavy Valen armor of OOO's Sylvan rangers, 12 pieces, now shares one look: OOO's Elven Night armor with green-black cloth and slightly green metal,
+with their own inventory icons. The set was verified in game on 2026-12-12.
+
+- Images: none (ask the user)
+- Icons: `Valen_Cuirass.png`, `Valen_Helmet.png`, `Valen_Shield.png`, `Valen_Gauntlets.png`, `Valen_Greaves.png`, `Valen_Boots.png` (one icon set serves both; no Heavy Valen files in the folder)
+- New Stuff: `#Valen`
+
 #### [TODO: release date] — beta1 released
 
 [TODO: one line on the last test before the release, as in alpha93.]
@@ -402,6 +540,10 @@ steps until only a small clip at the cheek remained. This was confirmed in game 
 ## Open questions for the user
 
 - Release date: still `[TODO]` (intro and last milestone). The "what beta means" line is left out (user, 2026-12-05).
+- Road fix: the release notes name 54 road points of the UORP road moved onto the Remastered ground. No
+  game run has used them yet (MapClone `docs\handoff-digest.md`, 2026-12-13: "No run used the 54 Z fixes
+  so far"), so the 2026-12-12 milestone leaves them out. Add them now, or after a run?
+- Screenshots: none found for Valen, Ice Dragon Clan Camp or the Smoke Hole rangers. Do you have any?
 
 ## Sources read
 
@@ -439,3 +581,32 @@ steps until only a small clip at the cheek remained. This was confirmed in game 
   2026-11-18, on by default 2026-11-19); OOO commits of 2026-11-19 (debug settings to the options folder).
 - **User rulings of 2026-12-05** (relayed): Shadowscale with or without Deluxe, 35 ground-model sets,
   35 notices verified, Strid River fire works, Path of Iron scope, reason for the Shadowscale rename.
+
+Added 2026-12-13 for the work after 2026-12-05:
+
+- **SpawnClone creatures:** `git show main:docs/creatures.toml` (entries leopard, snowmountainlion,
+  warg, wisps, frosttitan, passwallhuman: ruling, ruling_date, status, records, base); the change
+  registers on main, `docs\change-register-{leopard,snowmountainlion,warg,wisps,frosttitan,passwallhuman}.md`
+  (each fault and fix with the in-game rulings); `investigations\recolor-clones\03-wisp-variants\README.md`
+  (the wisps' look before). `git log main --since=2026-12-05`, 113 commits without the Seducer ones,
+  first 2026-12-10 (recolour tracker), last 2026-12-13 (Creature Tracker merge). Every
+  `docs\handoff-2026-12-1*.md` in SpawnClone is a Seducer handoff (first s62 of 2026-12-10, last s75 of
+  2026-12-13); none was read. In-game names: lesson OB-38 in `X:\dev\knowledge\domains\obr-modding.md`.
+- **ItemClone Valen:** `docs\handoff-2026-12-12-valen-s1-valen-v1-verified.md` (the only Valen handoff),
+  the Valen entry of `docs\backlog.md`, directory listing of `docs\item-tracker-assets\`.
+- **MapClone camps:** `docs\camps-ground-paint-tracker.md` (camp inventory, work items, Ice Dragon
+  sections 2026-12-02 to 2026-12-06), `docs\handoff-2026-12-05-marlek-camp.md` (Marlek-v6, Marlek-v7
+  and the open problems).
+- **MapClone NPC travel:** `docs\exterior-navmesh-tracker.md` (status, SMOKEHOLE-T1, SMOKEHOLE-T2,
+  SMHC-T8 to SMHC-T8-v3), `docs\phase9-exterior-navmesh.md` (problem, AWNAV-T4 result),
+  `docs\ooo-npc-travel-findings.md`, `docs\handoff-digest.md` (2026-12-13); handoffs, first
+  `docs\handoff-2026-12-07-ext-navmesh-connectivity.md`, last `docs\handoff-2026-12-11-smokehole-nav-4.md`
+  (opening sections only); `investigations\smokehole-nav\test-schedule.md` (searched for the run
+  results). MapClone git log 2026-12-05 to 2026-12-07 (times of the 2026-12-06 results). Lessons OB-32,
+  OB-33, OB-34 and OB-36 in `X:\dev\knowledge\domains\obr-modding.md`.
+- **Screenshots:** directory listings of SpawnClone `original\UE5_OOO_CreatureReference\` and ItemClone
+  `original\UE5_OOO_ItemsReference\`. No image was opened.
+- **Gaps:** the six creature milestones rest on the change registers, `creatures.toml` and commit
+  messages; no recolour handoff exists in SpawnClone `docs\`. The names Jephre's Arctic Claws, Giant
+  Shadow Wolf and Long Fang were checked by the orchestrating session in the staged release's
+  MagicLoader `Oscuro's_Oblivion_Overhaul_CREA.json` (2026-12-13), with the Jaguar names.
