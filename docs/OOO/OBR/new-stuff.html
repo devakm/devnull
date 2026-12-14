@@ -230,8 +230,8 @@
     <h3 id="path-of-iron">Path of Iron (Melus Petilius)</h3>
     <p>To start this quest, look for a grave near Brindle Home. If you can&#x27;t find it, just follow Melus Petilius - he goes to visit the grave of his wife, Vena, every morning. See <a href="#HeavensFury">Heaven&#x27;s Fury</a> for the armor and swords. See the <a href="https://en.uesp.net/wiki/Oblivion_Mod:Oscuro%27s_Oblivion_Overhaul/A_Path_of_Iron_(quest)" target="_blank" rel="noopener">UESP page</a> if you want more spoilers.</p>
     <div class="shot-grid wide"><a href="images/quests/OBR-OOO-quest-PathofIron-MelusGrave-v2-pray2.jpg" target="_blank" rel="noopener"><img src="images/quests/OBR-OOO-quest-PathofIron-MelusGrave-v2-pray2.jpg" alt="Melus Petilius praying at Vena&#x27;s grave, in-game screenshot"><span>Melus Petilius praying at Vena&#x27;s grave</span></a></div>
-    <h3 id="shadowscale-quest">Shadowscale (hidden quest)</h3>
-    <p>Look for an old letter to Teinaava and Scar-Tail on the table in Ocheeva&#x27;s quarters in the Cheydinhal Sanctuary. It starts a hidden quest that your journal does not track: finding the <a href="#Shadowscale">Shadowscale</a> armor and weapons. The Shadowscales, the Argonian members of the Dark Brotherhood, each carry a Shadowscale Dagger. The rest of the set turns up as random loot in rare containers.</p>
+    <h3 id="shadowscale-quest">Shadowscale (hidden quest) <span class="badge new">New in OOORF</span></h3>
+    <p>Look for an old letter to Teinaava and Scar-Tail on the table in Ocheeva&#x27;s quarters in the Cheydinhal Sanctuary. It starts a hidden quest, new in OOORF, that your journal does not track: finding the <a href="#Shadowscale">Shadowscale</a> armor and weapons. The Shadowscales, the Argonian members of the Dark Brotherhood, each carry a Shadowscale Dagger. The rest of the set turns up as random loot in rare containers.</p>
     <h3 id="notices">Wall notices</h3>
     <p>OOO has 35 wall notices in the cities and roadside inns. Reading a notice can start a quest, as at the Cheydinhal gate:</p>
     <div class="shot-grid wide"><a href="images/quests/OBR-item-OOO-Notices-Cheydinhal-gate-near.jpg" target="_blank" rel="noopener"><img src="images/quests/OBR-item-OOO-Notices-Cheydinhal-gate-near.jpg" alt="1. The notice at the Cheydinhal gate, in-game screenshot"><span>1. The notice at the Cheydinhal gate</span></a><a href="images/quests/OBR-item-OOO-Notices-Cheydinhal-gate-warning.jpg" target="_blank" rel="noopener"><img src="images/quests/OBR-item-OOO-Notices-Cheydinhal-gate-warning.jpg" alt="2. The notice: an announcement from Count Andel Indarys on the slave trade, in-game screenshot"><span>2. The notice: an announcement from Count Andel Indarys on the slave trade</span></a><a href="images/quests/OBR-item-OOO-Notices-Cheydinhal-gate-QUEST.jpg" target="_blank" rel="noopener"><img src="images/quests/OBR-item-OOO-Notices-Cheydinhal-gate-QUEST.jpg" alt="3. Quest added: Slavers and Smugglers, in-game screenshot"><span>3. Quest added: Slavers and Smugglers</span></a></div>
@@ -245,7 +245,7 @@
   </div>
   <script>
   /* Section nav: pinned under the main nav. The intro scrolls away with the page; scrolling up shows
-     it again under the section nav, and scrolling down or a section link hides it. */
+     it again under the section nav, and scrolling down or any link to a place on this page hides it. */
   (function () {
     var mainNav = document.querySelector("nav.sticky-nav");
     var box = document.getElementById("ns-sticky");
@@ -269,8 +269,8 @@
       }
       lastY = y;
     }
-    secNav.addEventListener("click", function (e) {
-      if (e.target.closest("a")) { box.classList.remove("show-intro"); holdUntil = Date.now() + 1200; }
+    document.addEventListener("click", function (e) {
+      if (e.target.closest('a[href^="#"]')) { box.classList.remove("show-intro"); holdUntil = Date.now() + 1200; }
     });
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", layout);
