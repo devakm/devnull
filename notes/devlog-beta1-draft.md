@@ -15,8 +15,8 @@ Image paths are the source files (the user's in-game screenshots). They would ne
 ### Intro paragraph
 
 beta1 was released on [TODO: release date]. It gives thirteen groups of OOO creatures
-their own look in place of a borrowed vanilla creature: snow leopards, ice wolves, polar bears,
-gargoyles, Hell Hounds, ten kinds of golem, Bog Ogres, Jaguars, Snow Mountain Lions, Shadow Wolves,
+their own look in place of a borrowed vanilla creature: Snow Leopards, Tundra Wolves, Arctic Bears,
+Gargoyles, Hell Hounds, ten kinds of golem, Bog Ogres, Jaguars, Snow Mountain Lions, Shadow Wolves,
 Frost Titans, the Shivering Isles wisps and the Dead Citizens of Passwall. It adds the Heaven's Fury
 armor, the Ancient Mithril weapons, the Heaven's Fury Longsword, the Shadowscale armor and weapons
 (called Ancient Harbinger in alpha93), the Worn Iron, Durable Iron and Worn Dwemer armor, the seven
@@ -97,12 +97,12 @@ the cuirass skirt edging, the greaves' shine and the cloth on the gauntlets.
 - Icons: `WornIron_Cuirass.png`, `WornIron_Helmet.png`, `DurableIron_Cuirass.png`, `DurableIron_Shield.png`
 - New Stuff: `#WornIron`, `#DurableIron`
 
-#### 2026-11-04 — Snow leopards, ice wolves and polar bears  (id `a-b1-creatures`)
+#### 2026-11-04 — Snow Leopards, Tundra Wolves and Arctic Bears  (id `a-b1-creatures`)
 
-OOO's snow leopards borrowed the mountain lion, its ice wolves the vanilla dog, and its polar bears
-the brown bear. The snow leopard got a spotted white coat, first seen in game on 2026-11-01; the
-ice wolves became real wolves, cloned from the vanilla wolf, with a white winter coat; the polar
-bears got a cream coat, after work on dark patches that showed under the fur. All three were
+OOO's Snow Leopards borrowed the mountain lion, its Tundra Wolves the vanilla dog, and its Arctic Bears
+the brown bear. The Snow Leopard got a spotted white coat, first seen in game on 2026-11-01; the
+Tundra Wolves became real wolves, cloned from the vanilla wolf, with a white winter coat; the Arctic
+Bears got a cream coat, after work on dark patches that showed under the fur. All three were
 accepted in game on 2026-11-04.
 
 - Images: `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-SnowLeopard-v16-leap.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-TundraWolf-v16-suspicious.png`, `X:\dev\OblivionRemastered_SpawnClone\original\UE5_OOO_CreatureReference\OBR-OOO-creature-ArcticBear-v9-charge.png`
