@@ -44,3 +44,10 @@ picture already on the site: the user makes such copies on purpose and may repla
 under its own file name; do not drop it or point it at the other copy. (User, 2026-12-13, on the Sylvan
 Warsmer shot that equals the Valen card picture: "I duplicated this on purpose, so use it. Later I may
 replace one of them with a different shot.")
+
+Exception the user ruled later the same day: two shots in one section that show the same moment from
+slightly different angles keep only one. (User, 2026-12-13: "The first two Sylvan Warsmer pictures here are
+slightly different angles on the same paused attack, so drop one of them (just use whichever one we didn't
+pick for the Valen armor listing).") So the Warsmer `attack1` shot is on the Valen card only (as
+`OBR-OOO-item-Valen-Armor_M-v1-front-sunlight.jpg`); the Warsmer section keeps `attack2`. Do not add
+`attack1` back to the Warsmer section on a re-sync.
