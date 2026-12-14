@@ -26,6 +26,14 @@ Do not guess what is done. Read the trackers the source projects generate (local
 not in classic = new in OOORF. (User, 2026-12-05: "this is something you can check yourself by comparing to
 the classic OOO ESM 1.38".)
 
+A release's change lists (changelog, Overview "what's new", install notes) name only what differs from the
+previous shipped release, checked here, not taken from dev history: compare each claim with that release's
+plugin, MagicLoader strings, SyncMap and manifest (`X:\dev\OblivionRemastered_OOO\work\historical\<tag>\`,
+`dist\<tag>.7z`, `manifests\<tag>.json`). A fix for a problem that appeared and was fixed during development
+is not a change; a fix that came with new art is part of that art. (User, 2026-12-13: "Some of the things you
+listed as changing in beta1 are off, like "the Water Golem's ability no longer makes it partly invisible",
+which was already resolved before they were ever released (in alpha93).")
+
 Creature Tracker JSON (schema 1), per creature: `stage` (recon, design, build, in_game, accepted,
 parked), `readiness` (released, ready_for_release, in_progress, planning, parked), `in_release`,
 `ruling` / `ruling_date`, `flags`. Rules for public pages:
