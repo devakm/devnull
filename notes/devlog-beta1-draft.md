@@ -543,6 +543,7 @@ with their own inventory icons. The set was verified in game on 2026-12-12.
 - Road fix: the release notes name 54 road points of the UORP road moved onto the Remastered ground. No
   game run has used them yet (MapClone `docs\handoff-digest.md`, 2026-12-13: "No run used the 54 Z fixes
   so far"), so the 2026-12-12 milestone leaves them out. Add them now, or after a run?
+  **Answered (user, 2026-12-13): "Leave them out".**
 - Screenshots: none found for Ice Dragon Clan Camp or the Smoke Hole rangers. Do you have any?
 
 ## Sources read
