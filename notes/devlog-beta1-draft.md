@@ -545,6 +545,8 @@ with their own inventory icons. The set was verified in game on 2026-12-12.
   so far"), so the 2026-12-12 milestone leaves them out. Add them now, or after a run?
   **Answered (user, 2026-12-13): "Leave them out".**
 - Screenshots: none found for Ice Dragon Clan Camp or the Smoke Hole rangers. Do you have any?
+  **Answered (user, 2026-12-13):** `OBR-place-OOO-IceDragonClanCamp-birdseye.png` and
+  `OBR-place-OOO-SmokeHoleRangerCamp-morning.png` in MapClone `original\OOO_UE5_Places\`; both are on the page.
 
 ## Sources read
 
