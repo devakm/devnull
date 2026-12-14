@@ -36,3 +36,11 @@ parked), `readiness` (released, ready_for_release, in_progress, planning, parked
   internal (branch names, hashes, verbatim rulings never go on the site).
 - Check `generated_at`. If it is older than the work you are describing, ask for a re-run
   (`python tools/gen_creature_tracker.py` in SpawnClone) instead of trusting it.
+
+## Screenshots the user supplies
+
+Use every screenshot the user puts in a source folder for a page, also when it is byte-identical to a
+picture already on the site: the user makes such copies on purpose and may replace one later. Copy it
+under its own file name; do not drop it or point it at the other copy. (User, 2026-12-13, on the Sylvan
+Warsmer shot that equals the Valen card picture: "I duplicated this on purpose, so use it. Later I may
+replace one of them with a different shot.")
