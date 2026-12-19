@@ -65,7 +65,7 @@ gate. RAX now stops NPCs woken by combat from fighting without their cuirass.
 
 7. **The camps** — anchor `a-b1-camps` (points at milestone 2026-11-15)
    The Remastered ground does not follow the ground OOO shaped for its camps. Camps were moved onto
-   the Remastered ground, the campfires burn, and at four camps the grass and snow under the tents
+   the Remastered ground, the campfires burn, and at five camps the grass and snow under the tents
    are gone. At Ice Dragon Clan Camp two tents on steep ground were moved to flatter ground, the
    snow under the tents was melted, and the clan members no longer appear inside a tent or half
    buried beside the fire.
@@ -530,6 +530,20 @@ with their own inventory icons. The set was verified in game on 2026-12-12.
 - Images: `X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ArmorReference\OBR-OOO-item-Valen-Armor_M-v1-front-sunlight.png` (other views in the same folder: `Valen-Armor_M-v1-profile-sunlight-attack`, `Valen-Armor_M-v1-profile-sunlight-charge`)
 - Icons: `Valen_Cuirass.png`, `Valen_Helmet.png`, `Valen_Shield.png`, `Valen_Gauntlets.png`, `Valen_Greaves.png`, `Valen_Boots.png` (one icon set serves both; no Heavy Valen files in the folder)
 - New Stuff: `#Valen`
+
+#### 2026-12-13 — Seran Camp
+
+OOO turns Seran Camp into a camp of slave traders with a pen for their Argonian prisoners. Grass and plants grew
+through its OOO tents and bedrolls, a rock floated above the ground, and the slave guards' bedroll, sack and stool
+stood against the cliff on the steep hillside beside the pen, where the guards walked into the cliff face. The ground
+under the tents and bedrolls is now soil without grass, the plants inside a tent are gone, the rock sits on the
+ground, and the guards' bedroll, sack and stool moved to the other side of the pen. The navigation data near the pen
+was rebuilt, so NPCs no longer walk into the cliff. All of this was tested in game on 2026-12-13.
+
+- Sources: MapClone `docs/camps-ground-paint-tracker.md` (Seran build, SERAN-T1 to SERAN-T4), `investigations/seran-cliff-probe/README.md` (SERAN-CLIFF-T3-v4, "Cliff is fixed")
+- Images: `X:\dev\OblivionRemastered_MapClone\original\OOO_UE5_Places\OBR-place-OOO-SeranCamp-expanded-slavers.png` (already on New Stuff as `images/quests/OBR-place-OOO-SeranCamp-expanded-slavers.jpg`)
+- Icons: none
+- New Stuff: `#SeranCamp`, `#slavers-quest`
 
 #### [TODO: release date] — beta1 released
 
