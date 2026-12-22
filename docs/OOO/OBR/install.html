@@ -19,13 +19,16 @@
 <p><strong>First time?</strong> Install the <a href="dependencies.html">dependencies</a> (Oblivion Remastered, UE4SS, MagicLoader, TesSyncMapInjector) before installing OOORF.</p>
 
 <div class="update">
+<p><strong>Upgrading from any alpha to beta1:</strong> delete the old OOO paks before you install, and start a new game to see every fix. The steps are in <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>.</p>
 <p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later is not safe on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
 <p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. alpha92 does not: they are optional test mods under <code>alpha92_test_optional\</code>. Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy the alpha92 versions in from <code>alpha92_test_optional\</code>.</p>
 </div>
 
 <h2>Get the archive</h2>
 
-<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a>. Each release archive&#x27;s contents mirror the structure of the game install — the top-level folders inside the <code>.7z</code> are <code>OblivionRemastered\</code> and <code>OOOInstallerFloydian1.jpg</code> (the latter is just the installer banner image; not needed in-game).</p>
+<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a>. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>).</p>
+
+<p>beta1 installs three pak sets in <code>…\Content\Paks\~mods\</code>: <code>OOO_Maps_P</code> (dungeons, camps, ground and navigation data), <code>OOO_Items_P</code> (armor, weapons and objects) and <code>OOO_Creatures_P</code> (creatures). Each set is three files: <code>.pak</code>, <code>.ucas</code> and <code>.utoc</code>. They replace the loose paks of the alphas, 97 sets in alpha93.</p>
 
 <h2>Install — Mod Organizer 2 (recommended)</h2>
 
@@ -39,6 +42,8 @@
 <h3>Optional test mods</h3>
 
 <p><code>OblivionRemastered\alpha92_test_optional\</code> holds UE4SS mods that are not installed by default (<code>Begone</code>, <code>OOO_REFRFix</code>). Their install tree is intact: to enable one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>.</p>
+
+<p>It also holds the RAX debug settings (<code>Mods\RAX\spawnlog.json</code>, <code>streamwatch.json</code>, <code>equipwatch.json</code>). RAX needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off. Copy a file into the installed <code>…\Mods\RAX\</code> folder only to turn that log on.</p>
 
 <h3>Optional patches</h3>
 
@@ -59,7 +64,12 @@
 <p>After the first launch, <code>&lt;game&gt;\OblivionRemastered\Binaries\Win64\ue4ss\UE4SS.log</code> should contain these lines:</p>
 
 <pre><code>UE4SS - v3.0.1 Beta #0 - Git SHA #5e627997
-[RAX] build 7e53ab7
+[RAX] build &lt;git sha&gt;
+[RAX][levlist] classic level band on
+[RAX][formsplit] one form object per creature on
+[RAX][pairfix] on (...)
+[RAX][equipfix] slot fix on
+[RAX][equipfix] torso fix on (...)
 [RAX][AR] Maps: add &quot;/game/maps/interiors/...&quot; from &quot;Oscuro&#x27;s_Oblivion_Overhaul_CELLMAP.json&quot; (MagicLoader)
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] --[[ Got Oblivion&#x27;s Unreal Sync Map! ]]--
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] Applying Oscuro&#x27;s_Oblivion_Overhaul.ini...</code></pre>
@@ -70,15 +80,20 @@
 
 <p>In-game smoke test: spawn into the world (any new game or existing save). Encountering OOO-only creatures, items, or the Obsidian armor / weapons confirms records loaded; teleporting to one of the new <code>L_*_Map</code> cells confirms the engine paks loaded.</p>
 
-<h2>Updating from alpha93 to beta1</h2>
+<h2 id="upgrade-beta1">Upgrading from an alpha to beta1</h2>
 
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/TODO-BETA1-tag" target="_blank" rel="noopener">beta1</a>: TODO-BETA1-install-type (full install over alpha93, or not; archive name). beta1 still requires &quot;UE4SS new&quot; (v3.0.1-1164).</p>
+<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/TODO-BETA1-tag" target="_blank" rel="noopener">beta1</a> is a full install. Delete the old OOO paks first: an old map pak left in <code>~mods</code> can win over the new one. beta1 still requires &quot;UE4SS new&quot; (v3.0.1-1164).</p>
 
-<p><strong>RAX settings:</strong> the default install has no RAX config file, so every RAX fix is on and every debug log is off. The test settings are in <code>OblivionRemastered\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\RAX\</code>; copy a file into the <code>Mods\RAX\</code> folder to turn its log on.</p>
+<p><strong>Mod Organizer 2:</strong> install the beta1 archive as a new mod, and disable or remove the old OOO mod. Do not merge them.</p>
 
-<!-- hidden 2026-12-13: alpha testers only; show again if a later release moves camp objects:
-<p><strong>Camps in existing saves:</strong> beta1 moves objects at several OOO camps. A save that has already visited a camp can keep the old positions of some camp objects. A new game, or a save that never ran an earlier OOO alpha, shows the camps as intended.</p>
--->
+<p><strong>Manual:</strong> <code>old_pak_files.txt</code> in the archive lists every loose pak file that an OOO alpha installed. Delete the ones you have from <code>…\Content\Paks\~mods\</code>, then install beta1. To do it in one step, copy <code>old_pak_files.txt</code> into the <code>~mods</code> folder and open PowerShell there. This shows what it would delete:</p>
+
+<pre><code>Get-Content .\old_pak_files.txt | Where-Object { Test-Path -LiteralPath $_ } |
+  Remove-Item -WhatIf</code></pre>
+
+<p>Run it again without <code>-WhatIf</code> to delete the files.</p>
+
+<p><strong>Saves:</strong> an existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all.</p>
 
 <h2>Updating from alpha92 or alpha92.1 to alpha93</h2>
 
@@ -97,7 +112,7 @@
 
 <ul>
 <li><strong>MO2</strong>: deactivate the mod entry, optionally delete it.</li>
-<li><strong>Manual</strong>: delete the <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> from <code>…\Data\</code>, the matching <code>MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_<em>.json</code>, the <code>SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>, and any <code>L_</em>_Map.{pak,ucas,utoc}</code> plus the Obsidian paks from <code>…\Paks\~mods\</code>.</li>
+<li><strong>Manual</strong>: delete the <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> from <code>…\Data\</code>, the matching <code>MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_*.json</code>, the <code>SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>, the RAX mod folder <code>…\Binaries\Win64\ue4ss\Mods\RAX\</code>, and the nine files <code>OOO_Maps_P</code>, <code>OOO_Items_P</code> and <code>OOO_Creatures_P</code> (<code>.pak</code>, <code>.ucas</code>, <code>.utoc</code>) from <code>…\Paks\~mods\</code>. For an alpha, delete the files that <code>old_pak_files.txt</code> lists instead.</li>
 </ul>
     <footer>
       <p>Source: <a href="https://github.com/devakm/OblivionRemastered_OOO" target="_blank" rel="noopener">github.com/devakm/OblivionRemastered_OOO</a> · Releases: <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases</a></p>

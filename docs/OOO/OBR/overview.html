@@ -67,6 +67,7 @@
     <h2>What&#x27;s new in beta1</h2>
 
     <div class="update">
+      <p><strong>Upgrading from an alpha:</strong> delete the old OOO paks before you install beta1, and start a new game to see every fix. See <a href="install.html#upgrade-beta1">Upgrading from an alpha to beta1</a>.</p>
       <p><strong>beta1 still requires &quot;UE4SS new&quot;</strong> (v3.0.1-1164) for RAX. See <a href="install.html">Install</a>.</p>
     </div>
 
@@ -76,12 +77,19 @@
       <li><strong>A hidden <a href="new-stuff.html#shadowscale-quest">Shadowscale quest</a>:</strong> Ocheeva&#x27;s &quot;Old Letter to Teinaava and Scar-Tail&quot; lies on the table in her quarters in the Cheydinhal Sanctuary. With it, finding the Shadowscale armor and weapons becomes a hidden quest that the journal does not track. The Shadowscales, the Argonian members of the Dark Brotherhood, each carry a Shadowscale Dagger; the rest of the set is random loot in rare containers. See <a href="new-stuff.html#shadowscale-quest">Quests</a>.</li>
       <li><strong>Existing sets:</strong> armor dropped on the ground shows its own set&#x27;s model in 35 armor sets (it showed the vanilla armor before). Ayleid, Obsidian and Light of Dawn weapons keep their full detail up close. Elven Night, Sky and Eldar armor lose their grime specks, and their helmets fit Khajiit. The Ancestral gauntlets&#x27; silver trim is cleaned up, and the back of the Ancestral Shield gets its own etched rim band, hardware and strap knotwork. The tainted Light of Dawn is less shiny and less orange, and the Ayleid pommel stones and longsword etching are redone.</li>
       <li><strong>Quest objects:</strong> in <a href="new-stuff.html#path-of-iron">A Path of Iron</a> the two Heaven&#x27;s Fury swords stand upright in the altar, and Vena&#x27;s grave slab is weathered stone like its gravestone. OOO&#x27;s 35 <a href="new-stuff.html#find-quests">wall notices</a> sit flat on their walls, with an Imperial Notice header in place of the Black Horse Courier masthead. All 35 were checked in game.</li>
-      <li><strong>Camps fit the Remastered ground:</strong> the Strid River Sylvan Ranger camp moves onto the Remastered ground, the West Kvatch camp (moved onto it in alpha93) is moved again, campfires burn at Smoke Hole, Strid River, West Kvatch, Ice Dragon Clan and Arctic Wolves&#x27; Clan camps, the ground under the tents at Smoke Hole, Strid River and West Kvatch has soil and no grass, and the snow, grass and rocks are cleared from Arctic Wolves&#x27; Clan Camp. At Ice Dragon Clan Camp the tents that stood on steep ground move to level ground, clutter is moved off the tent poles, and clan members no longer appear inside a tent or half buried beside the fire. At <a href="new-stuff.html#SeranCamp">Seran Camp</a> the ground under the OOO tents and bedrolls has soil and no grass, the plants that grew inside a tent are gone, and a floating rock sits on the ground. The slave guards&#x27; bedroll, sack and stool move off the steep hillside to the other side of the slave pen, and NPCs no longer walk into the cliff beside the pen. See <a href="new-stuff.html#camps">Camps</a>.<!-- TODO-BETA1: more camp navmesh and ground-paint fixes are still being added before the release; add them here from the release highlights --></li>
-      <li><strong>NPCs walk around OOO objects in Tamriel.</strong> The navigation data under OOO&#x27;s camps, dungeon entrances and clutter is rebuilt (32 cells), so NPCs path around tents and other objects instead of walking into them or getting stuck. Clan members at Arctic Wolves&#x27; Clan Camp walk through the camp and find their beds, and the Smoke Hole rangers no longer get stuck in their camp.</li>
+      <li><strong>Camps fit the Remastered ground:</strong> the Strid River Sylvan Ranger camp moves onto the Remastered ground, and the West Kvatch camp (moved onto it in alpha93) is moved again. Campfires burn at six OOO camps, and there is soil and no grass under OOO&#x27;s tents and bedrolls at the Smoke Hole, Strid River, West Kvatch, Nayon, Marsh-Punk and Seran camps. Snow covers the tents at the four Skyrim bandit camps in the Jerall Mountains, and <a href="new-stuff.html#SkyrimBanditCamps">two of them</a> no longer float over the slope. At <a href="new-stuff.html#ArcticWolvesCamp">Arctic Wolves&#x27; Clan Camp</a> Vyka&#x27;s clan lives in the camp; in alpha93 it gathered about 55 m up the mountain. At <a href="new-stuff.html#IceDragonCamp">Ice Dragon Clan Camp</a> two tents move to flatter ground, clan members no longer appear inside a tent or half buried, and the clan sits around the fire for dinner. At <a href="new-stuff.html#NayonCamp">Nayon Camp</a> three OOO tents and a table that never showed now appear. At <a href="new-stuff.html#SeranCamp">Seran Camp</a> the slave guards&#x27; spot moves off the steep hillside, and NPCs no longer walk into the cliff beside the slave pen. See <a href="new-stuff.html#camps">Camps</a>.</li>
+      <li><strong>All 17 OOO dungeons are rebuilt.</strong> NPCs open the inner doors and gates; they stopped at them before. Lights, bridges and walls that stood twice in the same place show once. Leaving <a href="new-stuff.html#Rosulas">Rosulas</a> puts you on the walkway in front of the door, not above the roof of the entrance. At <a href="new-stuff.html#Cehani">Cehani</a> the Bosmer rangers of the Smoke Hole camp no longer get stuck at the entrance, and they go inside to fight. At <a href="new-stuff.html#Arondar">Arondar</a> and <a href="new-stuff.html#Barastas">Barastas</a> the Sylvan enemies start inside the ruins, not above them. In the <a href="new-stuff.html#caves">smugglers&#x27; caves</a> the campfires, bedrolls, clutter and leftover traps are fixed.<!-- TODO-BETA1: dungeon navmesh, when MapClone confirms it in game --></li>
+      <li><strong>NPCs walk around OOO objects in Tamriel.</strong> The navigation data under OOO&#x27;s camps, dungeon entrances and clutter is rebuilt, so NPCs path around tents and other objects instead of walking into them or getting stuck. The Smoke Hole rangers walk through their camp instead of over their tents, and the clan at Arctic Wolves&#x27; Clan Camp patrols the camp and sleeps in its tents.</li>
       <li><strong>Road fix:</strong> OOO now carries the road network of the Unofficial Oblivion Remastered Patch, with 54 road points moved onto the Remastered ground and new road points that lead the Smoke Hole rangers to the road. Players with and without that patch get it.</li>
-      <li><strong>RAX: NPCs no longer lose their cuirass.</strong> The fix is on by default. To turn it off, put a file named <code>equipwatch.json</code> containing <code>{ &quot;torso_fix&quot;: false }</code> in <code>OblivionRemastered\Binaries\Win64\ue4ss\Mods\RAX\</code>. The default install has no RAX config file, so every fix is on and every debug log is off; the test settings are in <code>OblivionRemastered\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\RAX\</code>.</li>
+      <li><strong>RAX: NPCs wear the right armor.</strong> NPCs woken by combat no longer fight without their cuirass, and NPCs no longer show a shirt over a cuirass they wear. Both fixes are on by default. To turn one off, put a file named <code>equipwatch.json</code> containing <code>{ &quot;torso_fix&quot;: false }</code> or <code>{ &quot;slot_fix&quot;: false }</code> in <code>OblivionRemastered\Binaries\Win64\ue4ss\Mods\RAX\</code>. The default install has no RAX config file, so every fix is on and every debug log is off; the test settings are in <code>OblivionRemastered\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\RAX\</code>.</li>
     </ul>
-    <p><strong>Known quirks:</strong> a Blood Golem that has been hit can keep a fire-and-shock vapour around it for up to a minute, including after it dies.<!-- hidden 2026-12-13: alpha testers only; show again if a later release moves camp objects: A save that has already visited a camp can keep the old positions of some camp objects; a new game, or a save that never ran an earlier OOO alpha, shows the camps as intended. --></p>
+    <p><strong>Known issues:</strong></p>
+    <ul>
+      <li>The game can crash at the end of a loading screen, most often on the first few loads after new map files are installed. This crash is older than beta1.</li>
+      <li>Blood Clot Cave: the bonfires in the last chamber are far too tall.</li>
+      <li>Strid River and West Kvatch camps: one or two rangers float slightly above their bedrolls when they sleep.</li>
+      <li>A Blood Golem that has been hit can keep a fire-and-shock vapour around it for up to a minute, including after it dies.</li>
+    </ul>
 
     <h2>Previously: what was new in alpha93</h2>
 
@@ -144,7 +152,7 @@
 
     <h2>What is included in an OOORF release</h2>
 
-    <p>An OOORF release is a directory tree the user merges into their <code>Oblivion Remastered\</code> install. The latest build (<code>alpha93</code> · 334 files · 1.6 GiB) includes:</p>
+    <p>An OOORF release is a directory tree the user merges into their <code>Oblivion Remastered\</code> install. The latest build (<code>beta1</code> · TODO-BETA1-file-count files · TODO-BETA1-archive-size) includes:</p>
 
     <h3>Game-data overlay (<code>OblivionRemastered/Content/Dev/ObvData/Data/</code>)</h3>
 
@@ -193,15 +201,23 @@
 
     <h3>New Dungeons and Items - custom UE5 pak mods to add new dungeons, armor and weapons (<code>OblivionRemastered/Content/Paks/~mods/</code>)</h3>
 
-    <p>21 new interior maps. Almost all of these have working zone lighting, water, and working navmesh pathfinding. A few are generic empty maps for small locations where we could not easily build full UE5 map support. (<code>.pak</code> + <code>.ucas</code> + <code>.utoc</code>):</p>
+    <p>From beta1 this content installs as three pak sets. Each set is three files, <code>.pak</code> + <code>.ucas</code> + <code>.utoc</code>. They replace the loose paks of the alphas (97 in alpha93):</p>
+
+    <ul>
+      <li><code>OOO_Maps_P</code> — dungeon maps, camps, the ground and plants around them, and the navigation data for NPCs</li>
+      <li><code>OOO_Items_P</code> — armor, weapons and objects</li>
+      <li><code>OOO_Creatures_P</code> — creatures</li>
+    </ul>
+
+    <p><code>OOO_Maps_P</code> holds 21 new interior maps. Almost all of these have working zone lighting, water, and working navmesh pathfinding. A few are generic empty maps for small locations where we could not easily build full UE5 map support:</p>
 
     <p><code>L_Arondar_Map</code>, <code>L_Baras_Map</code>, <code>L_BloodClotCave_Map</code>, <code>L_BrokenToothCaveXX_Map</code>, <code>L_Cehan_Map</code>, <code>L_DeepCoverCav_Map</code>, <code>L_Dostares_Map</code>, <code>L_DrownedHopesCa_Map</code>, <code>L_GloomWayCaveXX_Map</code>, <code>L_GraveGroundCaveXX_Map</code>, <code>L_LipsTarn03_Map</code>, <code>L_NarindXXX_Map</code>, <code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>, <code>L_RedGillCave_Map</code>, <code>L_RosulasXX_Map</code>, <code>L_ThunderingSte_Map</code>, <code>L_VarastalXX_Map</code>, <code>L_Yele_Map</code>.</p>
 
-    <p>Plus two exterior fix paks: <code>GraveGroundExterior_P.{pak,ucas,utoc}</code> (added in alpha91) — foliage fixes for the Grave Ground Cave exterior cell; and <code>WestKvatchCampExterior_P.{pak,ucas,utoc}</code> (added in alpha93) — the West Kvatch Sylvan Ranger Camp moved onto the remaster&#x27;s terrain.</p>
+    <p>It also holds the outdoor work: OOO&#x27;s camps and the entrances of Cehani and Rosulas fitted to the Remastered ground, plants and rocks moved out of the way at the camps and at Grave Ground Cave, and the navigation data under OOO&#x27;s objects in Tamriel.</p>
 
     <h4>Per-dungeon validation status</h4>
 
-    <p>Each new dungeon goes through in-game validation passes (NPC pathfinding, water surface/swim behavior, REFR placement, ghost-object suppression, surface-flicker) before we mark it shippable. The four generic &quot;blank-room&quot; maps (<code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>) are utility shells and are not validated per-dungeon. <strong>Current state: all 17 dungeons are fully validated</strong> as of alpha92.</p>
+    <p>Each new dungeon goes through in-game validation passes (NPC pathfinding, water surface/swim behavior, REFR placement, ghost-object suppression, surface-flicker) before we mark it shippable. The four generic &quot;blank-room&quot; maps (<code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>) are utility shells and are not validated per-dungeon. <strong>Current state: all 17 dungeons are fully validated</strong> as of alpha92, and all 17 are rebuilt for beta1.</p>
 
     <table>
       <thead>
@@ -284,13 +300,11 @@
 
     <p><em>&quot;Validated&quot; means the dungeon has been walked end-to-end in-game and all applicable phases pass (NPC pathfinding, REFR positions, ghost-object suppression, surface-flicker, and water surface/swim behavior where applicable).</em></p>
 
-    <p><em>Known issue since alpha92, still present in alpha93: in the second zone of Gloom Way Cave, a burnt rubble pile shows large flames that classic Oblivion does not have. The flames cause no damage. The issue is logged for a fix.</em></p>
-
     <h4 id="item-sets">Custom cloned and retextured item sets</h4>
 
     <p>OOO has shipped many recolored Glass / Mithril / Elven / Leather / Fur armor families for a long time — their TES4 records, stats, and leveled-list placement are all in the main ESP. What was missing in OOORF builds before alpha90 was their dedicated UE5 appearance: the <strong>SyncMap</strong> (the authoritative FormID → UE5 asset binding in Oblivion Remastered) pointed all of these items at the original vanilla UE5 assets, so they rendered as ordinary Glass / Mithril / Elven / Leather / Fur in-game despite the rebalanced stats. Giving them their own look takes two steps: the <code>OblivionRemastered_ItemClone</code> pipeline clones the vanilla assets into a new, retextured set, and the SyncMap is then re-pointed from the originals to that new set. Alpha90 introduced this rebinding for Obsidian + BGlass + RGlass; alpha91 expanded it to 14 more sets and renamed the two armor-only Glass-based sets from alpha90 to clearer player-facing names (BGlass → Blue Glass, RGlass → Drakefired); <strong>alpha92 adds 21 more</strong>, including new Steel, Daedric, and Amelion families and the first Light of Dawn sword variants.</p>
 
-    <p>Each set ships as a matching <code>&lt;Set&gt;Items</code> + <code>&lt;Set&gt;Materials</code> pak pair, produced by the <code>OblivionRemastered_ItemClone</code> pipeline. <strong><a href="new-stuff.html">See the New Stuff page →</a></strong> for the full per-set tables (every item&#x27;s inventory icon, EDID, FormID, and UE5 form path). Or jump straight to a set from the gallery below — click any screenshot to land on that set&#x27;s section.</p>
+    <p>Each set is built as a matching <code>&lt;Set&gt;Items</code> + <code>&lt;Set&gt;Materials</code> pair by the <code>OblivionRemastered_ItemClone</code> pipeline. From beta1 all of them install in one pak set, <code>OOO_Items_P</code>. <strong><a href="new-stuff.html">See the New Stuff page →</a></strong> for the full per-set tables (every item&#x27;s inventory icon, EDID, FormID, and UE5 form path). Or jump straight to a set from the gallery below — click any screenshot to land on that set&#x27;s section.</p>
 
     <div class="item-gallery">
       <a href="new-stuff.html#Ancestral"><img src="images/refs/OBR-OOO-item-Ancestral-Armor_M-v14-sunlight.png" alt="Ancestral, in-game screenshot"><span>Ancestral</span></a>
