@@ -65,8 +65,8 @@ gate. RAX now stops NPCs woken by combat from fighting without their cuirass.
 
 7. **The camps** — anchor `a-b1-camps` (points at milestone 2026-11-15)
    The Remastered ground does not follow the ground OOO shaped for its camps. Camps were moved onto
-   the Remastered ground, the campfires burn, and at five camps the grass and snow under the tents
-   are gone. At Ice Dragon Clan Camp two tents on steep ground were moved to flatter ground, the
+   the Remastered ground, the campfires burn, and at six camps the grass under the tents
+   is gone. At Ice Dragon Clan Camp two tents on steep ground were moved to flatter ground, the
    snow under the tents was melted, and the clan members no longer appear inside a tent or half
    buried beside the fire.
 
@@ -78,10 +78,16 @@ gate. RAX now stops NPCs woken by combat from fighting without their cuirass.
 
 9. **NPC travel** — anchor `a-b1-travel` (points at milestone 2026-12-06, NPCs walk around OOO objects)
    The game's navigation data does not include the objects OOO adds to Tamriel, so NPCs walked into
-   them and stopped. The data under OOO objects was rebuilt in 32 cells: the Arctic Wolves' clan
-   members walk through their camp and find their beds, and the Smoke Hole rangers no longer get
-   stuck in theirs. On their trip to an Oblivion gate the Smoke Hole rangers went west toward Anvil
+   them and stopped. The data under OOO objects was rebuilt: the Arctic Wolves' clan members patrol
+   their camp and find their beds, and the Smoke Hole rangers walk through theirs instead of over the
+   tents. On their trip to an Oblivion gate the Smoke Hole rangers went west toward Anvil
    and ran in circles there; new road points now lead them to the gate.
+
+10. **The dungeons** — anchor `a-b1-dungeons` (points at milestone 2026-12-20, NPCs open the doors)
+   NPCs stopped at the inner doors and gates of OOO's dungeons, because the game did not match the doors in the
+   maps with OOO's doors. All 17 dungeons were rebuilt with matching objects. The way out of Rosulas, the
+   entrance of Cehani, the places where Sylvan enemies start, and the campfires and bedrolls in the smugglers'
+   caves were fixed in the same week.
 
 ### Milestones
 
@@ -416,8 +422,7 @@ NPCs find their way on the game's navigation data, and that data does not includ
 adds to Tamriel, so NPCs walked into OOO tents, clutter and dungeon entrances and stopped. The data
 under the Arctic Wolves' Clan Camp was rebuilt with the OOO objects cut out. On 2026-12-06 the clan
 members walked through the camp instead of around it, and every one of them found a bed and slept.
-The same rebuild was then made under OOO's camps, dungeon entrances and clutter across Tamriel, in
-32 cells.
+The same rebuild was then made under OOO's camps, dungeon entrances and clutter across Tamriel.
 
 - Images: none found (`X:\dev\OblivionRemastered_ItemClone\original\UE5_OOO_ItemsReference\` holds only two camp shots, `OBR-places-OOO-ArcticWolvesCamp-day.png` and `OBR-places-OOO-StridRiverCamp-night.png`, both used above)
 - Icons: none
@@ -544,6 +549,156 @@ was rebuilt, so NPCs no longer walk into the cliff. All of this was tested in ga
 - Images: `X:\dev\OblivionRemastered_MapClone\original\OOO_UE5_Places\OBR-place-OOO-SeranCamp-expanded-slavers.png` (already on New Stuff as `images/quests/OBR-place-OOO-SeranCamp-expanded-slavers.jpg`)
 - Icons: none
 - New Stuff: `#SeranCamp`, `#slavers-quest`
+
+#### 2026-12-16 — Nayon Camp and Marsh-Punk Camp  (id `dl-2026-12-16-nayon`)
+
+Three OOO tents, a table and two rocks at Nayon Camp never showed in the Remaster, because their records had
+no ID that links them to a Remastered model. The records now have one, and the tents and the table appear.
+Tall grass and bushes grew through the bedrolls at Nayon Camp and through OOO's two tents at Marsh-Punk Camp.
+The ground under them is now soil without grass. Marsh-Punk was confirmed in game on 2026-12-15 and Nayon on
+2026-12-16.
+
+- Sources: NAYON-T1, NAYON-T2, MARSHPUNK-T1
+- Images: none supplied
+- New Stuff: `#NayonCamp`, `#MarshPunkCamp`
+
+#### 2026-12-16 — Two more Skyrim bandit camps, and Hidden Camp  (id `dl-2026-12-16-bandits`)
+
+OOO flattened the ground under two small camps of Skyrim Bandits, one near Cloud Ruler Temple and one east of
+Hidden Camp. The Remastered ground kept its slope, so tents and stools floated by up to 1.9 m. The ground at
+both camps now has OOO's flat shape, and the rocks on it were laid on the new ground or removed. The fire east
+of Hidden Camp burned the player with no flames to see; a campfire now burns there. At Hidden Camp, two of the
+base game's tents had stakes in solid rock, and each moved about half a metre. All of this was confirmed in
+game on 2026-12-16.
+
+- Sources: ARCTIC1-T3-v4, ARCTIC3-T3-v4, ARCTIC3-T3-v5, HIDDEN-T1 RETEST1
+- Images: none supplied
+- New Stuff: `#SkyrimBanditCamps`
+
+#### 2026-12-17 — Snow on the tents  (id `dl-2026-12-17-snow`)
+
+The 16 tents at the four Skyrim bandit camps were plain cloth in the snow. They now use the game's snow-
+covered tents, and the snow on the ground comes up to them. This was confirmed in game at the two clan camps
+on 2026-12-17.
+
+- Sources: SNOWTENT-R2-T1, PAIRFIX-T2-v2
+- Images: none supplied
+- New Stuff: `#camps`
+
+#### 2026-12-18 — Dinner at Ice Dragon Clan Camp  (id `dl-2026-12-18-icedragon`)
+
+The fire at Ice Dragon Clan Camp stood in a steep gully, and three of its five stools were sunk in the slope.
+The floor of the gully is raised and level, and the stools stand around the fire. On 2026-12-18 the whole clan
+sat down there for dinner and later slept in its tents. A jewelry box and a nugget that hung about 22 m
+up in the air are now in Marlek's tent.
+
+- Sources: MARLEK-R2-T2, MARLEK-R3-T1
+- Images: none supplied
+- New Stuff: `#IceDragonCamp`
+
+#### 2026-12-19 — Snow at Arctic Wolves' Clan Camp  (id `dl-2026-12-19-arcticwolves`)
+
+The roof over Vyka's alchemy table was plain cloth. It is now one roof covered in snow. The snow on the ground
+reaches the walls of the tents and thins out toward the fire. This was confirmed in game on 2026-12-19.
+
+- Sources: SNOWROOF-T2, VYKASNOW-T3
+- Images: `images/places/OBR-place-OOO-ArcticWolvesClanCamp-final2.jpg`, `images/places/OBR-place-OOO-ArcticWolvesClanCamp-final1.jpg`, `images/places/OBR-place-OOO-ArcticWolvesClanCamp-VykaAlchemyTable.jpg`
+- New Stuff: `#ArcticWolvesCamp`
+
+#### 2026-12-20 — NPCs open the doors in OOO's dungeons  (id `a-b1-dungeons`)
+
+OOO's dungeon maps are copies of base-game maps, and their objects still carried the base game's IDs. No OOO
+door matched one, so the game made a second door that the player could use and NPCs could not. Lights, bridges
+and walls had the same fault, and many of them stood twice in the same place. About 8,300 objects in the 17
+dungeons now carry the ID of the OOO object they belong to. In Cehani, NPCs used both inner gates in game on
+2026-12-20: a Bosmer ranger opened the gate in his way and attacked the Sylvan Warsmer behind it. The doors of
+Arondar and Barastas were checked the same day, and those of the smugglers' caves by 2026-12-22.
+
+- Sources: MapClone docs/test-locations.md: CEHGATE-T1-v5, PAIRGEN-T1, PAIRGEN-T2
+- Images: none supplied
+- New Stuff: `#ruins`, `#caves`
+
+#### 2026-12-20 — The entrance and the treasury of Cehani  (id `dl-2026-12-20-cehani`)
+
+The paving in front of Cehani stood 60 to 113 cm over the slope, and an NPC can step up 44 cm, so Bosmer
+rangers from the Smoke Hole camp stood stuck at its edge. The ground on the downhill side is raised to meet
+the paving, and the navigation data there is rebuilt. The rangers now walk straight in and attack. Inside, the
+treasury chest cut into a curved wall and did not touch its shelf; it now sits on the shelf. Both were
+confirmed in game on 2026-12-20.
+
+- Sources: CEHLEDGE-T1, CEHCHEST-T1-v2
+- Images: none supplied
+- New Stuff: `#Cehani`
+
+#### 2026-12-20 — Sylvan enemies start inside the ruins  (id `dl-2026-12-20-sylvan`)
+
+When six levels of Arondar, Barastas and Narind were built for the Remaster, the points where the game starts
+enemies stayed about 85 m above them. Many Sylvan enemies started on top of the ruins, outside the walls, and
+some fell through the world. The 3,209 points now lie on the floors. This was confirmed in game in Arondar and
+Barastas on 2026-12-20.
+
+- Sources: SPAWNPGRD-T1 (Narind fixed in the data, not walked)
+- Images: none supplied
+- New Stuff: `#Arondar`, `#Barastas`
+
+#### 2026-12-21 — A day in the camps  (id `dl-2026-12-21-campnpcs`)
+
+The navigation data around OOO's camps and entrances was rebuilt once more, from the shape of the ground, the
+rocks and the OOO objects. On 2026-12-21 Vyka's clan patrolled its camp, Vyka sat down at her table, and all
+of them went to bed in their tents. The Ice Dragon clan patrolled, ate, slept and woke. The camps at West
+Kvatch and Strid River and the bandit camp near Cloud Ruler Temple were confirmed the same day.
+
+- Sources: NAVREBAKE-T1
+- Images: none supplied
+- New Stuff: `#camps`
+
+#### 2026-12-21 — The way out of Rosulas  (id `dl-2026-12-21-rosulas`)
+
+The exit of Rosulas placed the player above the roof of the entrance, because the exit point was behind the
+door, under the hillside. The exit point is now in front of the door, and the ground under the entrance is
+raised to support the walkway. The player now stands on the walkway after leaving. This was confirmed in game
+on 2026-12-21.
+
+- Sources: RSEXIT-T4-v2
+- Images: none supplied
+- New Stuff: `#Rosulas`
+
+#### 2026-12-21 — Drowned Hopes and Deep Cover  (id `dl-2026-12-21-caves`)
+
+Two base-game traps were left over in Drowned Hopes Cave, and their planks stopped the Argonians who swam
+past. Both traps are removed. In Deep Cover Cave, mud ran over one bedroll and another stood in the rock; both
+moved, and three mushrooms that floated or were buried stand on the cave floor. Drowned Hopes was confirmed in
+game on 2026-12-21 and Deep Cover on 2026-12-22.
+
+- Sources: DHCTRAP-T1-v1, PAIRGEN-T2, open-test-asks 4
+- Images: none supplied
+- New Stuff: `#caves`
+
+#### 2026-12-22 — RAX: a shirt over a cuirass  (id `dl-2026-12-22-slotfix`)
+
+An NPC could show a shirt while its inventory showed a cuirass equipped, because the game drew an older item
+than the one it had put on last. RAX now sends the newest equip request again. The fix covers one body slot at
+a time. An outfit that covers several, such as a robe, could still replace a cuirass, so three such outfits
+were taken off the Sylvan enemies' clothing list. The fix was confirmed in game on 2026-12-22 and is on by
+default.
+
+- Sources: RAX slot fix; VALENGEAR list change (its own logged test has no recorded result)
+- Images: none supplied
+- New Stuff: none
+
+#### 2026-12-22 — Gloom Way and Red Gill  (id `dl-2026-12-22-gloomway`)
+
+In Whispering Echoes Grotto, the lower part of Gloom Way Cave, one campfire burned the player with no flames
+to see, and its logs were inside the rock. A visible campfire now burns in the rock bowl. The fire pit burned
+as a full bonfire that did no damage, where classic OOO has small flames; it is now a glowing woodpile with
+one low flame that burns. Two bedrolls, one of them Yeshani's, stand on wooden platforms, and the barrels and
+crates rest on the rock. A pile of hay on the bench is gone, so the Argonians sit down to eat. In Red Gill
+Cave the campfire burned the player only from the east; now it burns from the west too. All of this was
+confirmed in game on 2026-12-22.
+
+- Sources: GWCFIRE-T1-v1, GWCCLUT-T1-v1, GWCBED-T1-v1, GWCGBF-T4-v1, open-test-asks 1, 2, 5
+- Images: `images/npcs/OBR-OOO-npc-Yeshani-GloomWayCave-WhisperingEchoes-ArgonianSmugglers.jpg`
+- New Stuff: `#GloomWay`
 
 #### [TODO: release date] — beta1 released
 
