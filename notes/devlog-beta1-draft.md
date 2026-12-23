@@ -87,7 +87,7 @@ gate. RAX now stops NPCs woken by combat from fighting without their cuirass.
    NPCs stopped at the inner doors and gates of OOO's dungeons, because the game did not match the doors in the
    maps with OOO's doors. All 17 dungeons were rebuilt with matching objects. The way out of Rosulas, the
    entrance of Cehani, the places where Sylvan enemies start, and the campfires and bedrolls in the smugglers'
-   caves were fixed in the same week.
+   caves were fixed in the same week, and NPCs now walk around the benches, crates and fires that OOO adds.
 
 ### Milestones
 
@@ -559,7 +559,7 @@ The ground under them is now soil without grass. Marsh-Punk was confirmed in gam
 2026-12-16.
 
 - Sources: NAYON-T1, NAYON-T2, MARSHPUNK-T1
-- Images: none supplied
+- Images: `images/places/OBR-place-OOO-MarshPunkCamp-expanded-slavers2.jpg`
 - New Stuff: `#NayonCamp`, `#MarshPunkCamp`
 
 #### 2026-12-16 — Two more Skyrim bandit camps, and Hidden Camp  (id `dl-2026-12-16-bandits`)
@@ -615,7 +615,7 @@ dungeons now carry the ID of the OOO object they belong to. In Cehani, NPCs used
 Arondar and Barastas were checked the same day, and those of the smugglers' caves by 2026-12-22.
 
 - Sources: MapClone docs/test-locations.md: CEHGATE-T1-v5, PAIRGEN-T1, PAIRGEN-T2
-- Images: none supplied
+- Images: `images/places/OBR-place-OOO-Cehani-BosmerRaid.jpg`
 - New Stuff: `#ruins`, `#caves`
 
 #### 2026-12-20 — The entrance and the treasury of Cehani  (id `dl-2026-12-20-cehani`)
@@ -638,7 +638,7 @@ some fell through the world. The 3,209 points now lie on the floors. This was co
 Barastas on 2026-12-20.
 
 - Sources: SPAWNPGRD-T1 (Narind fixed in the data, not walked)
-- Images: none supplied
+- Images: `images/places/OBR-place-OOO-Arondar-SylvanWarsmer.jpg`, `images/places/OBR-place-OOO-Arondar-SylvanLeader2.jpg`
 - New Stuff: `#Arondar`, `#Barastas`
 
 #### 2026-12-21 — A day in the camps  (id `dl-2026-12-21-campnpcs`)
@@ -649,7 +649,7 @@ of them went to bed in their tents. The Ice Dragon clan patrolled, ate, slept an
 Kvatch and Strid River and the bandit camp near Cloud Ruler Temple were confirmed the same day.
 
 - Sources: NAVREBAKE-T1
-- Images: none supplied
+- Images: `images/places/OBR-place-OOO-StridRiverCamp-Bosmer.jpg`, `images/places/OBR-place-OOO-WestKvatchCamp-Bosmer.jpg`
 - New Stuff: `#camps`
 
 #### 2026-12-21 — The way out of Rosulas  (id `dl-2026-12-21-rosulas`)
@@ -660,7 +660,7 @@ raised to support the walkway. The player now stands on the walkway after leavin
 on 2026-12-21.
 
 - Sources: RSEXIT-T4-v2
-- Images: none supplied
+- Images: `images/places/OBR-place-OOO-Rosulas.jpg`
 - New Stuff: `#Rosulas`
 
 #### 2026-12-21 — Drowned Hopes and Deep Cover  (id `dl-2026-12-21-caves`)
@@ -686,19 +686,32 @@ default.
 - Images: none supplied
 - New Stuff: none
 
-#### 2026-12-22 — Gloom Way and Red Gill  (id `dl-2026-12-22-gloomway`)
+#### 2026-12-22 — Gloom Way, Blood Clot and Red Gill  (id `dl-2026-12-22-gloomway`)
 
 In Whispering Echoes Grotto, the lower part of Gloom Way Cave, one campfire burned the player with no flames
 to see, and its logs were inside the rock. A visible campfire now burns in the rock bowl. The fire pit burned
 as a full bonfire that did no damage, where classic OOO has small flames; it is now a glowing woodpile with
 one low flame that burns. Two bedrolls, one of them Yeshani's, stand on wooden platforms, and the barrels and
 crates rest on the rock. A pile of hay on the bench is gone, so the Argonians sit down to eat. In Red Gill
-Cave the campfire burned the player only from the east; now it burns from the west too. All of this was
+Cave the campfire burned the player only from the east; now it burns from the west too. In the last chamber of Blood Clot Cave two bonfires burned far too tall; both are now low fires like the one in Gloom Way. All of this was
 confirmed in game on 2026-12-22.
 
 - Sources: GWCFIRE-T1-v1, GWCCLUT-T1-v1, GWCBED-T1-v1, GWCGBF-T4-v1, open-test-asks 1, 2, 5
-- Images: `images/npcs/OBR-OOO-npc-Yeshani-GloomWayCave-WhisperingEchoes-ArgonianSmugglers.jpg`
+- Images: `images/npcs/OBR-OOO-npc-Yeshani-GloomWayCave-WhisperingEchoes-ArgonianSmugglers.jpg`, `images/places/OBR-place-OOO-GloomWayCave-WhisperingEchoes-ArgonianSmugglers-Yeshani2.jpg`, `images/places/OBR-place-OOO-BloodClotCave.jpg`
 - New Stuff: `#GloomWay`
+
+#### 2026-12-22 — NPCs walk around the furniture in the dungeons  (id `dl-2026-12-22-dungeonnav`)
+
+The navigation data in OOO's dungeons came from the base-game maps they were copied from, so it did not
+include the benches, stools, crates, barrels and fires that OOO adds. NPCs got stuck on them, most of all in
+the last chamber of Blood Clot Cave and in Whispering Echoes Grotto. The data was rebuilt in the eleven levels
+where such objects stood in the way; the other 23 levels needed no change. On 2026-12-22 the Argonians of
+Blood Clot Cave chased the player through the whole level and back, and none got stuck. The other ten levels
+were confirmed the same day.
+
+- Sources: MapClone investigations/interior-navmesh, docs/test-locations.md: INAV-T1-v1, INAV-T2-v1, INAV-T3-v1, INAV-T4-v1
+- Images: `images/places/OBR-place-OOO-BloodClotCave-Smugglers.jpg`
+- New Stuff: `#caves`
 
 #### [TODO: release date] — beta1 released
 
