@@ -14,17 +14,20 @@ Image paths are the source files (the user's in-game screenshots). They would ne
 
 ### Intro paragraph
 
-beta1 was released on [TODO: release date]. It gives thirteen groups of OOO creatures
-their own look in place of a borrowed vanilla creature: Snow Leopards, Tundra Wolves, Arctic Bears,
-Gargoyles, Hell Hounds, ten kinds of golem, Bog Ogres, Jaguars, Snow Mountain Lions, Shadow Wolves,
-Frost Titans, the Shivering Isles wisps and the Dead Citizens of Passwall. It adds the Heaven's Fury
-armor, the Ancient Mithril weapons, the Heaven's Fury Longsword, the Shadowscale armor and weapons
-(called Ancient Harbinger in alpha93), the Worn Iron, Durable Iron and Worn Dwemer armor, the seven
-Goblin Tribal Shields and the Valen and Heavy Valen armor. Weapons keep their full detail up close,
-armor dropped on the ground shows its own set's model, the Path of Iron quest objects and OOO's 35
-wall notices stay where they belong, and the OOO camps are fitted to the Remastered ground. NPCs walk
-around OOO objects in Tamriel, and the Smoke Hole rangers follow new road points to an Oblivion
-gate. RAX now stops NPCs woken by combat from fighting without their cuirass.
+beta1 was released on TODO-BETA1-date. It gives thirteen groups of OOO creatures their own look in place
+of a borrowed vanilla creature: Snow Leopards, Tundra Wolves, Arctic Bears, Gargoyles, Hell Hounds, ten
+kinds of golem, Bog Ogres, Jaguars, Snow Mountain Lions, Shadow Wolves, Frost Titans, the Shivering Isles
+wisps and the Dead Citizens of Passwall. It adds the Heaven's Fury armor, the Ancient Mithril weapons,
+the Heaven's Fury Longsword, the Shadowscale armor and weapons (called Ancient Harbinger in alpha93), the
+Worn Iron, Durable Iron and Worn Dwemer armor, the seven Goblin Tribal Shields and the Valen and Heavy
+Valen armor. Weapons keep their full detail up close, armor dropped on the ground shows its own set's
+model, the Path of Iron quest objects and OOO's 35 wall notices stay in place, and snow covers the tents
+of the four Skyrim bandit camps. The landscape is changed at ten camps, so that they fit the Remastered
+ground. All 17 OOO dungeons are rebuilt, and NPCs open their inner doors and gates and walk around OOO's
+furniture. New navigation data lets NPCs walk around OOO objects in Tamriel too, and the Smoke Hole
+rangers follow new road points to an Oblivion gate. RAX fixes a base-game bug in how NPCs put on clothing
+and armor: NPCs woken by combat no longer fight without their cuirass, and NPCs show the cuirass they
+wear instead of a shirt.
 
 ### Arc cards
 
@@ -677,10 +680,10 @@ game on 2026-12-21 and Deep Cover on 2026-12-22.
 #### 2026-12-22 — RAX: a shirt over a cuirass  (id `dl-2026-12-22-slotfix`)
 
 An NPC could show a shirt while its inventory showed a cuirass equipped, because the game drew an older item
-than the one it had put on last. RAX now sends the newest equip request again. The fix covers one body slot at
-a time. An outfit that covers several, such as a robe, could still replace a cuirass, so three such outfits
-were taken off the Sylvan enemies' clothing list. The fix was confirmed in game on 2026-12-22 and is on by
-default.
+than the one it had put on last. Like the missing cuirass fixed on 2026-11-18, this is a bug in the base game.
+RAX now sends the newest equip request again. The fix covers one body slot at a time. An outfit that covers
+several, such as a robe, could still replace a cuirass, so three such outfits were taken off the Sylvan
+enemies' clothing list. The fix was confirmed in game on 2026-12-22 and is on by default.
 
 - Sources: RAX slot fix; VALENGEAR list change (its own logged test has no recorded result)
 - Images: none supplied
