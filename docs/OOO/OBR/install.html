@@ -39,24 +39,26 @@
 <p>5. In the right-pane plugin list, ensure <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> is checked. Optionally check any of the OptionalPatches that match your other mods.</p>
 <p>6. Sort load order with LOOT (or your preferred tool).</p>
 
-<h3>Optional test mods</h3>
+<h3 id="test-mods">Optional test mods</h3>
 
 <p><code>OblivionRemastered\alpha92_test_optional\</code> holds UE4SS mods that are not installed by default (<code>Begone</code>, <code>OOO_REFRFix</code>). Their install tree is intact: to enable one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>.</p>
 
 <p>It also holds the RAX debug settings (<code>Mods\RAX\spawnlog.json</code>, <code>streamwatch.json</code>, <code>equipwatch.json</code>). RAX needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off. Copy a file into the installed <code>…\Mods\RAX\</code> folder only to turn that log on.</p>
 
+<p><strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test. The options folder has the same text in <code>READ-FIRST-logging-warning.txt</code>.</p>
+
 <h3>Optional patches</h3>
 
 <p>To enable any OptionalPatch, <strong>drag the relevant <code>.esp</code> from <code>…\Data\OptionalPatches\</code> up into <code>…\Data\</code></strong> so the engine sees it. Repeat for each you want.</p>
 
-<p>If you&#x27;re on the Deluxe Edition, also replace the regular <code>…\Data\SyncMap\Oscuro&#x27;s_Oblivion_Overhaul.ini</code> with the one from <code>…\Data\OptionalPatches\SyncMap - DeluxeEdition\</code>.</p>
+<p><strong>Deluxe Edition:</strong> from beta1 you do not need to replace the SyncMap file any more. The one in <code>…\Data\OptionalPatches\SyncMap - DeluxeEdition\</code> is the same as the standard file.</p>
 
 <h2>Install — manual</h2>
 
 <p>1. Open the <code>.7z</code> in 7-Zip.</p>
 <p>2. Drag the contents of <code>OblivionRemastered\</code> into your <code>…\Oblivion Remastered\OblivionRemastered\</code> folder, accepting overwrites.</p>
 <p>3. (Optional) For each patch you want active, move its ESP from <code>…\Data\OptionalPatches\</code> up one level into <code>…\Data\</code>.</p>
-<p>4. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>.</p>
+<p>4. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The game may crash more often while logging is on: read the warning under <a href="#test-mods">Optional test mods</a> first.</p>
 <p>5. Launch the game once and check the logs (see <em>Verifying the install</em>).</p>
 
 <h2>Verifying the install</h2>
@@ -93,19 +95,13 @@
 
 <p>Run it again without <code>-WhatIf</code> to delete the files.</p>
 
-<p><strong>Saves:</strong> an existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all.</p>
-
-<h2>Updating from alpha92 or alpha92.1 to alpha93</h2>
-
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/alpha93" target="_blank" rel="noopener">alpha93</a> is a full install. It includes the alpha92.1 fixes, so you do not need alpha92.1. Extract <code>alpha93.7z</code> over your alpha92 or alpha92.1 install and accept the overwrites. MO2 users: install alpha93 as a mod in place of alpha92, and remove the alpha92.1 mod if you have it. alpha93 still requires &quot;UE4SS new&quot; (v3.0.1-1164).</p>
-
-<p><strong>West Kvatch Sylvan Ranger Camp in existing saves:</strong> alpha93 moves the camp onto the remaster&#x27;s terrain. A save records the Tamriel worldspace when the character first leaves the starter dungeon, so a save that left the starter dungeon with an earlier OOORF alpha installed keeps the old camp positions, and parts of the camp may still float. The corrected camp shows in a new game that has not yet left the starter dungeon, or in a save that never had an OOORF alpha installed (saves that only ran OOOR Slim count).</p>
+<p><strong>Saves:</strong> an existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all. OOOR Slim makes no world changes, so it does not count as an alpha.</p>
 
 <h2>Updating to a newer release</h2>
 
 <p>1. Download the new <code>.7z</code> from GitHub Releases.</p>
 <p>2. <strong>Recommended:</strong> review the diff doc on the release page (auto-generated from the manifest) to see which files changed — useful for spotting breaking changes ahead of time.</p>
-<p>3. Reinstall on top of the existing install (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
+<p>3. From an alpha, follow <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a> instead of these steps. From beta1 on, install the new release on top of the existing one (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
 <p>4. <strong>Save compatibility</strong>: most updates are compatible with existing saves, but check the per-release notes — any release that changes ESP record FormIDs or removes ESPs may require a clean save or a new game.</p>
 
 <h2>Uninstalling</h2>

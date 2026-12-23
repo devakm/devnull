@@ -70,19 +70,19 @@
     <p>OOORF&#x27;s <code>…\ObvData\Data\SyncMap\Oscuro&#x27;s_Oblivion_Overhaul.ini</code> is a list of <code>&lt;TES4 FormID hex&gt;=&lt;UE5 SoftObjectPath&gt;</code> lines. <strong>TesSyncMapInjector</strong> consumes this at load time and rebinds each FormID to its UE5 asset path — the bridge that lets ESP records point at UE5 meshes/blueprints.</p>
 
     <ul>
-      <li>Required to avoid invisible or missing assets and prevent game crashes when NPCs and creatures spawn. Also required for any new items like the bundled Obsidian set.</li>
+      <li>Required to avoid invisible or missing assets and prevent game crashes when NPCs and creatures spawn. Also required for any new items, like the bundled item sets.</li>
     </ul>
 
     <h3>UE4SS</h3>
 
     <p>The Unreal Engine 4 / 5 Scripting System. A loader for native DLL and Lua mods inside Unreal games.</p>
 
-    <p><strong>UE4SS — &quot;UE4SS new&quot;, v3.0.1-1164 or later (required from alpha92).</strong> Get it from the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>, under <strong>Update files</strong>, the file named <strong>&quot;UE4SS new&quot;</strong> (uploaded 10 Oct 2026). It installs over an existing UE4SS: overwrite the files.</p>
+    <p><strong>UE4SS — &quot;UE4SS new&quot;, v3.0.1-1164 (required from alpha92).</strong> Get it from the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>, under <strong>Update files</strong>, the file named <strong>&quot;UE4SS new&quot;</strong> (uploaded 10 Oct 2026). It installs over an existing UE4SS: overwrite the files.</p>
 
     <p>The <strong>&quot;UE4SS stable&quot;</strong> main file (3.0.1.a) is <strong>not supported</strong> from alpha92. OOORF&#x27;s <code>RAX</code> mod contains a native DLL built for one exact UE4SS version: the alpha92 <code>RAX</code> DLL is not safe on the old UE4SS, and the alpha91 <code>RAX</code> DLL is not safe on the new one. The UE4SS page warns that some older UE4SS mods may not work with &quot;UE4SS new&quot;; TesSyncMapInjector v0.1.8 and MagicLoader v2.9 work with it.</p>
 
     <ul>
-      <li>Required by <strong>TesSyncMapInjector</strong> (Lua) and <strong>RAX</strong> — both essential for normal play (SyncMap binding and custom-map loading respectively).</li>
+      <li>Required by <strong>TesSyncMapInjector</strong> (Lua) and <strong>RAX</strong> — both essential for normal play (SyncMap binding, and custom-map loading with six more fixes, respectively).</li>
       <li>Also used by the optional test mods <code>Begone</code> (development test recording / debugging) and <code>OOO_REFRFix</code> (save migration for users with existing saves on older alpha releases), if you deploy them.</li>
     </ul>
 
@@ -100,7 +100,7 @@
       <tbody>
         <tr>
           <td><code>RAX/</code></td>
-          <td>Allows loading of custom UE5 maps (the new <code>L_*_Map</code> dungeons). Native DLL (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164. Do not use it with any other UE4SS version.</td>
+          <td>Allows loading of custom UE5 maps (the new <code>L_*_Map</code> dungeons). It also fixes how the game handles leveled spells and leveled lists, gives each creature its own name, stats and loot when creatures share a model, pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on. All seven fixes are on by default. Native DLL (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164. Do not use it with any other UE4SS version.</td>
         </tr>
       </tbody>
     </table>
@@ -119,7 +119,7 @@
       <tbody>
         <tr>
           <td><code>OOO_DeluxeEdition.esp</code></td>
-          <td>Oblivion Remastered Deluxe Edition (extra cosmetic/content). Pair with <code>SyncMap - DeluxeEdition/</code> override.</td>
+          <td>Oblivion Remastered Deluxe Edition (extra cosmetic/content). From beta1 you do not need the <code>SyncMap - DeluxeEdition/</code> file with it.</td>
         </tr>
         <tr>
           <td><code>OOO_OOMC_Compatibility_Patch.esp</code></td>
@@ -138,7 +138,7 @@
 
     <h2>Optional test UE4SS mods (manual deploy)</h2>
 
-    <p>These run on UE4SS too, but are <strong>not required for normal play</strong>. They exist to support the OOORF alpha-testing workflow. From alpha92 they are <strong>not</strong> installed by default: they ship under <code>OblivionRemastered\alpha92_test_optional\</code> with their install tree intact. To use one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>OblivionRemastered\Binaries\Win64\ue4ss\Mods\</code>. Installing alpha92 over alpha91 does not remove the alpha91 copies; delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them.</p>
+    <p>These run on UE4SS too, but are <strong>not required for normal play</strong>. They exist to support the OOORF alpha-testing workflow. From alpha92 they are <strong>not</strong> installed by default: they ship under <code>OblivionRemastered\alpha92_test_optional\</code> with their install tree intact. To use one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>OblivionRemastered\Binaries\Win64\ue4ss\Mods\</code>. Installing alpha92 over alpha91 does not remove the alpha91 copies; delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them. <strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test.</p>
 
     <table>
       <thead>
@@ -150,7 +150,7 @@
       <tbody>
         <tr>
           <td><code>Begone/</code></td>
-          <td><strong>Test recording and debugging.</strong> Originally Begone hid UE5 ghost objects at runtime per <code>Config/OscurosOblivionOverhaul.json</code>; alpha90 baked that suppression into the map paks. From alpha92 Begone is log-only: it suppresses nothing. Its remaining use is capturing per-cell object inventories during alpha-test walkthroughs and checking suppression coverage when new map paks are built.</td>
+          <td><strong>Test recording and debugging.</strong> Originally Begone hid UE5 ghost objects at runtime per <code>Config/OscurosOblivionOverhaul.json</code>; alpha90 baked that suppression into the map paks. From alpha92 Begone is log-only: it suppresses nothing. From beta1 (v1.6.0) a spell cast logs nothing unless a <code>settings.json</code> turns it on; the alphas logged every cast. <strong>The game may crash more often while logging is on</strong>, so make a separate save first and turn the log off again directly after the test. Its remaining use is capturing per-cell object inventories during alpha-test walkthroughs and checking suppression coverage when new map paks are built.</td>
         </tr>
         <tr>
           <td><code>OOO_REFRFix/</code></td>
