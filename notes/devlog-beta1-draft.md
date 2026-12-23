@@ -635,7 +635,7 @@ confirmed in game on 2026-12-20.
 
 #### 2026-12-20 — Sylvan enemies start inside the ruins  (id `dl-2026-12-20-sylvan`)
 
-When six levels of Arondar, Barastas and Narind were built for the Remaster, the points where the game starts
+When six parts of Arondar, Barastas and Narind were built for the Remaster, the points where the game starts
 enemies stayed about 85 m above them. Many Sylvan enemies started on top of the ruins, outside the walls, and
 some fell through the world. The 3,209 points now lie on the floors. This was confirmed in game in Arondar and
 Barastas on 2026-12-20.
@@ -707,10 +707,8 @@ confirmed in game on 2026-12-22.
 
 The navigation data in OOO's dungeons came from the base-game maps they were copied from, so it did not
 include the benches, stools, crates, barrels and fires that OOO adds. NPCs got stuck on them, most of all in
-the last chamber of Blood Clot Cave and in Whispering Echoes Grotto. The data was rebuilt in the eleven levels
-where such objects stood in the way; the other 23 levels needed no change. On 2026-12-22 the Argonians of
-Blood Clot Cave chased the player through the whole level and back, and none got stuck. The other ten levels
-were confirmed the same day.
+the last chamber of Blood Clot Cave and in Whispering Echoes Grotto. Most of the dungeons have two or three parts, 34 in all. The data was rebuilt in the eleven parts where such objects stood in the way; the other 23 needed no change. On 2026-12-22 the Argonians of
+Blood Clot Cave chased the player through the whole of Blood Wound Deep and back, and none got stuck. The other ten parts were confirmed the same day.
 
 - Sources: MapClone investigations/interior-navmesh, docs/test-locations.md: INAV-T1-v1, INAV-T2-v1, INAV-T3-v1, INAV-T4-v1
 - Images: `images/places/OBR-place-OOO-BloodClotCave-Smugglers.jpg`
