@@ -43,9 +43,20 @@
 
 <p><code>OblivionRemastered\alpha92_test_optional\</code> holds UE4SS mods that are not installed by default (<code>Begone</code>, <code>OOO_REFRFix</code>). Their install tree is intact: to enable one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>.</p>
 
-<p>It also holds the RAX debug settings (<code>Mods\RAX\spawnlog.json</code>, <code>streamwatch.json</code>, <code>equipwatch.json</code>). RAX needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off. Copy a file into the installed <code>…\Mods\RAX\</code> folder only to turn that log on.</p>
+<h4 id="log-settings">Log settings</h4>
 
-<p><strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test. The options folder has the same text in <code>READ-FIRST-logging-warning.txt</code>.</p>
+<p>The folder <code>alpha92_test_optional\logging\</code> holds two ready-made sets of log settings for RAX and Begone: <code>light</code> is fine for a normal play session, <code>heavy</code> is only for when a developer asks for one. Normal play needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off.</p>
+
+<ul>
+<li><code>Mods\RAX\streamwatch.json</code> (light and heavy): the game&#x27;s map-streaming list, to trace a crash in map streaming</li>
+<li><code>Mods\RAX\spawnlog.json</code> (light and heavy): every creature and NPC as it spawns; the heavy file also writes positions and every roll of a spawn list</li>
+<li><code>Mods\RAX\equipwatch.json</code> (heavy): what nearby NPCs equip and wear</li>
+<li><code>Mods\Begone\settings.json</code> (light and heavy): the light file writes where you are at each spell you cast, the heavy file how NPCs move and find their way</li>
+</ul>
+
+<p>To turn a log on, close the game, copy <strong>one</strong> file from a set into the same folder under <code>…\Binaries\Win64\ue4ss\Mods\</code> (<code>Mods\RAX\</code> or <code>Mods\Begone\</code>), and start the game. The Begone file also needs the <code>Begone</code> folder installed and a folder <code>C:\Temp</code>. To turn the log off, close the game and delete the file.</p>
+
+<p><strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test. The options folder has the rules for a safe test in <code>READ-FIRST-logging-warning.txt</code>.</p>
 
 <h3>Optional patches</h3>
 
@@ -58,7 +69,7 @@
 <p>1. Open the <code>.7z</code> in 7-Zip.</p>
 <p>2. Drag the contents of <code>OblivionRemastered\</code> into your <code>…\Oblivion Remastered\OblivionRemastered\</code> folder, accepting overwrites.</p>
 <p>3. (Optional) For each patch you want active, move its ESP from <code>…\Data\OptionalPatches\</code> up one level into <code>…\Data\</code>.</p>
-<p>4. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The game may crash more often while logging is on: read the warning under <a href="#test-mods">Optional test mods</a> first.</p>
+<p>4. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The game may crash more often while logging is on: read the warning under <a href="#log-settings">Log settings</a> first.</p>
 <p>5. Launch the game once and check the logs (see <em>Verifying the install</em>).</p>
 
 <h2>Verifying the install</h2>
