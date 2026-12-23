@@ -23,11 +23,12 @@ Worn Iron, Durable Iron and Worn Dwemer armor, the seven Goblin Tribal Shields a
 Valen armor. Weapons keep their full detail up close, armor dropped on the ground shows its own set's
 model, the Path of Iron quest objects and OOO's 35 wall notices stay in place, and snow covers the tents
 of the four Skyrim bandit camps. The landscape is changed at ten camps, so that they fit the Remastered
-ground. All 17 OOO dungeons are rebuilt, and NPCs open their inner doors and gates and walk around OOO's
-furniture. New navigation data lets NPCs walk around OOO objects in Tamriel too, and the Smoke Hole
-rangers follow new road points to an Oblivion gate. RAX fixes a base-game bug in how NPCs put on clothing
-and armor: NPCs woken by combat no longer fight without their cuirass, and NPCs show the cuirass they
-wear instead of a shirt.
+ground. All 17 OOO dungeons are rebuilt. The base game has a bug that stops NPCs at interior doors a mod
+adds; in OOO's dungeons they now open the doors and gates, and they walk around OOO's furniture. New
+navigation data lets NPCs walk around OOO objects in Tamriel too, and the Smoke Hole rangers follow new
+road points to an Oblivion gate. RAX fixes another base-game bug, in how NPCs put on clothing and armor:
+NPCs woken by combat no longer fight without their cuirass, and NPCs show the cuirass they wear instead
+of a shirt.
 
 ### Arc cards
 
@@ -87,8 +88,7 @@ wear instead of a shirt.
    and ran in circles there; new road points now lead them to the gate.
 
 10. **The dungeons** — anchor `a-b1-dungeons` (points at milestone 2026-12-20, NPCs open the doors)
-   NPCs stopped at the inner doors and gates of OOO's dungeons, because the game did not match the doors in the
-   maps with OOO's doors. All 17 dungeons were rebuilt with matching objects. The way out of Rosulas, the
+   NPCs stopped at the inner doors and gates of OOO's dungeons, because of a base-game bug with interior doors that a mod adds. All 17 dungeons were rebuilt with matching objects. The way out of Rosulas, the
    entrance of Cehani, the places where Sylvan enemies start, and the campfires and bedrolls in the smugglers'
    caves were fixed in the same week, and NPCs now walk around the benches, crates and fires that OOO adds.
 
@@ -611,7 +611,7 @@ reaches the walls of the tents and thins out toward the fire. This was confirmed
 #### 2026-12-20 — NPCs open the doors in OOO's dungeons  (id `a-b1-dungeons`)
 
 OOO's dungeon maps are copies of base-game maps, and their objects still carried the base game's IDs. No OOO
-door matched one, so the game made a second door that the player could use and NPCs could not. Lights, bridges
+door matched one, so the game made a second door that the player could use and NPCs could not. This is a bug in how the base game handles interior doors that a mod adds. Lights, bridges
 and walls had the same fault, and many of them stood twice in the same place. About 8,300 objects in the 17
 dungeons now carry the ID of the OOO object they belong to. In Cehani, NPCs used both inner gates in game on
 2026-12-20: a Bosmer ranger opened the gate in his way and attacked the Sylvan Warsmer behind it. The doors of
