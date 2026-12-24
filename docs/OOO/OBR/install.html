@@ -45,16 +45,17 @@
 
 <h4 id="log-settings">Log settings</h4>
 
-<p>The folder <code>alpha92_test_optional\logging\</code> holds two ready-made sets of log settings for RAX and Begone: <code>light</code> is fine for a normal play session, <code>heavy</code> is only for when a developer asks for one. Normal play needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off.</p>
+<p>The folder <code>alpha92_test_optional\logging\</code> holds two ready-made sets of log settings for RAX, Begone and OOO_REFRFix: <code>light</code> is fine for a normal play session, <code>heavy</code> is only for when a developer asks for one. Normal play needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off.</p>
 
 <ul>
 <li><code>Mods\RAX\streamwatch.json</code> (light and heavy): the game&#x27;s map-streaming list, to trace a crash in map streaming</li>
 <li><code>Mods\RAX\spawnlog.json</code> (light and heavy): every creature and NPC as it spawns; the heavy file also writes positions and every roll of a spawn list</li>
 <li><code>Mods\RAX\equipwatch.json</code> (heavy): what nearby NPCs equip and wear</li>
 <li><code>Mods\Begone\settings.json</code> (light and heavy): the light file writes where you are at each spell you cast, the heavy file how NPCs move and find their way</li>
+<li><code>Mods\OOO_REFRFix\settings.json</code> (light and heavy): the light file writes the areas you enter and the actors the mod moves in an old save, the heavy file also every actor at each spell you cast</li>
 </ul>
 
-<p>To turn a log on, close the game, copy <strong>one</strong> file from a set into the same folder under <code>…\Binaries\Win64\ue4ss\Mods\</code> (<code>Mods\RAX\</code> or <code>Mods\Begone\</code>), and start the game. The Begone file also needs the <code>Begone</code> folder installed and a folder <code>C:\Temp</code>. To turn the log off, close the game and delete the file.</p>
+<p>To turn a log on, close the game, copy <strong>one</strong> file from a set into the same folder under <code>…\Binaries\Win64\ue4ss\Mods\</code> (<code>Mods\RAX\</code>, <code>Mods\Begone\</code> or <code>Mods\OOO_REFRFix\</code>), and start the game. The Begone and OOO_REFRFix files also need the folder of that mod installed and a folder <code>C:\Temp</code>. To turn the log off, close the game and delete the file.</p>
 
 <p><strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test. The options folder has the rules for a safe test in <code>READ-FIRST-logging-warning.txt</code>.</p>
 
