@@ -138,7 +138,7 @@
 
     <h2>Optional test UE4SS mods (manual deploy)</h2>
 
-    <p>These run on UE4SS too, but are <strong>not required for normal play</strong>. They exist to support the OOORF alpha-testing workflow. From alpha92 they are <strong>not</strong> installed by default: they ship under <code>OblivionRemastered\alpha92_test_optional\</code> with their install tree intact. To use one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>OblivionRemastered\Binaries\Win64\ue4ss\Mods\</code>. Installing alpha92 over alpha91 does not remove the alpha91 copies; delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them. The folder also holds two ready-made sets of log settings for RAX and Begone, <code>logging\light\</code> and <code>logging\heavy\</code> (steps on <a href="install.html#log-settings">Install</a>). <strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test.</p>
+    <p>These run on UE4SS too, but are <strong>not required for normal play</strong>. They exist to support the OOORF alpha-testing workflow. From alpha92 they are <strong>not</strong> installed by default: they ship under <code>OblivionRemastered\alpha92_test_optional\</code> with their install tree intact. To use one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>OblivionRemastered\Binaries\Win64\ue4ss\Mods\</code>. Installing alpha92 over alpha91 does not remove the alpha91 copies; delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them. The folder also holds two ready-made sets of log settings for RAX, Begone and OOO_REFRFix, <code>logging\light\</code> and <code>logging\heavy\</code> (steps on <a href="install.html#log-settings">Install</a>). <strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test.</p>
 
     <table>
       <thead>
@@ -154,7 +154,7 @@
         </tr>
         <tr>
           <td><code>OOO_REFRFix/</code></td>
-          <td>Save-file migration helper. Patches OOO reference placements that need runtime correction; see <code>Scripts/spawn_deltas.lua</code>. Only needed if you have existing saves carrying OOO references from older alpha releases.</td>
+          <td>Save-file migration helper. Patches OOO reference placements that need runtime correction; see <code>Scripts/spawn_deltas.lua</code>. Only needed if you have existing saves carrying OOO references from older alpha releases. From beta1 it writes a log only when a <code>settings.json</code> turns that on. <strong>The game may crash more often while logging is on.</strong></td>
         </tr>
       </tbody>
     </table>
