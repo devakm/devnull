@@ -44,6 +44,9 @@ page also works opened from disk: browsers block `fetch()` on `file://` pages. T
     python scripts/add_spawn_danger_release.py <ooo-spawn-heatmap.html> <tag> --date YYYY-MM-DD \
         --source "<the plugins in the load order that change creatures or leveled lists>"
 
+Build the heatmap with the tool from RAX commit `54dc5ec`: a later commit, `f17fdd0`, changed its
+data format, and this page cannot read the new one.
+
 ## If you genuinely want a page to be machine-owned again
 
 Remove its marker, move its content into the OOO repo's Markdown sources, and
