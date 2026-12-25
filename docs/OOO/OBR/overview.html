@@ -60,9 +60,24 @@
     <nav class="sticky-nav"><a href="../../index.html">devnull</a> | <a href="index.html">Home</a> | <a href="overview.html" class="highlight-text">Overview</a> | <a href="new-stuff.html">New Stuff</a> | <a href="devlog.html">Devlog</a> | <a href="changelog.html">Changelog</a> | <a href="install.html">Install</a> | <a href="dependencies.html">Dependencies</a> | <a href="spawn-danger.html">Spawn Danger</a> | <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">Downloads</a></nav>
     <h1>Overview — what OOORF bundles</h1>
 
-    <p><strong>Oscuro&#x27;s Oblivion Overhaul Remastered FULL</strong> (<strong>OOORF</strong>) is the Oblivion Remastered (UE5) re-release of the long-running <strong>Oscuro&#x27;s Oblivion Overhaul</strong> (OOO) gameplay mod, with Shivering Isles content extended to match.</p>
+    <p><strong>Oscuro&#x27;s Oblivion Overhaul Remastered FULL</strong> (<strong>OOORF</strong>) is the Oblivion Remastered (UE5) re-release of the long-running <strong>Oscuro&#x27;s Oblivion Overhaul</strong> (OOO) gameplay mod, with the Shivering Isles and DLC rebalance included. OOO has made classic Oblivion bigger, richer and more dangerous for many years. It adds places, quests, factions, creatures and gear, and the world no longer levels up with you forever: some places will kill a new character, and coming back stronger is worth it.</p>
+
+    <div class="note"><a href="new-stuff.html#places">17 dungeons and caves</a> · <a href="new-stuff.html#camps">10 camps</a> · <a href="new-stuff.html#journal-quests">6 journal quests</a> · <a href="new-stuff.html#non-journal-quests">many non-journal quests</a> · <a href="new-stuff.html#creatures">32 kinds of creature</a> · <a href="new-stuff.html#items">42 armor and weapon sets</a> · more than 80 books and letters</div>
 
     <p><em>Note: <strong>OOORF</strong> (this site) is the FULL edition. The acronym <strong>OOORS</strong> refers to the separate <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">Slim edition</a>.</em></p>
+
+    <h2 id="how-it-plays">How it plays</h2>
+
+    <ul>
+      <li><strong>The world has limits.</strong> Almost every enemy has a highest level. Ordinary bandits stop somewhere between 15 and 28, while a necromancer boss can reach 44. Road bandits no longer turn up in glass or daedric armor.</li>
+      <li><strong>Harder locks, better loot.</strong> A very hard lock is worth the picks at any level.</li>
+      <li><strong>Tougher fights.</strong> Enemies rush, dodge and attack more, and whole groups join in. Two-handed weapons do about twice the damage of the base game.</li>
+      <li><strong>Stronger attack spells.</strong> They hit harder and cost less magicka for their strength. Restore potions work over a few seconds, not at once.</li>
+      <li><strong>Slower growth.</strong> Skills rise at about a third of the normal speed (though Remastered interferes with some of the classic slowdown changes). Training and custom enchanting cost much more gold.</li>
+      <li><strong>Powered by <a href="#rax">RAX</a>.</strong> The bundled RAX mod, first made by Antrix, loads OOO&#x27;s fully custom UE5 dungeons from their own pak files. It also makes leveled spells work, and corrects creatures that show the wrong look or level and people who fight without the cuirass they own.</li>
+    </ul>
+    <p>Knights of the Nine, Mehrunes&#x27; Razor and the Shivering Isles are balanced to match.</p>
+    <p>Want the new balance without the new places, quests and people? That is <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">OOO Slim</a>. Use one or the other, not both.</p>
 
     <h2>What&#x27;s new in beta1</h2>
 
@@ -131,10 +146,10 @@
       <li><strong>Spawn level range (<a href="changelog.html#alpha93">since alpha93</a>):</strong> the game picks a spawn from the entries within 8 levels. Classic Oblivion counts those 8 levels down from the highest entry you qualify for. The remaster counts them down from your own level, so when your level falls between two entries it leaves out weaker creatures that should still appear. RAX uses the classic rule. This fix has no off switch.</li>
       <li><strong>Log settings:</strong> the default install has no RAX config file, so every fix is on and every debug log is off; ready-made log settings are in <code>OblivionRemastered\alpha92_test_optional\logging\</code> (steps on <a href="install.html#log-settings">Install</a>). <strong>The game may crash more often while logging is on</strong>, so make a separate save first and turn the log off again directly after the test.</li>
     </ul>
-    <p><strong>Known issues:</strong></p>
+    <p><strong>Known issues:</strong> This is a beta. It is feature complete, but only a small group has played it so far, and your reports will help.</p>
     <ul>
-      <li>The game can crash at the end of a loading screen, most often on the first few loads after new map files are installed. This crash is older than beta1.</li>
-      <li>Strid River and West Kvatch camps: one or two rangers float slightly above their bedrolls when they sleep.</li>
+      <li>The game can crash at the end of loading a save file, most often in the first few loads after you install, because UE4SS is rebuilding its cached changes. This crash is older than beta1. Keep trying and the issue will stop after a few attempts. As a general precaution for playing any mods, save often and always keep more than one save.</li>
+      <li>At the Strid River and West Kvatch camps, one or two rangers can float a little above their bedrolls when they sleep. This will be fixed in the next version.</li>
       <li>A Blood Golem that has been hit can keep a fire-and-shock vapour around it for up to a minute, including after it dies.</li>
     </ul>
 
@@ -229,7 +244,7 @@
         </tr>
         <tr>
           <td><code>OptionalPatches/OOO_UORP.esp</code></td>
-          <td>Compatibility for the <a href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener"> Unofficial Oblivion Remaster Patch.</a></td>
+          <td>Compatibility for the <a href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener"> Unofficial Oblivion Remastered Patch.</a></td>
         </tr>
         <tr>
           <td><code>OptionalPatches/OOO_UnlimitedRingsReduxPatch.esp</code></td>
@@ -408,7 +423,7 @@
     <ul>
       <li><strong>Obsidian</strong>: New items created from the Glass replacer <em><a href="https://www.nexusmods.com/oblivionremastered/mods/5019" target="_blank" rel="noopener">Bronze-Black Glass Armour and Weapons</a></em> by <a href="https://www.nexusmods.com/profile/SquigM/mods?gameId=7587" target="_blank" rel="noopener">SquigM</a>.</li>
       <li><strong>Blue Glass</strong>: New items created from the Glass replacer <em><a href="https://www.nexusmods.com/oblivionremastered/mods/4671" target="_blank" rel="noopener">Gold-Blue Glass Armour and Weapons</a></em> by <a href="https://www.nexusmods.com/profile/SquigM/mods?gameId=7587" target="_blank" rel="noopener">SquigM</a>.</li>
-      <li><strong>Drakefired</strong>: New items using Red glass mod of <em><a href="https://www.nexusmods.com/oblivionremastered/mods/556" target="_blank" rel="noopener">Blackened Steel Glass Armor and Weapons</a></em> replacer by <a href="https://www.nexusmods.com/profile/ProhagonCreations/mods?gameId=7587" target="_blank" rel="noopener">ProhagonCreations</a>.</li>
+      <li><strong>Drakefired</strong>: New items using Red glass mod of <em><a href="https://www.nexusmods.com/oblivionremastered/mods/556" target="_blank" rel="noopener">Blackened Steel Glass Armor and Weapons</a></em> replacer by <a href="https://www.nexusmods.com/profile/ProhagonCreations/mods?gameId=7587" target="_blank" rel="noopener">ProhagonCreations</a>. Parts of the set are by <a href="https://www.nexusmods.com/profile/SquigM/mods?gameId=7587" target="_blank" rel="noopener">SquigM</a>.</li>
       <li><strong>Dark Malachite Plated</strong>: New items created from the Glass replacer <em><a href="https://www.nexusmods.com/oblivionremastered/mods/556" target="_blank" rel="noopener">Blackened Steel Glass Armor and Weapons</a></em> by <a href="https://www.nexusmods.com/profile/ProhagonCreations/mods?gameId=7587" target="_blank" rel="noopener">ProhagonCreations</a>. Dark Malachite Plated uses its textures on the vanilla Glass material.</li>
     </ul>
     <p>All other sets: new armor sets, the Heaven&#x27;s Fury armor and weapons, the Light of Dawn sword, the Ayleid weapons, and the Goblin Tribal Shields, created by devakm with inspiration from classic OOO artists, as recolors of the relevant vanilla donor materials through the <code>OblivionRemastered_ItemClone</code> pipeline.</p>
@@ -437,7 +452,7 @@
 
     <h3>UE4SS Lua mods (<code>OblivionRemastered/Binaries/Win64/ue4ss/Mods/</code>)</h3>
 
-    <h4>Required for normal play</h4>
+    <h4 id="rax">Required for normal play</h4>
 
     <table>
       <thead>
@@ -449,7 +464,7 @@
       <tbody>
         <tr>
           <td><code>RAX/</code></td>
-          <td>Allows loading of new custom maps. Created by <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> to allow OOO to load custom UE5 maps. It also fixes how the game handles leveled spells and leveled lists, gives each creature its own name, stats and loot when creatures share a model, pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on. All seven fixes are on by default. Native DLL helper (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; do not use it with any other UE4SS version. Required.</td>
+          <td>Loads OOO&#x27;s fully custom UE5 dungeons from their own pak files. That was its first job: <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> created it to allow OOO to load custom UE5 maps. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. All seven fixes are on by default. Native DLL helper (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; do not use it with any other UE4SS version. Required.</td>
         </tr>
       </tbody>
     </table>
@@ -482,28 +497,31 @@
     <p>OOORF stands on the work of many people. Thank you to:</p>
 
     <ul>
-      <li><strong>Sotobrastos</strong> — creator of classic Oscuro&#x27;s Oblivion Overhaul.</li>
+      <li><strong>Sotobrastos</strong> — creator of <a href="https://www.nexusmods.com/oblivion/mods/15256" target="_blank" rel="noopener">classic Oscuro&#x27;s Oblivion Overhaul</a>, and all the authors named in its readme.</li>
       <li><strong>Walker In Shadows</strong> and <strong>CorePC</strong> — for keeping classic OOO supported over the years.</li>
       <li><strong>Saldron</strong> — classic OOO for Shivering Isles.</li>
-      <li><strong><a href="https://www.nexusmods.com/profile/SquigM/mods?gameId=7587" target="_blank" rel="noopener">SquigM</a></strong> — <a href="https://www.nexusmods.com/oblivionremastered/mods/4671" target="_blank" rel="noopener">Gold-Blue Glass Armour and Weapons</a> and <a href="https://www.nexusmods.com/oblivionremastered/mods/5019" target="_blank" rel="noopener">Bronze-Black Glass Armour and Weapons</a>, the bases of the Blue Glass and Obsidian sets.</li>
+      <li><strong><a href="https://www.nexusmods.com/profile/SquigM/mods?gameId=7587" target="_blank" rel="noopener">SquigM</a></strong> — <a href="https://www.nexusmods.com/oblivionremastered/mods/4671" target="_blank" rel="noopener">Gold-Blue Glass Armour and Weapons</a> and <a href="https://www.nexusmods.com/oblivionremastered/mods/5019" target="_blank" rel="noopener">Bronze-Black Glass Armour and Weapons</a>, the bases of the Blue Glass and Obsidian sets, and parts of Drakefired.</li>
       <li><strong><a href="https://www.nexusmods.com/profile/ProhagonCreations/mods?gameId=7587" target="_blank" rel="noopener">ProhagonCreations</a></strong> — <a href="https://www.nexusmods.com/oblivionremastered/mods/556" target="_blank" rel="noopener">Blackened Steel Glass Armor and Weapons</a>, the base of the Dark Malachite Plated and Drakefired sets.</li>
-      <li><strong>Antrix</strong> — for the inspiration and the initial version of RAX.</li>
+      <li><strong><a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a></strong> — for the inspiration and the first version of RAX.</li>
       <li><strong>Wrye</strong> — and all contributors to <a href="https://github.com/wrye-bash/wrye-bash" target="_blank" rel="noopener">Wrye Bash</a>.</li>
       <li><strong>VibrantLGBT</strong> — <a href="https://www.nexusmods.com/oblivionremastered/mods/1966" target="_blank" rel="noopener">MagicLoader</a>.</li>
       <li><strong>Godschildgaming</strong> — <a href="https://www.nexusmods.com/oblivionremastered/mods/1272" target="_blank" rel="noopener">TesSyncMapInjector</a>.</li>
       <li>The <strong>UE4SS</strong> team and contributors — <a href="https://github.com/UE4SS-RE/RE-UE4SS" target="_blank" rel="noopener">RE-UE4SS</a>.</li>
+      <li><strong>Niels Lohmann</strong> — <a href="https://github.com/nlohmann/json" target="_blank" rel="noopener">JSON for Modern C++</a>, used in RAX.</li>
       <li>The developers of <a href="https://github.com/4sval/FModel" target="_blank" rel="noopener">FModel</a> and <a href="https://github.com/trumank/retoc" target="_blank" rel="noopener">retoc</a>.</li>
       <li><strong>ElminsterAU</strong> and <strong>Robert</strong> — for the xEdit updates.</li>
       <li><strong>shadeMe</strong> — for the updates to CSE.</li>
-      <li><strong>Arthmoor</strong> — for the UOP and the UORP.</li>
+      <li><strong>Arthmoor</strong> — for the UOP and the <a href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">UORP</a>, including the road network.</li>
       <li><strong>Psymon</strong> — OOORF playtesting and Discord admin.</li>
       <li><strong>slowpard</strong> — Discord help.</li>
       <li><strong>Tripster</strong> — UE5 brainstorming.</li>
-      <li><strong>wxMichael</strong> — mesh fixes.</li>
+      <li><strong>wxMichael</strong> — the Seducer&#x27;s body mesh (from <a href="https://www.nexusmods.com/oblivionremastered/mods/4628" target="_blank" rel="noopener">ToastedMarshmallows Flame Atronach</a>) and mesh fixes, including the Elven helmets.</li>
       <li><strong>Davitto94</strong> — feedback.</li>
     </ul>
 
     <p>Special thanks to all the <a href="https://www.nexusmods.com/oblivion/mods/15256" target="_blank" rel="noopener">classic OOO</a> fans and contributors over the last 20+ years.</p>
+
+    <p id="ai-assisted"><strong>AI Assisted.</strong> Claude Code (Anthropic) was used for improvements to RAX, for two optional debugging tools (the lua Begone and OOO_REFRFix, which are not needed for regular play) and for the tools in our build pipelines, which are not included in this download. MOSS-Image was used to improve or generate some game textures and the Seducer was partly improved based on some concept pictures from MOSS-Image, which are not themselves included in the mod. Everything else was created by a human over 1.5 years of development and testing by a professional software developer who has been modding Oblivion and other Bethesda games for more than 20 years. Everything touched by Claude was vetted and extensively tested by a human.</p>
 
     <h2>Brief recap of the alpha releases so far</h2>
 

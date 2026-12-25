@@ -6,6 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OOORF — Install</title>
   <link rel="stylesheet" href="../../css/devnull-shared.css">
+  <style>
+    /* Example load order: a mod and its OOO patch share a color */
+    .load-order { background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 4px;
+      padding: 12px 16px; margin: 15px 0; overflow-x: auto; line-height: 1.5; font-family: 'Courier New', monospace; }
+    .load-order a, .load-order a:visited { text-decoration: underline; }
+    .load-order .lo-uorp, .load-order .lo-uorp:visited { color: #7FD08A; }
+    .load-order .lo-shade, .load-order .lo-shade:visited { color: #FFE066; }
+    .load-order .lo-rings, .load-order .lo-rings:visited { color: #7CB8FF; }
+    .load-order .lo-oomc, .load-order .lo-oomc:visited { color: #D79BFF; }
+  </style>
 </head>
 <body>
   <div class="container">
@@ -16,7 +26,9 @@
     <nav class="sticky-nav"><a href="../../index.html">devnull</a> | <a href="index.html">Home</a> | <a href="overview.html">Overview</a> | <a href="new-stuff.html">New Stuff</a> | <a href="devlog.html">Devlog</a> | <a href="changelog.html">Changelog</a> | <a href="install.html" class="highlight-text">Install</a> | <a href="dependencies.html">Dependencies</a> | <a href="spawn-danger.html">Spawn Danger</a> | <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">Downloads</a></nav>
     <h1>Installation</h1>
 
-<p><strong>First time?</strong> Install the <a href="dependencies.html">dependencies</a> (Oblivion Remastered, UE4SS, MagicLoader, TesSyncMapInjector) before installing OOORF.</p>
+<p><strong>First time?</strong> Install the <a href="dependencies.html">dependencies</a> (the Steam version of Oblivion Remastered, UE4SS, MagicLoader, TesSyncMapInjector) before installing OOORF.</p>
+
+<p><strong>What you need:</strong> the Steam version of the game (Game Pass is not supported) and about 4 GB of free space. An existing save works (see <a href="#saves">Saves</a>). You do not need the Deluxe Edition. Do not install OOORF together with <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">OOO Slim</a>: use one or the other, not both.</p>
 
 <div class="update">
 <p><strong>Upgrading from any alpha to beta1:</strong> delete the old OOO paks before you install, and start a new game to see every fix. The steps are in <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>.</p>
@@ -26,11 +38,15 @@
 
 <h2>Get the archive</h2>
 
-<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a>. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>).</p>
+<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a> or from <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a>. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>).</p>
+
+<p>The main file on Nexus Mods has the same game files, without the folder <code>alpha92_test_optional\</code> and without <code>OOOInstallerFloydian1.jpg</code>. That folder, with <code>Begone</code>, <code>OOO_REFRFix</code> and the log settings, is a separate optional file there, &quot;OOORF Debugging Tools&quot;. <code>old_pak_files.txt</code> is in both.</p>
 
 <p>beta1 installs three pak sets in <code>…\Content\Paks\~mods\</code>: <code>OOO_Maps_P</code> (dungeons, camps, ground and navigation data), <code>OOO_Items_P</code> (armor, weapons and objects) and <code>OOO_Creatures_P</code> (creatures). Each set is three files: <code>.pak</code>, <code>.ucas</code> and <code>.utoc</code>. They replace the loose paks of the alphas, 97 sets in alpha93.</p>
 
-<h2>Install — Mod Organizer 2 (recommended)</h2>
+<h2>Install — Mod Organizer 2</h2>
+
+<p>Mod managers such as Mod Organizer 2 and Vortex should work, but they are not tested and not required. You can also <a href="#manual">install by hand</a>.</p>
 
 <p>1. In MO2, <strong>Add a new mod</strong> → <strong>Install a new mod from archive</strong>.</p>
 <p>2. Select the OOORF <code>.7z</code> you downloaded.</p>
@@ -61,21 +77,65 @@
 
 <h3 id="optional-patches">Optional patches</h3>
 
-<p>To enable any OptionalPatch, <strong>drag the relevant <code>.esp</code> from <code>…\Data\OptionalPatches\</code> up into <code>…\Data\</code></strong> so the engine sees it. Repeat for each you want.</p>
+<p>To enable any OptionalPatch, <strong>drag the relevant <code>.esp</code> from <code>…\Data\OptionalPatches\</code> up into <code>…\Data\</code></strong> so the engine sees it. In a manual install, also add it to <code>Plugins.txt</code> below the main plugin (see the <a href="#load-order">example load order</a>). Repeat for each you want.</p>
+
+<ul>
+<li><code>OOO_DeluxeEdition.esp</code>: for the Deluxe Edition</li>
+<li><code>OOO_UORP.esp</code>: for the <a href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">Unofficial Oblivion Remastered Patch</a></li>
+<li><code>OOO_OOMC_<wbr>Compatibility_Patch.esp</code>: for <a href="https://www.nexusmods.com/oblivionremastered/mods/4992" target="_blank" rel="noopener">Opulent Outfits: Mages of Cyrodiil</a></li>
+<li><code>OOO_<wbr>UnlimitedRingsReduxPatch.esp</code>: for <a href="https://www.nexusmods.com/oblivionremastered/mods/2457" target="_blank" rel="noopener">Unlimited Rings Redux</a></li>
+<li><code>OOO_NoSeducers.esp</code>: leaves the <a href="new-stuff.html#Seducer">Seducer</a> out</li>
+</ul>
 
 <p><strong>Deluxe Edition:</strong> from beta1 you do not need to replace the SyncMap file any more. The one in <code>…\Data\OptionalPatches\SyncMap - DeluxeEdition\</code> is the same as the standard file.</p>
 
 <p><strong>No Seducers:</strong> <code>OOO_NoSeducers.esp</code> keeps the <a href="new-stuff.html#Seducer">Seducer</a> out of OOO&#x27;s spawn lists, for players who do not want to meet her. Enable it in the same way, and load it below <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code>.</p>
 
-<h2>Install — manual</h2>
+<p><strong>Recommended:</strong> <a href="https://www.nexusmods.com/oblivionremastered/mods/1667" target="_blank" rel="noopener">Shade&#x27;s Saddlebags</a>. You will need this to carry all the great loot you find if you survive.</p>
+
+<h2 id="manual">Install — manual</h2>
 
 <p>1. Open the <code>.7z</code> in 7-Zip.</p>
 <p>2. Drag the contents of <code>OblivionRemastered\</code> into your <code>…\Oblivion Remastered\OblivionRemastered\</code> folder, accepting overwrites.</p>
-<p>3. (Optional) For each patch you want active, move its ESP from <code>…\Data\OptionalPatches\</code> up one level into <code>…\Data\</code>.</p>
-<p>4. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The game may crash more often while logging is on: read the warning under <a href="#log-settings">Log settings</a> first.</p>
-<p>5. Launch the game once and check the logs (see <em>Verifying the install</em>).</p>
+<p>3. Open <code>Plugins.txt</code> in <code>OblivionRemastered\<wbr>Content\<wbr>Dev\<wbr>ObvData\<wbr>Data\</code> and add this line at the end: <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (see the <a href="#load-order">example load order</a> below).</p>
+<p>4. (Optional) For each patch you want active, move its ESP from <code>…\Data\OptionalPatches\</code> up one level into <code>…\Data\</code>, and add it to <code>Plugins.txt</code> below the main plugin.</p>
+<p>5. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The game may crash more often while logging is on: read the warning under <a href="#log-settings">Log settings</a> first.</p>
+<p>6. Run MagicLoader, then start the game.</p>
+<p>7. Check the logs after the first launch (see <a href="#verify">Verifying the install</a>).</p>
 
-<h2>Verifying the install</h2>
+<h3 id="load-order">Example load order</h3>
+
+<p>This is <code>Plugins.txt</code> with the game&#x27;s own files first, then the Unofficial Patch, then OOORF, then other mods. Leave out every line that you have no file for.</p>
+
+<p>Colored lines are mods we recommend. They are optional. Click a name to open its page. The OOO patch for a mod has the same color as the mod.</p>
+
+<pre class="load-order">Oblivion.esm
+DLCBattlehornCastle.esp
+DLCFrostcrag.esp
+DLCHorseArmor.esp
+DLCMehrunesRazor.esp
+DLCOrrery.esp
+DLCShiveringIsles.esp
+DLCSpellTomes.esp
+DLCThievesDen.esp
+DLCVileLair.esp
+Knights.esp
+AltarESPMain.esp
+AltarDeluxe.esp
+<a class="lo-uorp" href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">Unofficial Oblivion Remastered Patch.esp</a>
+<a class="lo-uorp" href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">Unofficial Oblivion Remastered Patch - Deluxe.esp</a>
+<strong>Oscuro&#x27;s_Oblivion_Overhaul.esp</strong>
+<a class="lo-shade" href="https://www.nexusmods.com/oblivionremastered/mods/1667" target="_blank" rel="noopener">Shades_Simple_Saddlebags.esp</a>
+<a class="lo-rings" href="https://www.nexusmods.com/oblivionremastered/mods/2457" target="_blank" rel="noopener">UnlimitedRingsRedux.esp</a>
+<a class="lo-oomc" href="https://www.nexusmods.com/oblivionremastered/mods/4992" target="_blank" rel="noopener">OOMC_ImperialCityMages.esp</a>
+<span class="lo-oomc">OOO_OOMC_Compatibility_Patch.esp</span>
+<span class="lo-rings">OOO_UnlimitedRingsReduxPatch.esp</span>
+OOO_DeluxeEdition.esp
+<span class="lo-uorp">OOO_UORP.esp</span></pre>
+
+<p>The patches that start with <code>OOO_</code> go last, below the main plugin and below the mod that each one is for.</p>
+
+<h2 id="verify">Verifying the install</h2>
 
 <p>After the first launch, <code>&lt;game&gt;\OblivionRemastered\Binaries\Win64\ue4ss\UE4SS.log</code> should contain these lines:</p>
 
@@ -109,11 +169,11 @@
 
 <p>Run it again without <code>-WhatIf</code> to delete the files.</p>
 
-<p><strong>Saves:</strong> an existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all. OOOR Slim makes no world changes, so it does not count as an alpha.</p>
+<p id="saves"><strong>Saves:</strong> an existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all. OOOR Slim makes no world changes, so it does not count as an alpha.</p>
 
 <h2>Updating to a newer release</h2>
 
-<p>1. Download the new <code>.7z</code> from GitHub Releases.</p>
+<p>1. Download the new <code>.7z</code> from GitHub Releases or <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a>.</p>
 <p>2. <strong>Recommended:</strong> review the diff doc on the release page (auto-generated from the manifest) to see which files changed — useful for spotting breaking changes ahead of time.</p>
 <p>3. From an alpha, follow <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a> instead of these steps. From beta1 on, install the new release on top of the existing one (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
 <p>4. <strong>Save compatibility</strong>: most updates are compatible with existing saves, but check the per-release notes — any release that changes ESP record FormIDs or removes ESPs may require a clean save or a new game.</p>
@@ -122,7 +182,7 @@
 
 <ul>
 <li><strong>MO2</strong>: deactivate the mod entry, optionally delete it.</li>
-<li><strong>Manual</strong>: delete the <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> from <code>…\Data\</code>, the matching <code>MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_*.json</code>, the <code>SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>, the RAX mod folder <code>…\Binaries\Win64\ue4ss\Mods\RAX\</code>, and the nine files <code>OOO_Maps_P</code>, <code>OOO_Items_P</code> and <code>OOO_Creatures_P</code> (<code>.pak</code>, <code>.ucas</code>, <code>.utoc</code>) from <code>…\Paks\~mods\</code>. For an alpha, delete the files that <code>old_pak_files.txt</code> lists instead.</li>
+<li><strong>Manual</strong>: delete the <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> from <code>…\Data\</code> and its line from <code>Plugins.txt</code>, the matching <code>MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_*.json</code>, the <code>SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>, the RAX mod folder <code>…\Binaries\Win64\ue4ss\Mods\RAX\</code>, and the nine files <code>OOO_Maps_P</code>, <code>OOO_Items_P</code> and <code>OOO_Creatures_P</code> (<code>.pak</code>, <code>.ucas</code>, <code>.utoc</code>) from <code>…\Paks\~mods\</code>. For an alpha, delete the files that <code>old_pak_files.txt</code> lists instead.</li>
 </ul>
     <footer>
       <p>Source: <a href="https://github.com/devakm/OblivionRemastered_OOO" target="_blank" rel="noopener">github.com/devakm/OblivionRemastered_OOO</a> · Releases: <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases</a></p>
