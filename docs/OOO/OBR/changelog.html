@@ -17,17 +17,18 @@
     <h2>Per-release changes</h2>
 <p>Newest first. Click a release name in the index to jump to it.</p>
 <hr><h2 id="beta1">beta1</h2>
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/TODO-BETA1-tag" target="_blank" rel="noopener">Download</a></p>
+<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta1" target="_blank" rel="noopener">Download</a></p>
 
 <h2>Summary</h2>
 
-<!-- TODO-BETA1: file counts from the beta1 per-release notes after release.py -->
 <ul>
-<li><strong>Added:</strong> TODO-BETA1-counts</li>
-<li><strong>Removed:</strong> TODO-BETA1-counts</li>
-<li><strong>Changed:</strong> TODO-BETA1-counts</li>
-<li><strong>Unchanged:</strong> TODO-BETA1-counts</li>
+<li><strong>Added:</strong> 191</li>
+<li><strong>Removed:</strong> 0</li>
+<li><strong>Changed:</strong> 147</li>
+<li><strong>Unchanged:</strong> 187</li>
 </ul>
+
+<p>These numbers count the 525 separate files behind the release (334 in alpha93), not the 64 files in the download, because beta1 packs the loose paks into three sets.</p>
 
 <h3>The main changes</h3>
 
@@ -84,7 +85,19 @@
 <li><strong>Begone (optional test mod) is quiet by default:</strong> from v1.6.0 a spell cast logs nothing unless a <code>settings.json</code> turns it on; the alphas logged every cast. The options folder has a new file, <code>READ-FIRST-logging-warning.txt</code>, with the steps for the RAX, Begone and OOO_REFRFix logs and the rules for a safe test.</li>
 <li><strong>OOO_REFRFix (optional, for saves started on an older alpha)</strong> writes no log unless a <code>settings.json</code> turns it on. The alphas logged every spell cast. It also no longer moves you to the wrong door inside <a href="new-stuff.html#Narind">Narind</a> and <a href="new-stuff.html#BloodClot">Blood Clot Cave</a>.</li>
 <li><strong>Deluxe Edition: no SyncMap swap any more.</strong> The file in <code>OptionalPatches\SyncMap - DeluxeEdition\</code> is now the same as the standard one, because the sets that used Deluxe Edition models have their own.</li>
-<!-- TODO-BETA1: SyncMap and ESP record lines from the beta1 per-release notes -->
+<li><strong>SyncMap:</strong> 415 asset remappings (+10 -0).
+<ul>
+<li>328 creatures. 179 of them point at the new creature art. The other 149 now point at the base-game creature that matches them. In alpha93, 38 wolves used the dog, 13 brown bears used the black bear, 8 does used the buck, 2 rams used the plain sheep, 38 minotaurs and Minotaur Lords all used one minotaur, 25 horses shared one test creature, 20 zombies shared another, and 4 goblin shamans and a goblin warlord used other goblins.</li>
+<li>49 armor pieces, 20 weapons and 8 Heaven&#x27;s Fury quest objects point at the new sets, and 10 wall notices at the new notice.</li>
+<li>The 10 new rows are the four Seducers, the four Greater Hell Hounds, the Old Letter to Teinaava and Scar-Tail, and a tent roof.</li>
+</ul></li>
+<li><strong>ESP records:</strong>
+<ul>
+<li><code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> adds eight creatures (four Seducers and four Greater Hell Hounds), a leveled creature list for the Greater Hell Hounds, the Old Letter, a tent roof, the Tamriel road network, and the Passwall worldspace record with the six places of the Dead Citizens.</li>
+<li>25 leveled creature lists change: the Seducer&#x27;s own list and the 24 lists that now hold it. Six of these also hold the Greater Hell Hounds.</li>
+<li>The 6 armor and 9 weapon records of Ancient Harbinger are renamed to Shadowscale, with new names in the MagicLoader files. The names of the ten Dead Citizens of Passwall moved to localized strings.</li>
+<li><code>OOO_DeluxeEdition.esp</code> loses 12 armor records (Heaven&#x27;s Fury and Ancient Harbinger), because both sets have their own models. <code>OOO_UORP.esp</code> adds the same road network as the main plugin. <code>OOO_NoSeducers.esp</code> is new, with 25 leveled creature lists.</li>
+</ul></li>
 </ul>
 
 <h3>Known issues</h3>
@@ -95,8 +108,355 @@
 <li>A Blood Golem that has been hit can keep a fire-and-shock vapour around it for up to a minute, including after it dies.</li>
 </ul>
 
-<!-- TODO-BETA1: Added / Removed / Changed file lists from the beta1 per-release notes after release.py -->
-<p>TODO-BETA1-file-lists</p>
+<h2>Added</h2>
+
+<p>The pak files in these two lists are inside the three pak sets of the download: <code>OOO_Creatures_P</code> (14 loose paks, 552 MiB), <code>OOO_Items_P</code> (94, 2.3 GiB) and <code>OOO_Maps_P</code> (49, 758 MiB).</p>
+
+<ul>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/OptionalPatches/OOO_NoSeducers.esp</code> (14.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncientMithrilItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncientMithrilItems.ucas</code> (6.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncientMithrilItems.utoc</code> (1.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncientMithrilMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncientMithrilMaterials.ucas</code> (108.9 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncientMithrilMaterials.utoc</code> (30.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticBearCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticBearCreature.ucas</code> (22.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticBearCreature.utoc</code> (5.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp1Exterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp1Exterior_P.ucas</code> (2.7 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp1Exterior_P.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp1Landscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp1Landscape_P.ucas</code> (19.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp1Landscape_P.utoc</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp3Exterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp3Exterior_P.ucas</code> (22.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp3Exterior_P.utoc</code> (4.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp3Landscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp3Landscape_P.ucas</code> (19.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticCamp3Landscape_P.utoc</code> (4.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticWolvesLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticWolvesLandscape_P.ucas</code> (19.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticWolvesLandscape_P.utoc</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BogOgreCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BogOgreCreature.ucas</code> (19.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BogOgreCreature.utoc</code> (6.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableIronItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableIronItems.ucas</code> (7.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableIronItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableIronMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableIronMaterials.ucas</code> (27.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableIronMaterials.utoc</code> (13.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/FrostTitanCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/FrostTitanCreature.ucas</code> (12.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/FrostTitanCreature.utoc</code> (3.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GargoyleCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GargoyleCreature.ucas</code> (39.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GargoyleCreature.utoc</code> (10.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoblinTribalShieldsItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoblinTribalShieldsItems.ucas</code> (7.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoblinTribalShieldsItems.utoc</code> (1.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoblinTribalShieldsMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoblinTribalShieldsMaterials.ucas</code> (109.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoblinTribalShieldsMaterials.utoc</code> (27.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GolemCreatures.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GolemCreatures.ucas</code> (177.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GolemCreatures.utoc</code> (43.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryActivators.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryActivators.ucas</code> (36.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryActivators.utoc</code> (2.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryItems.ucas</code> (5.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryLongswordItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryLongswordItems.ucas</code> (924 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryLongswordItems.utoc</code> (515 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryLongswordMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryLongswordMaterials.ucas</code> (17.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryLongswordMaterials.utoc</code> (5.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryMaterials.ucas</code> (32.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HeavensFuryMaterials.utoc</code> (13.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HellHoundCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HellHoundCreature.ucas</code> (4.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HellHoundCreature.utoc</code> (1.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HiddenCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HiddenCampExterior_P.ucas</code> (176.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/HiddenCampExterior_P.utoc</code> (571 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LeopardCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LeopardCreature.ucas</code> (15.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LeopardCreature.utoc</code> (4.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarlekCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarlekCampExterior_P.ucas</code> (595.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarlekCampExterior_P.utoc</code> (655 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarlekLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarlekLandscape_P.ucas</code> (20.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarlekLandscape_P.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarshPunkCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarshPunkCampExterior_P.ucas</code> (34.7 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarshPunkCampExterior_P.utoc</code> (7.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarshPunkLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarshPunkLandscape_P.ucas</code> (22.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MarshPunkLandscape_P.utoc</code> (4.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MelusGraveExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MelusGraveExterior_P.ucas</code> (30.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/MelusGraveExterior_P.utoc</code> (6.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NarindExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NarindExterior_P.ucas</code> (152.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NarindExterior_P.utoc</code> (571 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonCampExterior_P.ucas</code> (45.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonCampExterior_P.utoc</code> (9.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonCampNorthExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonCampNorthExterior_P.ucas</code> (32.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonCampNorthExterior_P.utoc</code> (6.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonLandscape_P.ucas</code> (41.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NayonLandscape_P.utoc</code> (8.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOExteriorNavmesh_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOExteriorNavmesh_P.ucas</code> (74.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOExteriorNavmesh_P.utoc</code> (17.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOWallNotices.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOWallNotices.ucas</code> (2.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOWallNotices.utoc</code> (1.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOWispColours.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOWispColours.ucas</code> (11.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOOWispColours.utoc</code> (13.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOO_CampAssets.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOO_CampAssets.ucas</code> (27.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/OOO_CampAssets.utoc</code> (6.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/PasswallHumanCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/PasswallHumanCreature.ucas</code> (21.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/PasswallHumanCreature.utoc</code> (9.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeducerCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeducerCreature.ucas</code> (173.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeducerCreature.utoc</code> (43.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeranCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeranCampExterior_P.ucas</code> (24.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeranCampExterior_P.utoc</code> (5.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeranLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeranLandscape_P.ucas</code> (22.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SeranLandscape_P.utoc</code> (4.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowscaleItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowscaleItems.ucas</code> (12.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowscaleItems.utoc</code> (2.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowscaleMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowscaleMaterials.ucas</code> (258.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowscaleMaterials.utoc</code> (69.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SmokeHoleCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SmokeHoleCampExterior_P.ucas</code> (26.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SmokeHoleCampExterior_P.utoc</code> (5.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SmokeHoleLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SmokeHoleLandscape_P.ucas</code> (22.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SmokeHoleLandscape_P.utoc</code> (4.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SnowLeopardCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SnowLeopardCreature.ucas</code> (15.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SnowLeopardCreature.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SnowMountainLionCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SnowMountainLionCreature.ucas</code> (15.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/SnowMountainLionCreature.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/StridRiverCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/StridRiverCampExterior_P.ucas</code> (13.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/StridRiverCampExterior_P.utoc</code> (3.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/StridRiverLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/StridRiverLandscape_P.ucas</code> (21.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/StridRiverLandscape_P.utoc</code> (4.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/TundraWolfCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/TundraWolfCreature.ucas</code> (12.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/TundraWolfCreature.utoc</code> (3.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ValenItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ValenItems.ucas</code> (6.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ValenItems.utoc</code> (1014 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ValenMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ValenMaterials.ucas</code> (63.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ValenMaterials.utoc</code> (20.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/VykaCampExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/VykaCampExterior_P.ucas</code> (5.9 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/VykaCampExterior_P.utoc</code> (1.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WargCreature.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WargCreature.ucas</code> (12.4 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WargCreature.utoc</code> (3.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WestKvatchLandscape_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WestKvatchLandscape_P.ucas</code> (20.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WestKvatchLandscape_P.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornDwemerItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornDwemerItems.ucas</code> (7.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornDwemerItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornDwemerMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornDwemerMaterials.ucas</code> (39.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornDwemerMaterials.utoc</code> (15.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornIronItems.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornIronItems.ucas</code> (6.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornIronItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornIronMaterials.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornIronMaterials.ucas</code> (53.9 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornIronMaterials.utoc</code> (19.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/YeleriExterior_P.pak</code> (347 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/YeleriExterior_P.ucas</code> (96.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/YeleriExterior_P.utoc</code> (559 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/READ-FIRST-logging-warning.txt</code> (3.0 KiB)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/heavy/Mods/Begone/settings.json</code> (1.3 KiB)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/heavy/Mods/OOO_REFRFix/settings.json</code> (64 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/heavy/Mods/RAX/equipwatch.json</code> (211 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/heavy/Mods/RAX/spawnlog.json</code> (164 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/heavy/Mods/RAX/streamwatch.json</code> (118 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/light/Mods/Begone/settings.json</code> (24 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/light/Mods/OOO_REFRFix/settings.json</code> (22 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/light/Mods/RAX/spawnlog.json</code> (161 B)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/logging/light/Mods/RAX/streamwatch.json</code> (118 B)</li>
+</ul>
+
+<h2>Changed</h2>
+
+<ul>
+<li><code>OblivionRemastered/Binaries/Win64/ue4ss/Mods/RAX/dlls/main.dll</code> (1.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_ARMO.json</code> (52.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_BOOK.json</code> (910.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_CREA.json</code> (23.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_WEAP.json</code> (56.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/OptionalPatches/OOO_DeluxeEdition.esp</code> (80.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/OptionalPatches/OOO_UORP.esp</code> (49.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/OptionalPatches/SyncMap - DeluxeEdition/Oscuro&#x27;s_Oblivion_Overhaul.ini</code> (563.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (16.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code> (563.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncestralItems.ucas</code> (6.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncestralItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncestralMaterials.ucas</code> (41.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AncestralMaterials.utoc</code> (15.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticFurItems.ucas</code> (5.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ArcticFurItems.utoc</code> (932 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AureusItems.ucas</code> (6.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AureusItems.utoc</code> (1020 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AyleidItems.ucas</code> (7.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AyleidItems.utoc</code> (1.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AyleidMaterials.ucas</code> (180.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/AyleidMaterials.utoc</code> (45.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BladesEliteItems.ucas</code> (6.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BladesEliteItems.utoc</code> (942 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BloodLeatherItems.ucas</code> (5.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BloodLeatherItems.utoc</code> (947 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BlueGlassItems.ucas</code> (7.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BlueGlassItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BlueGlassMaterials.ucas</code> (41.7 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/BlueGlassMaterials.utoc</code> (16.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DaedricPrinceItems.ucas</code> (7.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DaedricPrinceItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DarkMalachiteItems.ucas</code> (5.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DarkMalachiteItems.utoc</code> (842 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DrakefiredItems.ucas</code> (7.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DrakefiredItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DreadItems.ucas</code> (5.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DreadItems.utoc</code> (912 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DremoraEliteItems.ucas</code> (7.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DremoraEliteItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableSteelItems.ucas</code> (7.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/DurableSteelItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/EboronItems.ucas</code> (6.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/EboronItems.utoc</code> (1020 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenEldarItems.ucas</code> (7.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenEldarItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenEldarMaterials.ucas</code> (63.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenEldarMaterials.utoc</code> (20.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenNightItems.ucas</code> (7.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenNightItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenNightMaterials.ucas</code> (63.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenNightMaterials.utoc</code> (20.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenSkyItems.ucas</code> (7.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenSkyItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenSkyMaterials.ucas</code> (63.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ElvenSkyMaterials.utoc</code> (20.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoldenBronzeItems.ucas</code> (6.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GoldenBronzeItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GraveGroundExterior_P.ucas</code> (7.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GraveGroundExterior_P.utoc</code> (1.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GrayFoxItems.ucas</code> (5.6 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/GrayFoxItems.utoc</code> (922 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ImagoStormItems.ucas</code> (6.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ImagoStormItems.utoc</code> (937 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Arondar_Map.ucas</code> (22.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Arondar_Map.utoc</code> (6.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Baras_Map.ucas</code> (10.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Baras_Map.utoc</code> (3.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BloodClotCave_Map.ucas</code> (9.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BloodClotCave_Map.utoc</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BrokenToothCaveXX_Map.ucas</code> (7.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BrokenToothCaveXX_Map.utoc</code> (3.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Cehan_Map.ucas</code> (8.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Cehan_Map.utoc</code> (3.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DeepCoverCav_Map.ucas</code> (13.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DeepCoverCav_Map.utoc</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Dostares_Map.ucas</code> (7.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Dostares_Map.utoc</code> (2.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DrownedHopesCa_Map.ucas</code> (7.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DrownedHopesCa_Map.utoc</code> (3.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GloomWayCaveXX_Map.ucas</code> (9.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GloomWayCaveXX_Map.utoc</code> (3.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GraveGroundCaveXX_Map.ucas</code> (4.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GraveGroundCaveXX_Map.utoc</code> (1.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_LipsTarn03_Map.ucas</code> (3.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_LipsTarn03_Map.utoc</code> (1.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_NarindXXX_Map.ucas</code> (9.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_NarindXXX_Map.utoc</code> (3.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RedGillCave_Map.ucas</code> (3.9 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RedGillCave_Map.utoc</code> (1.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RosulasXX_Map.ucas</code> (10.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RosulasXX_Map.utoc</code> (3.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_ThunderingSte_Map.ucas</code> (9.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_ThunderingSte_Map.utoc</code> (3.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_VarastalXX_Map.ucas</code> (3.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_VarastalXX_Map.utoc</code> (1.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Yele_Map.ucas</code> (13.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Yele_Map.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawn0Items.ucas</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawn0Items.utoc</code> (508 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawn0Materials.ucas</code> (38.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawn0Materials.utoc</code> (9.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnAItems.ucas</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnAItems.utoc</code> (508 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnAMaterials.ucas</code> (38.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnAMaterials.utoc</code> (9.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnBItems.ucas</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnBItems.utoc</code> (508 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnBMaterials.ucas</code> (38.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnBMaterials.utoc</code> (9.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnItems.ucas</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnItems.utoc</code> (507 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnMaterials.ucas</code> (38.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/LightOfDawnMaterials.utoc</code> (9.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NobleItems.ucas</code> (6.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/NobleItems.utoc</code> (1014 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ObsidianItems.ucas</code> (14.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ObsidianItems.utoc</code> (2.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ObsidianMaterials.ucas</code> (118.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ObsidianMaterials.utoc</code> (40.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowMailItems.ucas</code> (6.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/ShadowMailItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/TheBearItems.ucas</code> (6.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/TheBearItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedAncestralItems.ucas</code> (4.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedAncestralItems.utoc</code> (866 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedAncestralMaterials.ucas</code> (31.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedAncestralMaterials.utoc</code> (10.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedSteelItems.ucas</code> (1.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedSteelItems.utoc</code> (511 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedWornSteelItems.ucas</code> (1.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/UnfinishedWornSteelItems.utoc</code> (515 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WestKvatchCampExterior_P.ucas</code> (21.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WestKvatchCampExterior_P.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornAncestralItems.ucas</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornAncestralItems.utoc</code> (842 B)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornAncestralMaterials.ucas</code> (31.3 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornAncestralMaterials.utoc</code> (10.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornFurItems.ucas</code> (6.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornFurItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornLeatherItems.ucas</code> (6.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornLeatherItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornSteelItems.ucas</code> (6.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/WornSteelItems.utoc</code> (1.0 KiB)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/Binaries/Win64/ue4ss/Mods/Begone/Scripts/main.lua</code> (98.8 KiB)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/Binaries/Win64/ue4ss/Mods/OOO_REFRFix/Scripts/main.lua</code> (65.0 KiB)</li>
+<li><code>OblivionRemastered/alpha92_test_optional/Binaries/Win64/ue4ss/Mods/OOO_REFRFix/Scripts/tests.lua</code> (9.8 KiB)</li>
+</ul>
 
 <hr><h2 id="alpha93">alpha93</h2>
 <p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/alpha93" target="_blank" rel="noopener">Download</a></p>
