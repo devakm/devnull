@@ -38,13 +38,21 @@
 
 <h2 id="check-ue4ss">Check UE4SS first</h2>
 
-<p>OOORF needs one exact UE4SS: the file <strong>&quot;UE4SS new&quot; (v3.0.1-1164)</strong>, under <strong>Update files</strong> on the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>. That page tells you to try &quot;stable&quot; first, but &quot;stable&quot; does not work with OOORF: the bundled <code>RAX</code> mod cannot load there, and without RAX the new dungeons do not load.</p>
+<p>OOORF works with two versions of UE4SS. You need one of them:</p>
 
-<p>Already have UE4SS? Start the game once, open <code>…\Binaries\Win64\ue4ss\UE4SS.log</code>, and look for this line near the top:</p>
+<ul>
+<li><strong>&quot;UE4SS new&quot; (v3.0.1-1164)</strong>, recommended: under <strong>Update files</strong> on the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>.</li>
+<li><strong>UE4SS v4.0.0</strong>: the file <code>UE4SS_v4.0.0.zip</code> on <a href="https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0" target="_blank" rel="noopener">GitHub</a>. If you have it, keep it. Later versions are not tested.</li>
+</ul>
 
-<pre><code>UE4SS - v3.0.1 Beta #0 - Git SHA #5e627997</code></pre>
+<p>The Nexus page tells you to try &quot;stable&quot; first, but &quot;stable&quot; does not work with OOORF: the bundled <code>RAX</code> mod cannot load there, and without RAX the new dungeons do not load.</p>
 
-<p>Compare the <strong>Git SHA</strong>, not the version number: &quot;stable&quot; says v3.0.1 too. If the SHA is different, install &quot;UE4SS new&quot; over your UE4SS.</p>
+<p>Already have UE4SS? Start the game once, open <code>…\Binaries\Win64\ue4ss\UE4SS.log</code>, and look for one of these lines near the top:</p>
+
+<pre><code>UE4SS - v3.0.1 Beta #0 - Git SHA #5e627997
+UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
+
+<p>Compare the <strong>Git SHA</strong>, not the version number: &quot;stable&quot; says v3.0.1 too. If you see another SHA, install &quot;UE4SS new&quot; over your UE4SS.</p>
 
 <h2>Get the archive</h2>
 
@@ -161,12 +169,14 @@ OOO_DeluxeEdition.esp
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] --[[ Got Oblivion&#x27;s Unreal Sync Map! ]]--
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] Applying Oscuro&#x27;s_Oblivion_Overhaul.ini...</code></pre>
 
+<p>With UE4SS v4.0.0, the first line is <code>UE4SS - v4.0.0 - Git SHA #30afe5ff</code>.</p>
+
 <p>If the log looks different:</p>
 
 <ul>
-<li><strong>Another Git SHA:</strong> you have the wrong UE4SS. Install &quot;UE4SS new&quot; over it (see <a href="#check-ue4ss">Check UE4SS first</a>).</li>
+<li><strong>A Git SHA other than <code>5e627997</code> or <code>30afe5ff</code>:</strong> you have the wrong UE4SS. Install &quot;UE4SS new&quot; over it (see <a href="#check-ue4ss">Check UE4SS first</a>).</li>
 <li><strong><code>Failed to load dll &lt;…\RAX\dlls\main.dll&gt; for mod RAX</code>:</strong> wrong UE4SS as well. RAX cannot load, so the new dungeons do not load.</li>
-<li><strong>No <code>[RAX] build</code> line:</strong> RAX did not load. Check the Git SHA. If it is right, check that <code>Mods\RAX\</code> holds <code>enabled.txt</code> and <code>dlls\main.dll</code>.</li>
+<li><strong>No <code>[RAX] build</code> line:</strong> RAX did not load. Check the Git SHA. If it is one of the two, check that <code>Mods\RAX\</code> holds <code>enabled.txt</code> and <code>dlls\main.dll</code>.</li>
 <li><strong><code>[BEGONE] This UE4SS is too old</code>, or many <code>[BEGONE] ERR timer</code> lines:</strong> wrong UE4SS. These lines are not the cause of a crash. You can also delete <code>Mods\Begone\</code>: it is a test tool that you do not need to play.</li>
 </ul>
 
@@ -176,7 +186,7 @@ OOO_DeluxeEdition.esp
 
 <h2 id="upgrade-beta1">Upgrading from an alpha to beta1</h2>
 
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta1.1" target="_blank" rel="noopener">beta1.1</a> is a full install. Delete the old OOO paks first: an old map pak left in <code>~mods</code> can win over the new one. It requires &quot;UE4SS new&quot; (v3.0.1-1164), see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
+<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta1.1" target="_blank" rel="noopener">beta1.1</a> is a full install. Delete the old OOO paks first: an old map pak left in <code>~mods</code> can win over the new one. It requires &quot;UE4SS new&quot; (v3.0.1-1164) or UE4SS v4.0.0, see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
 
 <p><strong>Mod Organizer 2:</strong> install the beta1 archive as a new mod, and disable or remove the old OOO mod. Do not merge them.</p>
 
