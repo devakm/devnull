@@ -77,9 +77,11 @@
 
     <p>The Unreal Engine 4 / 5 Scripting System. A loader for native DLL and Lua mods inside Unreal games.</p>
 
-    <p><strong>UE4SS — &quot;UE4SS new&quot;, v3.0.1-1164 (required from alpha92).</strong> Get it from the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>, under <strong>Update files</strong>, the file named <strong>&quot;UE4SS new&quot;</strong> (uploaded 10 Oct 2026). Install it alone or over an older UE4SS: overwrite the files. That page tells you to try &quot;stable&quot; first, but OOORF needs this one.</p>
+    <p><strong>UE4SS — &quot;UE4SS new&quot;, v3.0.1-1164 (required from alpha92).</strong> Get it from the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>, under <strong>Update files</strong>, the file named <strong>&quot;UE4SS new&quot;</strong> (uploaded 10 Oct 2026). Install it alone or over an older UE4SS: overwrite the files. That page tells you to try &quot;stable&quot; first, but &quot;stable&quot; does not work with OOORF.</p>
 
-    <p>The <strong>&quot;UE4SS stable&quot;</strong> main file (3.0.1.a) is <strong>not supported</strong> from alpha92. OOORF&#x27;s <code>RAX</code> mod contains a native DLL built for one exact UE4SS version: the alpha92 <code>RAX</code> DLL is not safe on the old UE4SS, and the alpha91 <code>RAX</code> DLL is not safe on the new one. The UE4SS page warns that some older UE4SS mods may not work with &quot;UE4SS new&quot;; TesSyncMapInjector v0.1.8 and MagicLoader v2.9 work with it.</p>
+    <p><strong>UE4SS v4.0.0</strong> from <a href="https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0" target="_blank" rel="noopener">GitHub</a> (<code>UE4SS_v4.0.0.zip</code>) works too: it was tested in game with beta1.1 on 26 December 2026. If you have it, keep it. Later versions are not tested.</p>
+
+    <p>The <strong>&quot;UE4SS stable&quot;</strong> main file (3.0.1.a) is <strong>not supported</strong> from alpha92. OOORF&#x27;s <code>RAX</code> mod contains a native DLL built for &quot;UE4SS new&quot;: the <code>RAX</code> DLL in alpha92 and later cannot load on the old UE4SS, and the alpha91 <code>RAX</code> DLL is not safe on the new one. The UE4SS page warns that some older UE4SS mods may not work with &quot;UE4SS new&quot;; TesSyncMapInjector v0.1.8 and MagicLoader v2.9 work with it and with v4.0.0.</p>
 
     <ul>
       <li>Required by <strong>TesSyncMapInjector</strong> (Lua) and <strong>RAX</strong> — both essential for normal play (SyncMap binding, and custom-map loading with six more fixes, respectively).</li>
@@ -100,7 +102,7 @@
       <tbody>
         <tr>
           <td><code>RAX/</code></td>
-          <td>Loads OOO&#x27;s fully custom UE5 dungeons (the new <code>L_*_Map</code> maps) from their own pak files. That was its first job, and <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> made it for this. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. All seven fixes are on by default. Native DLL (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164. Do not use it with any other UE4SS version.</td>
+          <td>Loads OOO&#x27;s fully custom UE5 dungeons (the new <code>L_*_Map</code> maps) from their own pak files. That was its first job, and <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> made it for this. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. All seven fixes are on by default. Native DLL (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; the one in beta1 and beta1.1 works with UE4SS v4.0.0 too. Do not use it with any other UE4SS version.</td>
         </tr>
       </tbody>
     </table>
