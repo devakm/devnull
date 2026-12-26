@@ -32,9 +32,19 @@
 
 <div class="update">
 <p><strong>Upgrading from any alpha to beta1:</strong> delete the old OOO paks before you install, and start a new game to see every fix. The steps are in <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>.</p>
-<p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later is not safe on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
+<p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later cannot load on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
 <p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. beta1 does not: they are optional test mods in the folder <code>alpha92_test_optional\</code>, which keeps its old name. Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy the beta1 versions in from <code>alpha92_test_optional\</code>.</p>
 </div>
+
+<h2 id="check-ue4ss">Check UE4SS first</h2>
+
+<p>OOORF needs one exact UE4SS: the file <strong>&quot;UE4SS new&quot; (v3.0.1-1164)</strong>, under <strong>Update files</strong> on the <a href="https://www.nexusmods.com/oblivionremastered/mods/32" target="_blank" rel="noopener">UE4SS Nexus page</a>. That page tells you to try &quot;stable&quot; first, but &quot;stable&quot; does not work with OOORF: the bundled <code>RAX</code> mod cannot load there, and without RAX the new dungeons do not load.</p>
+
+<p>Already have UE4SS? Start the game once, open <code>…\Binaries\Win64\ue4ss\UE4SS.log</code>, and look for this line near the top:</p>
+
+<pre><code>UE4SS - v3.0.1 Beta #0 - Git SHA #5e627997</code></pre>
+
+<p>Compare the <strong>Git SHA</strong>, not the version number: &quot;stable&quot; says v3.0.1 too. If the SHA is different, install &quot;UE4SS new&quot; over your UE4SS.</p>
 
 <h2>Get the archive</h2>
 
@@ -47,6 +57,8 @@
 <h2>Install — Mod Organizer 2</h2>
 
 <p>Mod managers such as Mod Organizer 2 and Vortex should work, but they are not tested and not required. You can also <a href="#manual">install by hand</a>.</p>
+
+<p><strong>Mod Organizer 2: use the main file from Nexus Mods, not the GitHub archive.</strong> MO2 moves every <code>ue4ss\Mods</code> folder that it finds in an archive into the <code>UE4SS\</code> folder of the mod. The GitHub archive also holds the optional test mods, so MO2 installs <code>Begone</code> and <code>OOO_REFRFix</code> although you did not choose them. If you installed the GitHub archive with MO2, delete <code>UE4SS\Begone\</code> from the OOORF mod folder, and <code>UE4SS\OOO_REFRFix\</code> too unless you play a save from an old alpha.</p>
 
 <p>1. In MO2, <strong>Add a new mod</strong> → <strong>Install a new mod from archive</strong>.</p>
 <p>2. Select the OOORF <code>.7z</code> you downloaded.</p>
@@ -150,7 +162,14 @@ OOO_DeluxeEdition.esp
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] --[[ Got Oblivion&#x27;s Unreal Sync Map! ]]--
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] Applying Oscuro&#x27;s_Oblivion_Overhaul.ini...</code></pre>
 
-<p>If the first line shows a different Git SHA, you have the wrong UE4SS. If there is no <code>[RAX] build</code> line, the RAX DLL did not load.</p>
+<p>If the log looks different:</p>
+
+<ul>
+<li><strong>Another Git SHA:</strong> you have the wrong UE4SS. Install &quot;UE4SS new&quot; over it (see <a href="#check-ue4ss">Check UE4SS first</a>).</li>
+<li><strong><code>Failed to load dll &lt;…\RAX\dlls\main.dll&gt; for mod RAX</code>:</strong> wrong UE4SS as well. RAX cannot load, so the new dungeons do not load.</li>
+<li><strong>No <code>[RAX] build</code> line:</strong> RAX did not load. Check the Git SHA. If it is right, check that <code>Mods\RAX\</code> holds <code>enabled.txt</code> and <code>dlls\main.dll</code>.</li>
+<li><strong><code>[BEGONE] This UE4SS is too old</code>, or many <code>[BEGONE] ERR timer</code> lines:</strong> wrong UE4SS. These lines are not the cause of a crash. You can also delete <code>Mods\Begone\</code>: it is a test tool that you do not need to play.</li>
+</ul>
 
 <p>MagicLoader is a separate program that runs before the game. It writes its own log at <code>&lt;game&gt;\MagicLoader\Log.txt</code>, not the UE4SS log.</p>
 
