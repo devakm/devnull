@@ -33,7 +33,7 @@
 <div class="update">
 <p><strong>Upgrading from any alpha to beta1:</strong> delete the old OOO paks before you install, and start a new game to see every fix. The steps are in <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>.</p>
 <p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later cannot load on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
-<p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. beta1 does not: they are optional test mods in the folder <code>alpha92_test_optional\</code>, which keeps its old name. Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy the beta1 versions in from <code>alpha92_test_optional\</code>.</p>
+<p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. beta1 does not: they are optional test mods, from beta1.1 in a separate download (see <a href="#test-mods">Optional test mods</a>). Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy in the new versions from that download.</p>
 </div>
 
 <h2 id="check-ue4ss">Check UE4SS first</h2>
@@ -50,7 +50,7 @@
 
 <p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a> or from <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a>. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>).</p>
 
-<p>The main file on Nexus Mods has the same game files, without the folder <code>alpha92_test_optional\</code> and without <code>OOOInstallerFloydian1.jpg</code>. That folder, with <code>Begone</code>, <code>OOO_REFRFix</code> and the log settings, is a separate optional file there, &quot;OOORF Debugging Tools&quot;. <code>old_pak_files.txt</code> is in both.</p>
+<p>The main file on Nexus Mods has the same game files, without <code>OOOInstallerFloydian1.jpg</code>. The test mods <code>Begone</code> and <code>OOO_REFRFix</code> and the log settings are a separate download in both places. You do not need them to play.</p>
 
 <p>beta1 installs three pak sets in <code>…\Content\Paks\~mods\</code>: <code>OOO_Maps_P</code> (dungeons, camps, ground and navigation data), <code>OOO_Items_P</code> (armor, weapons and objects) and <code>OOO_Creatures_P</code> (creatures). Each set is three files: <code>.pak</code>, <code>.ucas</code> and <code>.utoc</code>. They replace the loose paks of the alphas, 97 sets in alpha93.</p>
 
@@ -58,7 +58,7 @@
 
 <p>Mod managers such as Mod Organizer 2 and Vortex should work, but they are not tested and not required. You can also <a href="#manual">install by hand</a>.</p>
 
-<p><strong>Mod Organizer 2: use the main file from Nexus Mods, not the GitHub archive.</strong> MO2 moves every <code>ue4ss\Mods</code> folder that it finds in an archive into the <code>UE4SS\</code> folder of the mod. The GitHub archive also holds the optional test mods, so MO2 installs <code>Begone</code> and <code>OOO_REFRFix</code> although you did not choose them. If you installed the GitHub archive with MO2, delete <code>UE4SS\Begone\</code> from the OOORF mod folder, and <code>UE4SS\OOO_REFRFix\</code> too unless you play a save from an old alpha.</p>
+<p><strong>If you installed beta1 from GitHub with Mod Organizer 2:</strong> beta1 held the optional test mods in the main archive, and MO2 installed them although you did not choose them, because it moves every <code>ue4ss\Mods</code> folder that it finds in an archive into the mod. beta1.1 fixes this: replace beta1 with it. Or delete <code>UE4SS\Begone\</code> from the OOORF mod folder, and <code>UE4SS\OOO_REFRFix\</code> too unless you play a save from an old alpha.</p>
 
 <p>1. In MO2, <strong>Add a new mod</strong> → <strong>Install a new mod from archive</strong>.</p>
 <p>2. Select the OOORF <code>.7z</code> you downloaded.</p>
@@ -69,11 +69,11 @@
 
 <h3 id="test-mods">Optional test mods</h3>
 
-<p><code>OblivionRemastered\alpha92_test_optional\</code> holds UE4SS mods that are not installed by default (<code>Begone</code>, <code>OOO_REFRFix</code>). Their install tree is intact: to enable one, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>.</p>
+<p><code>Begone</code> and <code>OOO_REFRFix</code> are UE4SS mods for testing. You do not need them to play. From beta1.1 they are a separate download: <code>beta1.1_debugging_tools.7z</code> on GitHub, &quot;OOORF Debugging Tools&quot; on Nexus Mods. Do not install that archive with a mod manager: extract it somewhere, and to enable one mod, copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>.</p>
 
 <h4 id="log-settings">Log settings</h4>
 
-<p>The folder <code>alpha92_test_optional\logging\</code> holds two ready-made sets of log settings for RAX, Begone and OOO_REFRFix: <code>light</code> is fine for a normal play session, <code>heavy</code> is only for when a developer asks for one. Normal play needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off.</p>
+<p>The folder <code>alpha92_test_optional\logging\</code> in that download holds two ready-made sets of log settings for RAX, Begone and OOO_REFRFix: <code>light</code> is fine for a normal play session, <code>heavy</code> is only for when a developer asks for one. Normal play needs none of them: the default install has no RAX config file, so every RAX fix is on and every debug log is off.</p>
 
 <ul>
 <li><code>Mods\RAX\streamwatch.json</code> (light and heavy): the game&#x27;s map-streaming list, to trace a crash in map streaming</li>
@@ -111,9 +111,8 @@
 <p>2. Drag the contents of <code>OblivionRemastered\</code> into your <code>…\Oblivion Remastered\OblivionRemastered\</code> folder, accepting overwrites.</p>
 <p>3. Open <code>Plugins.txt</code> in <code>OblivionRemastered\<wbr>Content\<wbr>Dev\<wbr>ObvData\<wbr>Data\</code> and add this line at the end: <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (see the <a href="#load-order">example load order</a> below).</p>
 <p>4. (Optional) For each patch you want active, move its ESP from <code>…\Data\OptionalPatches\</code> up one level into <code>…\Data\</code>, and add it to <code>Plugins.txt</code> below the main plugin.</p>
-<p>5. (Optional) To enable a test mod, copy its folder from <code>…\alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The game may crash more often while logging is on: read the warning under <a href="#log-settings">Log settings</a> first.</p>
-<p>6. Run MagicLoader, then start the game.</p>
-<p>7. Check the logs after the first launch (see <a href="#verify">Verifying the install</a>).</p>
+<p>5. Run MagicLoader, then start the game.</p>
+<p>6. Check the logs after the first launch (see <a href="#verify">Verifying the install</a>).</p>
 
 <h3 id="load-order">Example load order</h3>
 
@@ -177,7 +176,7 @@ OOO_DeluxeEdition.esp
 
 <h2 id="upgrade-beta1">Upgrading from an alpha to beta1</h2>
 
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta1" target="_blank" rel="noopener">beta1</a> is a full install. Delete the old OOO paks first: an old map pak left in <code>~mods</code> can win over the new one. beta1 still requires &quot;UE4SS new&quot; (v3.0.1-1164).</p>
+<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta1.1" target="_blank" rel="noopener">beta1.1</a> is a full install. Delete the old OOO paks first: an old map pak left in <code>~mods</code> can win over the new one. It requires &quot;UE4SS new&quot; (v3.0.1-1164), see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
 
 <p><strong>Mod Organizer 2:</strong> install the beta1 archive as a new mod, and disable or remove the old OOO mod. Do not merge them.</p>
 
