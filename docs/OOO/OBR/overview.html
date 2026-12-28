@@ -83,32 +83,34 @@
 
     <div class="update">
       <p><strong>beta2 is a bug-fix release for beta1.</strong> It adds no new creatures, items or quests. It is a full install.</p>
-      <p><strong>Updating from beta1 or beta1.1:</strong> install it over the old release. There is nothing to delete, and an existing save works. See <a href="install.html#update-beta2">Updating to beta2</a>.</p>
+      <p><strong>Updating from beta1 or beta1.1:</strong> install beta2 over the old release and replace all files. You do not need to delete files first, and an existing save works. See <a href="install.html#update-beta2">Updating to beta2</a>.</p>
       <p><strong>Upgrading from an alpha:</strong> delete the old OOO paks before you install beta2, and start a new game to see every fix. See <a href="install.html#upgrade-beta1">Upgrading from an alpha</a>.</p>
       <p><strong>beta2 requires &quot;UE4SS new&quot;</strong> (v3.0.1-1164) for RAX, as beta1 did. UE4SS v4.0.0 works too. See <a href="install.html#check-ue4ss">Install</a>.</p>
     </div>
 
     <p>The main fixes:</p>
     <ul>
-      <li><strong>A crash in the console is fixed.</strong> A click on some chests and doors while the console was open crashed the game. This is a bug of the base game, and <a href="#rax">RAX</a> now prevents it.</li>
-      <li><strong><a href="new-stuff.html#Cehani">Cehani</a>: a closed gate is gone.</strong> It stood in a hall where OOO has no gate, with six chests behind it.</li>
-      <li><strong>More chests sit flat on solid surfaces.</strong> After recent build process changes, 47 chests, barrels and other containers in 10 dungeons hung in the air, leaned or were sunk into the floor. These are fixed now.</li>
-      <li><strong>Objects that OOO removed are actually gone again.</strong> Recent build process changes caused removed items to reappear. More than 70 objects are now removed again in the OOO dungeons.</li>
-      <li><strong>The local map</strong> has the north that OOO gave it, in 12 dungeons.</li>
       <li><strong>The droppable torch works as intended</strong> when you draw a two-handed weapon, or a weapon with a shield. When you pick the torch up again with your weapon sheathed, you automatically start carrying it again. Message spam from the process is suppressed.</li>
+      <li><strong>OOO&#x27;s added script magic effects have their own names and icons in the menus.</strong> Before, many of them were just called &quot;Script Effect&quot;, and they all had the generic Script Effect icon. These are fixed now using an extensible system in RAX that works much like SyncMap to define the script effect icons for any mod.</li>
+      <li><strong>168 weapons, staves, robes and other items have a SyncMap model and an icon now.</strong> Most of them are from the Shivering Isles.</li>
+      <li><strong>More chests sit flat on solid surfaces.</strong> After recent build process changes, 47 chests, barrels and other containers in 10 dungeons hung in the air, leaned or were sunk into the floor. These are fixed now.</li>
+      <li><strong>Objects that OOO removed are actually gone again.</strong> Recent build process changes to pair UE5 and TES4 objects caused removed items to reappear. More than 70 objects are now removed again in the OOO dungeons.</li>
       <li><strong>More script messages and menus show without the <code>[NL]</code> tag,</strong> for example after the death of Eregor. More also show variable values now, such as your current gem count during grinding and the amount of gem dust you received.</li>
-      <li><strong>OOO&#x27;s special effects have their own names and icons in the menus.</strong> Before, many of them were just called &quot;Script Effect&quot;, and they all had the same icon. These are fixed now using an extensible system in RAX that works much like SyncMap to define the script effect icons for any mod.</li>
-      <li><strong>168 weapons, staves, robes and other items have a model and an icon now.</strong> Most of them are from the Shivering Isles. OOO already gave them to its enemies and chests.</li>
-      <li><strong>Changed values:</strong> Cirion&#x27;s Helmet and bone arrows have the same values at every level, and the Bound Bow does 20 damage, not 15.</li>
-      <li><strong>A new optional patch</strong> for <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a>, <code>OOO_BUR_compatibility.esp</code> (steps on <a href="install.html#bur-patch">Install</a>).</li>
+      <li><strong>A crash in the console is fixed.</strong> Using the console to get the id of some objects (vanilla or modded) can cause the game to crash. This is especially true for containers and doors. This is a base game engine bug, and <a href="#rax">RAX</a> now prevents it.</li>
     </ul>
-    <p>See the <a href="changelog.html#beta2">beta2 changelog</a> for every fix, dungeon by dungeon, and the <a href="devlog.html#beta2">devlog</a> for the story behind them.</p>
+    <p>Other changes in beta2:</p>
+    <ul>
+      <li><strong>Local map:</strong> in 12 dungeons, north on the local map pointed in the wrong direction. It is correct now. The <a href="changelog.html#beta2">Changelog</a> names the dungeons.</li>
+      <li><strong>Changed item values:</strong> Cirion&#x27;s Helmet and bone arrows have the same values at every level. The Bound Bow does more damage.</li>
+      <li><strong>New optional patch:</strong> <code>OOO_BUR_compatibility.esp</code> lets you use <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a> together with OOORF (steps on <a href="install.html#bur-patch">Install</a>).</li>
+    </ul>
+    <p>See the <a href="changelog.html#beta2">beta2 changelog</a> for the fixes in each dungeon, and the <a href="devlog.html#beta2">devlog</a> for the story behind the fixes.</p>
 
     <p><strong>Known issues:</strong> This is a beta. It is feature complete, but only a small group has played it so far, and your reports will help.</p>
     <ul>
-      <li>The game can crash at the end of a loading screen, most often the first few loads after new map files are installed. This crash is older than beta1, and beta2 does not fix it. Keep trying and the issue will stop after a few attempts. As a general precaution for playing any mods, save often and always keep more than one save.</li>
-      <li>At the Strid River and West Kvatch camps, one or two rangers can float a little above their bedrolls when they sleep.</li>
-      <li>A Blood Golem that has been hit can keep a fire-and-shock vapour around it for up to a minute, including after it dies.</li>
+      <li><strong>Crash at the end of a loading screen:</strong> this crash happens most often in the first few loads after you install new map files. The crash is older than beta1, and beta2 does not fix it. Keep trying and the issue will stop after a few attempts. As a general precaution for playing any mods, save often and always keep more than one save.</li>
+      <li><strong>Strid River and West Kvatch camps:</strong> one or two rangers float a little above their bedrolls when they sleep.</li>
+      <li><strong>Blood Golem:</strong> after a hit, a fire-and-shock vapour can stay around the golem for up to a minute, even after the golem dies.</li>
     </ul>
 
     <h2>Previously: what was new in beta1</h2>
@@ -313,7 +315,7 @@
 
     <h4>Per-dungeon validation status</h4>
 
-    <p>Each new dungeon goes through in-game validation passes (NPC pathfinding, water surface/swim behavior, REFR placement, ghost-object suppression, surface-flicker) before we mark it shippable. The four generic &quot;blank-room&quot; maps (<code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>) are utility shells and are not validated per-dungeon. <strong>Current state: all 17 dungeons are fully validated</strong> as of alpha92, and all 17 are rebuilt for beta1. beta2 corrects objects in them, dungeon by dungeon on the <a href="changelog.html#beta2">Changelog</a>.</p>
+    <p>Each new dungeon goes through in-game validation passes (NPC pathfinding, water surface/swim behavior, REFR placement, ghost-object suppression, surface-flicker) before we mark it shippable. The four generic &quot;blank-room&quot; maps (<code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>) are utility shells and are not validated per-dungeon. <strong>Current state: all 17 dungeons are fully validated</strong> as of alpha92, and all 17 are rebuilt for beta1. beta2 corrects the places of chests and other objects in these dungeons. The <a href="changelog.html#beta2">Changelog</a> lists the corrections for each dungeon.</p>
 
     <table>
       <thead>
@@ -494,7 +496,7 @@
       <tbody>
         <tr>
           <td><code>RAX/</code></td>
-          <td>Loads OOO&#x27;s fully custom UE5 dungeons from their own pak files. That was its first job: <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> created it to allow OOO to load custom UE5 maps. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. From beta2 it also prevents a crash of the base game at a click on some chests and doors in the console, and gives OOO&#x27;s script effects their own icons in the menus. All nine fixes are on by default. Native DLL helper (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; the one in beta1 and later works with UE4SS v4.0.0 too. Do not use it with any other UE4SS version. Required.</td>
+          <td>Loads OOO&#x27;s fully custom UE5 dungeons from their own pak files. That was its first job: <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> created it to allow OOO to load custom UE5 maps. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. From beta2 it also prevents a game crash when you click some chests and doors in the console, and gives 191 of OOO&#x27;s script effects an icon that fits the effect. All nine fixes are on by default. Native DLL helper (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; the one in beta1 and later works with UE4SS v4.0.0 too. Do not use it with any other UE4SS version. Required.</td>
         </tr>
       </tbody>
     </table>

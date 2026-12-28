@@ -81,7 +81,7 @@
 <p><strong>What you need:</strong> the Steam version of the game (Game Pass is not supported) and about 4 GB of free space. An existing save works (see <a href="#saves">Saves</a>). You do not need the Deluxe Edition. Do not install OOORF together with <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">OOO Slim</a>: use one or the other, not both.</p>
 
 <div class="update">
-<p><strong>Updating from beta1 or beta1.1:</strong> install beta2 over it. There is nothing to delete, and an existing save works. See <a href="#update-beta2">Updating to beta2</a>.</p>
+<p><strong>Updating from beta1 or beta1.1:</strong> install beta2 over the old release and replace all files. You do not need to delete files first, and an existing save works. See <a href="#update-beta2">Updating to beta2</a>.</p>
 <p><strong>Upgrading from any alpha:</strong> delete the old OOO paks before you install, and start a new game to see every fix. The steps are in <a href="#upgrade-beta1">Upgrading from an alpha</a>.</p>
 <p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later cannot load on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
 <p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. The betas do not: they are optional test mods, from beta1.1 in a separate download (see <a href="#test-mods">Optional test mods</a>). Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy in the new versions from that download.</p>
@@ -168,13 +168,15 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 
 <p><strong>No Seducers:</strong> <code>OOO_NoSeducers.esp</code> keeps the <a href="new-stuff.html#Seducer">Seducer</a> out of OOO&#x27;s spawn lists, for players who do not want to meet her. Enable it in the same way, and load it below <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code>.</p>
 
-<p id="bur-patch"><strong>Balanced Unleveled Rewards</strong> (from beta2): <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">this mod</a> gives quest rewards the same values at every level. Without the patch, it puts its own values over many quest rewards that OOO changes. With <code>OOO_BUR_compatibility.esp</code>, those rewards keep OOO&#x27;s values, and all other rewards get the values of that mod. There are two exceptions: with the patch, the Diadem of Euphoria and the Thorn Shield have the same values at every level. In OOO alone, they depend on your level. Load the three plugins in this order, the patch at the end of the list:</p>
+<p id="bur-patch"><strong><code>OOO_BUR_compatibility.esp</code></strong> (from beta2) is for <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a>. Balanced Unleveled Rewards gives quest rewards the same values at every level. Without the patch, Balanced Unleveled Rewards replaces OOO&#x27;s values on many quest rewards. With the patch, a quest reward that OOO changes keeps OOO&#x27;s values. All other quest rewards get the values of Balanced Unleveled Rewards. The Diadem of Euphoria and the Thorn Shield are exceptions: with the patch, their values are the same at every level. In OOORF without Balanced Unleveled Rewards, their values depend on your level.</p>
+
+<p>Load the three plugins in this order, and keep the patch at the end of the list:</p>
 
 <pre><code>Oscuro&#x27;s_Oblivion_Overhaul.esp
 Balanced Unleveled Rewards.esp
 OOO_BUR_compatibility.esp</code></pre>
 
-<p>You do not need the patch if you do not use that mod.</p>
+<p>You need the patch only if you use Balanced Unleveled Rewards.</p>
 
 <p><strong>Recommended:</strong> <a href="https://www.nexusmods.com/oblivionremastered/mods/1667" target="_blank" rel="noopener">Shade&#x27;s Saddlebags</a>. You will need this to carry all the great loot you find if you survive.</p>
 
@@ -277,15 +279,15 @@ OOO_DeluxeEdition.esp
 <p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">beta2</a> is a full install. What it fixes is on the <a href="changelog.html#beta2">Changelog</a>.</p>
 
 <ul>
-<li><strong>Manual install:</strong> extract beta2 over beta1 or beta1.1 and replace all files. There is nothing to delete.</li>
+<li><strong>Manual install:</strong> extract the beta2 archive into your game folder and replace all files. You do not need to delete files first.</li>
 <li><strong>Mod Organizer 2:</strong> replace the old OOORF mod with beta2.</li>
-<li><strong>Saves:</strong> an existing save works. But a save can keep the old position of an object in a place that you have already visited. There, a chest can still hang in the air.</li>
-<li><strong>Standard Edition:</strong> check that <code>AltarDeluxe.esp</code> is switched off (see <a href="#standard-edition">why</a>).</li>
+<li><strong>Saves:</strong> an existing save works. A save can keep the old position of an object in a place that you visited before beta2. In such a place, a chest can still hang in the air.</li>
+<li><strong>Standard Edition:</strong> make sure that the line in <code>Plugins.txt</code> is <code>#AltarDeluxe.esp</code> (see <a href="#standard-edition">Standard Edition</a>).</li>
 </ul>
 
 <h2 id="upgrade-beta1">Upgrading from an alpha</h2>
 
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">beta2</a> is a full install. Delete the old OOO paks first: an old map pak left in <code>~mods</code> can win over the new one. It requires &quot;UE4SS new&quot; (v3.0.1-1164) or UE4SS v4.0.0, see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
+<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">beta2</a> is a full install. Delete the old OOO paks first. If an old map pak stays in <code>~mods</code>, the game can load the old map instead of the new map. It requires &quot;UE4SS new&quot; (v3.0.1-1164) or UE4SS v4.0.0, see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
 
 <p><strong>Mod Organizer 2:</strong> install the beta2 archive as a new mod, and disable or remove the old OOO mod. Do not merge them.</p>
 
