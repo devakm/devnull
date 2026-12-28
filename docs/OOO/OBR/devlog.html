@@ -88,16 +88,16 @@
     <section id="beta2">
       <!-- TODO-BETA2-month and TODO-BETA2-date: fill in after the release -->
       <h2>beta2 — TODO-BETA2-month</h2>
-      <p>beta2 was released on TODO-BETA2-date. It is a fast release that fixes bugs found in beta1, and it adds no new creatures, items or quests. In the dungeons, chests stand on the floor, objects that OOO removed are gone, and the local map has OOO&#x27;s north. RAX prevents a base-game crash at a click in the console, and gives OOO&#x27;s special effects their own icons. The torch drops when it should and stays on the ground. Script messages show without the <code>[NL]</code> tag, and 145 items that had no model use one from the base game.</p>
+      <p>beta2 was released on TODO-BETA2-date. It is a fast release that fixes bugs found in beta1, and it adds no new creatures, items or quests. In the dungeons, chests stand on the floor again, objects that OOO removed are gone again, and the local map has OOO&#x27;s north. RAX prevents a base-game crash at a click in the console, and gives OOO&#x27;s special effects their own icons. The torch drops when it should and stays on the ground. Script messages show without the <code>[NL]</code> tag, and 168 items that had no model use one from the base game.</p>
       <div class="devlog-arcs">
         <a class="arc-card" href="#a-b2-leftovers">
           <h4>Objects that OOO removed</h4>
-          <p>OOO&#x27;s dungeon maps are copies of base-game maps. More than 70 objects that OOO had taken out were still in the copies, among them a closed gate in Cehani with six chests behind it.</p>
+          <p>OOO&#x27;s dungeon maps are copies of base-game maps. More than 70 objects that OOO had taken out were in the maps again after changes to the build process, among them a closed gate in Cehani with six chests behind it.</p>
           <span class="jump">Jump to the story ↓</span>
         </a>
         <a class="arc-card" href="#a-b2-chests">
           <h4>Chests on the floor</h4>
-          <p>The stone in the Remastered maps is often a little lower than the stone OOO placed its chests on. 47 chests, barrels and other containers in 10 dungeons were measured against the stone that the game draws, and moved onto it.</p>
+          <p>After changes to the build process, many chests no longer touched the stone under them. 47 chests, barrels and other containers in 10 dungeons were measured against the stone that the game draws, and moved onto it.</p>
           <span class="jump">Jump to the story ↓</span>
         </a>
         <a class="arc-card" href="#a-b2-console">
@@ -112,7 +112,7 @@
         </a>
         <a class="arc-card" href="#a-b2-items">
           <h4>Items that had no model</h4>
-          <p>Classic OOO has its own art for many Shivering Isles weapons, staves and robes. That art does not exist in Oblivion Remastered, so 145 items had no model. They now use the base-game model that is closest to them.</p>
+          <p>Classic OOO has its own art for many Shivering Isles weapons, staves and robes. That art does not exist in Oblivion Remastered. 168 items had no model, most of them for this reason, and they now use the base-game model that is closest to them.</p>
           <span class="jump">Jump to the story ↓</span>
         </a>
       </div>
@@ -126,13 +126,13 @@
         <div class="milestone" id="a-b2-leftovers">
           <div class="date">2026-12-27</div>
           <h3>Objects that OOO removed</h3>
-          <p>The two sarcophagi of Yeleri led to a search of all the other dungeon maps. The objects of the base game in them were compared with OOO&#x27;s plugin, and 74 should not have been there. In Cehani a closed gate stood in a hall where OOO has none, and its switch and six chests were behind it. Deep Cover Cave and Drowned Hopes Cave had the stone rings of campfires, Narind the spikes of a trap, and four caves had broken crates and barrels. In Arondar Arestenia a base-game chest stood on a pedestal, and OOO&#x27;s own chest was inside the stone under it. All of these are hidden now, and OOO&#x27;s chest stands on top. The glow of a removed door in Varastal is gone too. This was confirmed in game on 2026-12-27.</p>
+          <p>The two sarcophagi of Yeleri led to a search of all the other dungeon maps. The objects of the base game in them were compared with OOO&#x27;s plugin, and 74 should not have been there. Some of them had been hidden before, and came back when the way the maps are built was changed. In Cehani a closed gate stood in a hall where OOO has none, and its switch and six chests were behind it. Deep Cover Cave and Drowned Hopes Cave had the stone rings of campfires, Narind the spikes of a trap, and four caves had broken crates and barrels. In Arondar Arestenia a base-game chest stood on a pedestal, and OOO&#x27;s own chest was inside the stone under it. All of these are hidden now, and OOO&#x27;s chest stands on top. The glow of a removed door in Varastal is gone too. This was confirmed in game on 2026-12-27.</p>
           <p class="xlinks">New Stuff cards: <a href="new-stuff.html#Cehani">Cehani</a>, <a href="new-stuff.html#Arondar">Arondar</a>, <a href="new-stuff.html#Varastal">Varastal</a>, <a href="new-stuff.html#caves">Caves of the smugglers</a></p>
         </div>
         <div class="milestone" id="dl-2026-12-27-torch">
           <div class="date">2026-12-27</div>
           <h3>The dropped torch</h3>
-          <p>In OOO you drop your torch when you draw a two-handed weapon, a staff or a bow. In the Remaster the torch was dropped, but the game still counted it as the torch in your hand. So the shield stayed visible next to a two-handed weapon, and the torch came back when you put the weapon away. The script now takes the torch out of the hand first and then drops it. With a one-handed weapon and a shield the torch drops when you draw, not when you close the inventory. Classic OOO hid the extra messages with blank ones, and the Remaster shows each blank message as a line of its own. The script now uses commands that print nothing. This was confirmed in game on 2026-12-27.</p>
+          <p>In OOO you drop your torch when you draw a two-handed weapon, a staff or a bow. In the Remaster the torch was dropped, but the game still counted it as the torch in your hand. So the shield stayed visible next to a two-handed weapon, and the torch came back when you put the weapon away. The script now takes the torch out of the hand first and then drops it. With a one-handed weapon and a shield the torch drops when you draw, not when you close the inventory. Classic OOO hid the extra messages with blank ones, and the Remaster shows each blank message as a line of its own. The script now uses commands that print nothing. When you pick the torch up with your weapon sheathed, you carry it again at once. This was confirmed in game on 2026-12-27.</p>
           <p>The light of the dropped torch was a custom light, and a custom light in a plugin can crash the Remaster. It is now a base-game light, and so is the lantern in Ocato&#x27;s chambers.</p>
         </div>
         <div class="milestone" id="a-b2-console">
@@ -143,7 +143,7 @@
         <div class="milestone" id="a-b2-chests">
           <div class="date">2026-12-27</div>
           <h3>Chests on the floor</h3>
-          <p>In the Ayleid ruins the stone of the Remastered map is often lower than the stone that OOO placed its chests on, by up to 9 cm. The game draws only the Remastered stone, so the chests hung above it. Others stood on rough floor with one side in the air, and a chest and a barrel were sunk deep into the floor. 47 chests, barrels and other containers in 10 dungeons were measured against the stone that the game draws, and got a new place on it. This was confirmed in game on 2026-12-27.</p>
+          <p>In earlier builds the stone of the Ayleid ruins often stood twice in the same place, once from OOO and once from the Remastered map, and the chests stood on the higher of the two. Since the dungeons were rebuilt for beta1, each stone shows once. The Remastered stone is often lower, by up to 9 cm, so the chests hung above it. Others stood on rough floor with one side in the air, and a chest and a barrel were sunk deep into the floor. 47 chests, barrels and other containers in 10 dungeons were measured against the stone that the game draws, and got a new place on it. This was confirmed in game on 2026-12-27.</p>
           <p class="xlinks">New Stuff cards: <a href="new-stuff.html#ruins">Ayleid ruins</a>, <a href="new-stuff.html#caves">Caves of the smugglers</a></p>
         </div>
         <div class="milestone" id="dl-2026-12-28-north">
@@ -154,19 +154,20 @@
         <div class="milestone" id="dl-2026-12-28-menus">
           <div class="date">2026-12-28</div>
           <h3>Messages and menus without [NL]</h3>
-          <p>The Remaster takes the text of a script message from the text files that OOO installs. A message that is written in the script itself shows with the tag <code>[NL]</code>. Eight OOO scripts still had such messages, among them the one that runs when Eregor dies. The choices in two menus had the same fault: the weather menu of the Elemental Shard, and the menu for grinding with the mortar and pestle. All of these texts now come from the text files. The two menus were confirmed in game on 2026-12-28.</p>
+          <p>The Remaster takes the text of a script message from the text files that OOO installs. A message that is written in the script itself shows with the tag <code>[NL]</code>. Eight OOO scripts still had such messages, among them the one that runs when Eregor dies. The choices in two menus had the same fault: the weather menu of the Elemental Shard, and the menu for grinding with the mortar and pestle. All of these texts now come from the text files. The grinding texts also show their numbers: how many gems you have, and how much gem dust you received. The two menus were confirmed in game on 2026-12-28.</p>
+          <p>In nine books and in the names of five creatures of Lipsand Tarn, letters such as the &quot;ë&quot; in &quot;Tulwë&quot; were wrong, because the text files had an older character format. The files now have the format that the Remaster reads.</p>
         </div>
         <div class="milestone" id="a-b2-effects">
           <div class="date">2026-12-28</div>
           <h3>Names and icons for special effects</h3>
           <p>Many effects of OOO run a script, such as those of the shards and of Light of Dawn. The menus called 75 of them &quot;Script Effect&quot;, because the Remaster does not accept the form in which OOO&#x27;s plugin stored their names. With the names in the form of the base game, the menus show them: the Gust Shard now says &quot;Gust of Wind&quot;.</p>
-          <p>The icon was a separate problem. The game has one icon for all script effects, and no plugin can change that. RAX now gives each effect its own icon, from a list that OOO installs in <code>Data\EffectIcons</code>. The Windfist Shard shows Telekinesis, and each Geomancy spell shows its stone. Another mod can use such a list for its own plugin. Names and icons were confirmed in game on 2026-12-28, on two shards, Light of Dawn and a Geomancy spell.</p>
+          <p>The icon was a separate problem. The game has one icon for all script effects, and no plugin can change that. RAX now gives each effect its own icon, from a list that OOO installs in <code>Data\EffectIcons</code>. It works much like the SyncMap. The Windfist Shard shows Telekinesis, and each Geomancy spell shows its stone. Another mod can use such a list for its own plugin. Names and icons were confirmed in game on 2026-12-28, on two shards, Light of Dawn and a Geomancy spell.</p>
           <p class="xlinks">New Stuff cards: <a href="new-stuff.html#LightOfDawn">Light of Dawn</a>, <a href="new-stuff.html#non-journal-quests">Geomancy</a></p>
         </div>
         <div class="milestone" id="a-b2-items">
           <div class="date">2026-12-28</div>
           <h3>Items that had no model</h3>
-          <p>Classic OOO has its own art for many weapons, staves, robes and masks of the Shivering Isles. That art does not exist in Oblivion Remastered, so 145 items had no model and no icon, although enemies carried them and chests held them. Each item was compared with the base game. Most of them have values or enchantments that no base-game item has, so they stay in the game. They now use the model and the icon of the base-game item that is closest to them: a staff looks like the base-game staff with the same or the closest spell, and the axes of the heretics look like Glass war axes, because OOO&#x27;s axe was made from one. Golden Saints no longer get the two-handed weapons that have no fitting model. The ten shards of the Gargoyles look like gems. The items were confirmed in game on 2026-12-28.</p>
+          <p>Classic OOO has its own art for many weapons, staves, robes and masks of the Shivering Isles. That art does not exist in Oblivion Remastered. So enemies carried items, and chests held items, that had no model and no icon: 168 in all, with a few from Cyrodiil. Each item was compared with the base game. Most of them have values or enchantments that no base-game item has, so they stay in the game. They now use the model and the icon of the base-game item that is closest to them: a staff looks like the base-game staff with the same or the closest spell, and the axes of the heretics look like Glass war axes, because OOO&#x27;s axe was made from one. Golden Saints no longer get the two-handed weapons that have no fitting model. OOO&#x27;s capes and cloaks show as a hood, because the base game has no capes. The 14 Amber and Madness matrices that OOO adds look like those of the base game, and the ten shards of the Gargoyles look like gems. 44 items that had no name in the text files have one now. A selection of the items was confirmed in game on 2026-12-28.</p>
           <p class="xlinks">New Stuff card: <a href="new-stuff.html#Gargoyle">Gargoyle</a></p>
         </div>
         <div class="milestone" id="dl-beta2-released">
