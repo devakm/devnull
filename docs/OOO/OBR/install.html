@@ -19,6 +19,20 @@
     .load-order .lo-rings, .load-order .lo-rings:visited { color: #7CB8FF; }
     .load-order .lo-oomc, .load-order .lo-oomc:visited { color: #D79BFF; }
     .lo-warn { color: #FF6B6B; }
+    pre { overflow-x: auto; }
+    :not(pre) > code { overflow-wrap: anywhere; }
+    /* Section pane, as on New Stuff: pinned under the main menu; on a phone it is one row that scrolls sideways */
+    .ns-sticky { position: sticky; top: 0; z-index: 90; background: var(--bg-secondary); margin: 0 -10px; padding: 4px 10px 8px; }
+    .ns-sticky.stuck { box-shadow: 0 6px 8px -6px rgba(0,0,0,0.6); }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+    nav.section-nav { padding: 8px 10px; }
+    p.section-nav { margin-bottom: 18px; }
+    .section-nav a { margin: 0; padding: 5px 13px; border: 1px solid var(--border-color); border-radius: 16px; background: var(--bg-tertiary);
+      color: var(--accent-cyan); text-decoration: none; font-weight: bold; white-space: nowrap; }
+    .section-nav a:hover { border-color: var(--accent-cyan); }
+    @media (max-width: 700px) { .ns-sticky .section-nav { flex-wrap: nowrap; overflow-x: auto; } }
+    .quick h2 { margin-top: 0; }
+    .quick li { margin: 6px 0; }
   </style>
 </head>
 <body>
@@ -27,8 +41,40 @@
       <h1>Oscuro's Oblivion Overhaul Remastered FULL</h1>
       <p class="subtitle">Release Tracker</p>
     </header>
-    <nav class="sticky-nav"><a href="../../index.html">devnull</a> | <a href="index.html">Home</a> | <a href="overview.html">Overview</a> | <a href="new-stuff.html">New Stuff</a> | <a href="devlog.html">Devlog</a> | <a href="changelog.html">Changelog</a> | <a href="install.html" class="highlight-text">Install</a> | <a href="dependencies.html">Dependencies</a> | <a href="spawn-danger.html">Spawn Danger</a> | <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">Downloads</a></nav>
-    <h1>Installation</h1>
+    <nav class="sticky-nav"><a href="../../index.html">devnull</a> | <a href="index.html">Home</a> | <a href="overview.html">Overview</a> | <a href="new-stuff.html">New Stuff</a> | <a href="devlog.html">Devlog</a> | <a href="changelog.html">Changelog</a> | <a href="install.html" class="highlight-text">Install</a> | <a href="dependencies.html">Dependencies</a> | <a href="spawn-danger.html">Spawn Danger</a> | <a href="install.html#get-the-archive">Downloads</a></nav>
+    <h1 id="top">Installation</h1>
+    <div id="ns-sentinel"></div>
+    <div class="ns-sticky" id="ns-sticky">
+      <nav class="section-nav" aria-label="Sections"><a href="#quick-steps">Quick steps</a><a href="#check-ue4ss">UE4SS</a><a href="#get-the-archive">Get the archive</a><a href="#mo2">MO2</a><a href="#manual">Manual</a><a href="#standard-edition">Standard Edition</a><a href="#load-order">Load order</a><a href="#verify">Verify</a><a href="#upgrade-beta1">Upgrade</a><a href="#uninstall">Uninstall</a></nav>
+    </div>
+
+<div class="highlight quick">
+<h2 id="quick-steps">Quick steps</h2>
+
+<p>A new install by hand, on the Steam version of the game. The rest of this page explains each step.</p>
+
+<p><strong>Download these four:</strong></p>
+
+<ol>
+<li><a href="https://www.nexusmods.com/oblivionremastered/mods/32?tab=files" target="_blank" rel="noopener">UE4SS</a>: the file <strong>&quot;UE4SS new&quot;</strong>, under Update files. Do not use &quot;stable&quot; (<a href="#check-ue4ss">why</a>).</li>
+<li><a href="https://www.nexusmods.com/oblivionremastered/mods/1966?tab=files" target="_blank" rel="noopener">MagicLoader</a></li>
+<li><a href="https://www.nexusmods.com/oblivionremastered/mods/1272?tab=files" target="_blank" rel="noopener">TesSyncMapInjector</a>: the file for Steam</li>
+<li><strong>OOORF:</strong> the main file on <a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Nexus Mods</a>, or the large <code>.7z</code> on <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/latest" target="_blank" rel="noopener">GitHub</a>. You do not need the debugging tools.</li>
+</ol>
+
+<p><strong>Then:</strong></p>
+
+<ol>
+<li>Install UE4SS, MagicLoader and TesSyncMapInjector as their pages say.</li>
+<li>Copy the <code>OblivionRemastered</code> folder from the OOORF archive into your game folder and let it merge.</li>
+<li>Open <code>Plugins.txt</code> in <code>OblivionRemastered\<wbr>Content\<wbr>Dev\<wbr>ObvData\<wbr>Data\</code> and add this line at the end: <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (<a href="#load-order">example</a>).</li>
+<li><strong class="lo-warn">Standard Edition only:</strong> in the same file, change <code>AltarDeluxe.esp</code> to <code>#AltarDeluxe.esp</code>, or the game can crash (<a href="#standard-edition">why</a>).</li>
+<li>Run MagicLoader, then start the game.</li>
+<li>Open <code>UE4SS.log</code> in <code>OblivionRemastered\<wbr>Binaries\<wbr>Win64\<wbr>ue4ss\</code> and look for <code>Git SHA #5e627997</code> and <code>[RAX] build</code>. If one is missing, see <a href="#verify">Verifying the install</a>.</li>
+</ol>
+
+<p>Coming from an OOORF alpha? <a href="#upgrade-beta1">Delete the old paks first</a>. Using Mod Organizer 2? See <a href="#mo2">its steps</a>.</p>
+</div>
 
 <p><strong>First time?</strong> Install the <a href="dependencies.html">dependencies</a> (the Steam version of Oblivion Remastered, UE4SS, MagicLoader, TesSyncMapInjector) before installing OOORF.</p>
 
@@ -58,7 +104,11 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 
 <p>Compare the <strong>Git SHA</strong>, not the version number: &quot;stable&quot; says v3.0.1 too. If you see another SHA, install &quot;UE4SS new&quot; over your UE4SS.</p>
 
-<h2>Get the archive</h2>
+<h2 id="get-the-archive">Get the archive</h2>
+
+<p class="section-nav"><a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Download from Nexus Mods</a><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/latest" target="_blank" rel="noopener">Download from GitHub</a><a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">All releases</a></p>
+
+<p>You also need UE4SS, MagicLoader and TesSyncMapInjector: see <a href="#quick-steps">Quick steps</a> for the links.</p>
 
 <p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a> or from <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a>. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a>).</p>
 
@@ -66,7 +116,7 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 
 <p>beta1 installs three pak sets in <code>…\Content\Paks\~mods\</code>: <code>OOO_Maps_P</code> (dungeons, camps, ground and navigation data), <code>OOO_Items_P</code> (armor, weapons and objects) and <code>OOO_Creatures_P</code> (creatures). Each set is three files: <code>.pak</code>, <code>.ucas</code> and <code>.utoc</code>. They replace the loose paks of the alphas, 97 sets in alpha93.</p>
 
-<h2>Install — Mod Organizer 2</h2>
+<h2 id="mo2">Install — Mod Organizer 2</h2>
 
 <p>Mod managers such as Mod Organizer 2 and Vortex should work, but they are not tested and not required. You can also <a href="#manual">install by hand</a>.</p>
 
@@ -231,7 +281,7 @@ OOO_DeluxeEdition.esp
 <p>3. From an alpha, follow <a href="#upgrade-beta1">Upgrading from an alpha to beta1</a> instead of these steps. From beta1 on, install the new release on top of the existing one (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
 <p>4. <strong>Save compatibility</strong>: most updates are compatible with existing saves, but check the per-release notes — any release that changes ESP record FormIDs or removes ESPs may require a clean save or a new game.</p>
 
-<h2>Uninstalling</h2>
+<h2 id="uninstall">Uninstalling</h2>
 
 <ul>
 <li><strong>MO2</strong>: deactivate the mod entry, optionally delete it.</li>
@@ -241,5 +291,29 @@ OOO_DeluxeEdition.esp
       <p>Source: <a href="https://github.com/devakm/OblivionRemastered_OOO" target="_blank" rel="noopener">github.com/devakm/OblivionRemastered_OOO</a> · Releases: <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases</a></p>
     </footer>
   </div>
+  <script>
+  /* Section pane: pinned under the main menu, whose height changes with the window width. Links to a place on
+     this page, also from another page, stop below both. */
+  (function () {
+    var mainNav = document.querySelector("nav.sticky-nav");
+    var box = document.getElementById("ns-sticky");
+    var sentinel = document.getElementById("ns-sentinel");
+    function mainHeight() { return mainNav.getBoundingClientRect().height; }
+    function layout() {
+      box.style.top = mainHeight() + "px";
+      document.documentElement.style.scrollPaddingTop = (mainHeight() + box.offsetHeight + 12) + "px";
+    }
+    function onScroll() { box.classList.toggle("stuck", sentinel.getBoundingClientRect().top < mainHeight()); }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", layout);
+    layout();
+    onScroll();
+    window.addEventListener("load", function () {
+      layout();
+      var target = location.hash && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+    });
+  })();
+  </script>
 </body>
 </html>
