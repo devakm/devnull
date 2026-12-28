@@ -9,12 +9,16 @@
   <style>
     /* Example load order: a mod and its OOO patch share a color */
     .load-order { background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 4px;
-      padding: 12px 16px; margin: 15px 0; overflow-x: auto; line-height: 1.5; font-family: 'Courier New', monospace; }
-    .load-order a, .load-order a:visited { text-decoration: underline; }
+      padding: 0.25em 1.25em; margin: 1em 0; font-family: inherit; font-size: 1em; line-height: inherit; }
+    .load-order pre { background: none; border: 0; padding: 0; margin: 1em 0; font: inherit; line-height: 1.55;
+      color: inherit; white-space: pre-wrap; }
+    .load-order pre a, .load-order pre a:visited { text-decoration: none; }
+    .load-order pre a:hover, .load-order pre a:focus { text-decoration: underline; }
     .load-order .lo-uorp, .load-order .lo-uorp:visited { color: #7FD08A; }
     .load-order .lo-shade, .load-order .lo-shade:visited { color: #FFE066; }
     .load-order .lo-rings, .load-order .lo-rings:visited { color: #7CB8FF; }
     .load-order .lo-oomc, .load-order .lo-oomc:visited { color: #D79BFF; }
+    .lo-warn { color: #FF6B6B; }
   </style>
 </head>
 <body>
@@ -74,6 +78,7 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 <p>4. Activate the mod (check it in the left pane).</p>
 <p>5. In the right-pane plugin list, ensure <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> is checked. Optionally check any of the OptionalPatches that match your other mods.</p>
 <p>6. Sort load order with LOOT (or your preferred tool).</p>
+<p>7. <strong>Standard Edition only:</strong> uncheck <code>AltarDeluxe.esp</code>. If MO2 does not let you, move it below OOORF and all other mods (see <a href="#standard-edition">why</a>).</p>
 
 <h3 id="test-mods">Optional test mods</h3>
 
@@ -119,16 +124,34 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 <p>2. Drag the contents of <code>OblivionRemastered\</code> into your <code>…\Oblivion Remastered\OblivionRemastered\</code> folder, accepting overwrites.</p>
 <p>3. Open <code>Plugins.txt</code> in <code>OblivionRemastered\<wbr>Content\<wbr>Dev\<wbr>ObvData\<wbr>Data\</code> and add this line at the end: <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (see the <a href="#load-order">example load order</a> below).</p>
 <p>4. (Optional) For each patch you want active, move its ESP from <code>…\Data\OptionalPatches\</code> up one level into <code>…\Data\</code>, and add it to <code>Plugins.txt</code> below the main plugin.</p>
-<p>5. Run MagicLoader, then start the game.</p>
-<p>6. Check the logs after the first launch (see <a href="#verify">Verifying the install</a>).</p>
+<p>5. <strong>Standard Edition only:</strong> in <code>Plugins.txt</code>, change the line <code>AltarDeluxe.esp</code> to <code>#AltarDeluxe.esp</code> (see <a href="#standard-edition">the next section</a>).</p>
+<p>6. Run MagicLoader, then start the game.</p>
+<p>7. Check the logs after the first launch (see <a href="#verify">Verifying the install</a>).</p>
+
+<h3 id="standard-edition">Standard Edition: switch off AltarDeluxe.esp</h3>
+
+<p>If you do not own the Deluxe Edition, change the line <code>AltarDeluxe.esp</code> in <code>Plugins.txt</code> to this:</p>
+
+<pre><code>#AltarDeluxe.esp</code></pre>
+
+<p>Steam installs this file with the Standard Edition too, but the game does not load it. TesSyncMapInjector still counts it. Every plugin below it then gets the wrong number, and OOORF&#x27;s creatures and items do not get their models. The game can crash when the first OOORF creature appears, for example as soon as you leave the starter dungeon.</p>
+
+<ul>
+<li>If your mod manager changes the line back, move <code>AltarDeluxe.esp</code> to the end of the list, below OOORF and all other mods.</li>
+<li>You can do this with an existing save.</li>
+<li>If you own the Deluxe Edition, leave the line as it is.</li>
+</ul>
 
 <h3 id="load-order">Example load order</h3>
 
+<div class="load-order">
 <p>This is <code>Plugins.txt</code> with the game&#x27;s own files first, then the Unofficial Patch, then OOORF, then other mods. Leave out every line that you have no file for.</p>
 
-<p>Colored lines are mods we recommend. They are optional. Click a name to open its page. The OOO patch for a mod has the same color as the mod.</p>
+<p><strong class="lo-warn">Red line, Standard Edition:</strong> write <code>#AltarDeluxe.esp</code> instead of <code>AltarDeluxe.esp</code>, and leave out the two other lines with &quot;Deluxe&quot; in the name (see <a href="#standard-edition">why</a>). On the Deluxe Edition, keep the line as it is.</p>
 
-<pre class="load-order">Oblivion.esm
+<p>The other colored lines are mods we recommend. They are optional. Click a name to open its page. The OOO patch for a mod has the same color as the mod.</p>
+
+<pre>Oblivion.esm
 DLCBattlehornCastle.esp
 DLCFrostcrag.esp
 DLCHorseArmor.esp
@@ -140,7 +163,7 @@ DLCThievesDen.esp
 DLCVileLair.esp
 Knights.esp
 AltarESPMain.esp
-AltarDeluxe.esp
+<span class="lo-warn">AltarDeluxe.esp</span>
 <a class="lo-uorp" href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">Unofficial Oblivion Remastered Patch.esp</a>
 <a class="lo-uorp" href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">Unofficial Oblivion Remastered Patch - Deluxe.esp</a>
 <strong>Oscuro&#x27;s_Oblivion_Overhaul.esp</strong>
@@ -153,6 +176,7 @@ OOO_DeluxeEdition.esp
 <span class="lo-uorp">OOO_UORP.esp</span></pre>
 
 <p>The patches that start with <code>OOO_</code> go last, below the main plugin and below the mod that each one is for.</p>
+</div>
 
 <h2 id="verify">Verifying the install</h2>
 
@@ -177,6 +201,7 @@ OOO_DeluxeEdition.esp
 <li><strong>A Git SHA other than <code>5e627997</code> or <code>30afe5ff</code>:</strong> you have the wrong UE4SS. Install &quot;UE4SS new&quot; over it (see <a href="#check-ue4ss">Check UE4SS first</a>).</li>
 <li><strong><code>Failed to load dll &lt;…\RAX\dlls\main.dll&gt; for mod RAX</code>:</strong> wrong UE4SS as well. RAX cannot load, so the new dungeons do not load.</li>
 <li><strong>No <code>[RAX] build</code> line:</strong> RAX did not load. Check the Git SHA. If it is one of the two, check that <code>Mods\RAX\</code> holds <code>enabled.txt</code> and <code>dlls\main.dll</code>.</li>
+<li><strong>Standard Edition: <code>AltarDeluxe.esp skipped! No ini or json found.</code></strong> above the line <code>Oscuro&#x27;s_Oblivion_Overhaul.esp loaded with plugin id</code>: TesSyncMapInjector counts a plugin that the game does not load, and the game can crash when an OOORF creature appears. Write <code>#AltarDeluxe.esp</code> in <code>Plugins.txt</code> (see <a href="#standard-edition">Standard Edition</a>). The log then says <code>#AltarDeluxe.esp skipped! No esp found.</code> On the Deluxe Edition, the line is correct as it is.</li>
 <li><strong><code>[BEGONE] This UE4SS is too old</code>, or many <code>[BEGONE] ERR timer</code> lines:</strong> wrong UE4SS. These lines are not the cause of a crash. You can also delete <code>Mods\Begone\</code>: it is a test tool that you do not need to play.</li>
 </ul>
 
