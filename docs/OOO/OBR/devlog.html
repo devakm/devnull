@@ -85,6 +85,99 @@
     <h1>Devlog — the story behind each release</h1>
     <p>Notes on what changed in each release and how it was built, drawn from the build logs of the item and map work behind OOORF. For the file-level list, see the <a href="changelog.html">changelog</a>; for the new armor sets, the <a href="new-stuff.html">New Stuff</a> page.</p>
 
+    <section id="beta2">
+      <!-- TODO-BETA2-month and TODO-BETA2-date: fill in after the release -->
+      <h2>beta2 — TODO-BETA2-month</h2>
+      <p>beta2 was released on TODO-BETA2-date. It is a fast release that fixes bugs found in beta1, and it adds no new creatures, items or quests. In the dungeons, chests stand on the floor, objects that OOO removed are gone, and the local map has OOO&#x27;s north. RAX prevents a base-game crash at a click in the console, and gives OOO&#x27;s special effects their own icons. The torch drops when it should and stays on the ground. Script messages show without the <code>[NL]</code> tag, and 145 items that had no model use one from the base game.</p>
+      <div class="devlog-arcs">
+        <a class="arc-card" href="#a-b2-leftovers">
+          <h4>Objects that OOO removed</h4>
+          <p>OOO&#x27;s dungeon maps are copies of base-game maps. More than 70 objects that OOO had taken out were still in the copies, among them a closed gate in Cehani with six chests behind it.</p>
+          <span class="jump">Jump to the story ↓</span>
+        </a>
+        <a class="arc-card" href="#a-b2-chests">
+          <h4>Chests on the floor</h4>
+          <p>The stone in the Remastered maps is often a little lower than the stone OOO placed its chests on. 47 chests, barrels and other containers in 10 dungeons were measured against the stone that the game draws, and moved onto it.</p>
+          <span class="jump">Jump to the story ↓</span>
+        </a>
+        <a class="arc-card" href="#a-b2-console">
+          <h4>The crash in the console</h4>
+          <p>A click on a chest with the console open crashed the game, in an OOO dungeon and in a base-game ruin. The cause is in the base game, and RAX now prevents it.</p>
+          <span class="jump">Jump to the story ↓</span>
+        </a>
+        <a class="arc-card" href="#a-b2-effects">
+          <h4>Names and icons for special effects</h4>
+          <p>75 of OOO&#x27;s special effects were only called &quot;Script Effect&quot;, and all of them had the same icon. The names needed a change in the plugin, the icons a new part of RAX.</p>
+          <span class="jump">Jump to the story ↓</span>
+        </a>
+        <a class="arc-card" href="#a-b2-items">
+          <h4>Items that had no model</h4>
+          <p>Classic OOO has its own art for many Shivering Isles weapons, staves and robes. That art does not exist in Oblivion Remastered, so 145 items showed nothing. They now use the base-game model that is closest to them.</p>
+          <span class="jump">Jump to the story ↓</span>
+        </a>
+      </div>
+      <div class="devlog-timeline">
+        <div class="milestone" id="dl-2026-12-26-yeleri">
+          <div class="date">2026-12-26</div>
+          <h3>The entrance and the last room of Yeleri</h3>
+          <p>Grass of the Remastered landscape grew through the stone floor at the entrance of Yeleri. The game now leaves out the grass on that floor. In the room of Eregor a brazier stood inside a stone sarcophagus, and a statue with six candles hung in the air above another. OOO has four sarcophagi in that row, and the map copied from the base game has six. The two that OOO removed are hidden, so the brazier stands free, and the statue and the candles stand on the stone. Both were confirmed in game on 2026-12-26.</p>
+          <p class="xlinks">New Stuff card: <a href="new-stuff.html#Yeleri">Yeleri</a></p>
+        </div>
+        <div class="milestone" id="a-b2-leftovers">
+          <div class="date">2026-12-27</div>
+          <h3>Objects that OOO removed</h3>
+          <p>The two sarcophagi of Yeleri led to a search of all the other dungeon maps. The objects of the base game in them were compared with OOO&#x27;s plugin, and 74 should not have been there. In Cehani a closed gate stood in a hall where OOO has none, and its switch and six chests were behind it. Deep Cover Cave and Drowned Hopes Cave had the stone rings of campfires, Narind the spikes of a trap, and four caves had broken crates and barrels. In Arondar Arestenia a base-game chest stood on a pedestal, and OOO&#x27;s own chest was inside the stone under it. All of these are hidden now, and OOO&#x27;s chest stands on top. The glow of a removed door in Varastal is gone too. This was confirmed in game on 2026-12-27.</p>
+          <p class="xlinks">New Stuff cards: <a href="new-stuff.html#Cehani">Cehani</a>, <a href="new-stuff.html#Arondar">Arondar</a>, <a href="new-stuff.html#Varastal">Varastal</a>, <a href="new-stuff.html#caves">Caves of the smugglers</a></p>
+        </div>
+        <div class="milestone" id="dl-2026-12-27-torch">
+          <div class="date">2026-12-27</div>
+          <h3>The dropped torch</h3>
+          <p>In OOO you drop your torch when you draw a two-handed weapon, a staff or a bow. In the Remaster the torch was dropped, but the game still counted it as the torch in your hand. So the shield stayed visible next to a two-handed weapon, and the torch came back when you put the weapon away. The script now takes the torch out of the hand first and then drops it. With a one-handed weapon and a shield the torch drops when you draw, not when you close the inventory. Classic OOO hid the extra messages with blank ones, and the Remaster shows each blank message as a line of its own. The script now uses commands that print nothing. This was confirmed in game on 2026-12-27.</p>
+          <p>The light of the dropped torch was a custom light, and a custom light in a plugin can crash the Remaster. It is now a base-game light, and so is the lantern in Ocato&#x27;s chambers.</p>
+        </div>
+        <div class="milestone" id="a-b2-console">
+          <div class="date">2026-12-27</div>
+          <h3>A click in the console</h3>
+          <p>A click on an object with the console open shows its ID. This was used to check the moved chests in game, and on one of them the game crashed. The same click crashed it in Kemen, a base-game ruin that OOO does not change. To describe an object, the console reads data that the game does not fill in for some chests and doors. RAX now gives it an empty value to read, so the console shows the object and the game goes on. This was confirmed in game on 2026-12-27, on two chests that had crashed the game before.</p>
+        </div>
+        <div class="milestone" id="a-b2-chests">
+          <div class="date">2026-12-27</div>
+          <h3>Chests on the floor</h3>
+          <p>In the Ayleid ruins the stone of the Remastered map is often lower than the stone that OOO placed its chests on, by up to 9 cm. The game draws only the Remastered stone, so the chests hung above it. Others stood on rough floor with one side in the air, and a chest and a barrel were sunk deep into the floor. 47 chests, barrels and other containers in 10 dungeons were measured against the stone that the game draws, and got a new place on it. This was confirmed in game on 2026-12-27.</p>
+          <p class="xlinks">New Stuff cards: <a href="new-stuff.html#ruins">Ayleid ruins</a>, <a href="new-stuff.html#caves">Caves of the smugglers</a></p>
+        </div>
+        <div class="milestone" id="dl-2026-12-28-north">
+          <div class="date">2026-12-28</div>
+          <h3>North on the local map</h3>
+          <p>Each dungeon has a marker that tells the local map where north is. OOO turned many of these markers, but the maps still had the markers of the base-game dungeons they were copied from. In 12 dungeons the two were different, so the local map was turned. The maps now have OOO&#x27;s markers. This was confirmed in game on 2026-12-27, and for Yeleri on 2026-12-28.</p>
+        </div>
+        <div class="milestone" id="dl-2026-12-28-menus">
+          <div class="date">2026-12-28</div>
+          <h3>Messages and menus without [NL]</h3>
+          <p>The Remaster takes the text of a script message from the text files that OOO installs. A message that is written in the script itself shows with the tag <code>[NL]</code>. Eight OOO scripts still had such messages, among them the one that runs when Eregor dies. The choices in two menus had the same fault: the weather menu of the Elemental Shard, and the menu for grinding with the mortar and pestle. All of these texts now come from the text files. The two menus were confirmed in game on 2026-12-28.</p>
+        </div>
+        <div class="milestone" id="a-b2-effects">
+          <div class="date">2026-12-28</div>
+          <h3>Names and icons for special effects</h3>
+          <p>Many effects of OOO run a script, such as those of the shards and of Light of Dawn. The menus called 75 of them &quot;Script Effect&quot;, because the Remaster does not accept the form in which OOO&#x27;s plugin stored their names. With the names in the form of the base game, the menus show them: the Gust Shard now says &quot;Gust of Wind&quot;.</p>
+          <p>The icon was a separate problem. The game has one icon for all script effects, and no plugin can change that. RAX now gives each effect its own icon, from a list that OOO installs in <code>Data\EffectIcons</code>. The Windfist Shard shows Telekinesis, and each Geomancy spell shows its stone. Another mod can use such a list for its own plugin. Names and icons were confirmed in game on 2026-12-28, on two shards, Light of Dawn and a Geomancy spell.</p>
+          <p class="xlinks">New Stuff cards: <a href="new-stuff.html#LightOfDawn">Light of Dawn</a>, <a href="new-stuff.html#non-journal-quests">Geomancy</a></p>
+        </div>
+        <div class="milestone" id="a-b2-items">
+          <div class="date">2026-12-28</div>
+          <h3>Items that had no model</h3>
+          <p>Classic OOO has its own art for many weapons, staves, robes and masks of the Shivering Isles. That art does not exist in Oblivion Remastered, so 145 items had no model and no icon, although enemies carried them and chests held them. Each item was compared with the base game. Most of them have values or enchantments that no base-game item has, so they stay in the game. They now use the model and the icon of the base-game item that is closest to them: a staff looks like the base-game staff with the same or the closest spell, and the axes of the heretics look like Glass war axes, because OOO&#x27;s axe was made from one. Golden Saints no longer get the two-handed weapons that have no fitting model. The ten shards of the Gargoyles look like gems. The items were confirmed in game on 2026-12-28.</p>
+          <p class="xlinks">New Stuff card: <a href="new-stuff.html#Gargoyle">Gargoyle</a></p>
+        </div>
+        <div class="milestone" id="dl-beta2-released">
+          <div class="date">TODO-BETA2-date</div>
+          <h3>beta2 released</h3>
+          <p>beta2 also has a new optional patch for <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a>, so that this mod can load after OOORF. The patch was confirmed in game on 2026-12-28.</p>
+          <p class="xlinks">Install: <a href="install.html#update-beta2">Updating to beta2</a>, <a href="install.html#bur-patch">Balanced Unleveled Rewards</a></p>
+        </div>
+      </div>
+    </section>
+
     <section id="beta1">
       <h2>beta1 — December 2026</h2>
       <p>beta1 was released on 2026-12-25. It gives thirteen groups of OOO creatures their own look in place of a borrowed vanilla creature: Snow Leopards, Tundra Wolves, Arctic Bears, Gargoyles, Hell Hounds, ten kinds of golem, Bog Ogres, Jaguars, Snow Mountain Lions, Shadow Wolves, Frost Titans, the Shivering Isles wisps and the Dead Citizens of Passwall. It adds the Seducer, a winged daedra from classic OOO that alpha93 did not have. It adds the Heaven&#x27;s Fury armor, the Ancient Mithril weapons, the Heaven&#x27;s Fury Longsword, the Shadowscale armor and weapons (called Ancient Harbinger in alpha93) with a hidden quest that leads to them, the Worn Iron, Durable Iron and Worn Dwemer armor, the seven Goblin Tribal Shields and the Valen and Heavy Valen armor. Weapons keep their full detail up close, armor dropped on the ground shows its own set&#x27;s model, the <a href="new-stuff.html#path-of-iron">Path of Iron</a> quest objects and OOO&#x27;s 35 wall notices stay in place, and snow covers the tents of the four Skyrim bandit camps. The landscape is changed at ten camps, so that they fit the Remastered ground. All 17 OOO dungeons are rebuilt. The base game has a bug that stops NPCs at interior doors a mod adds; in OOO&#x27;s dungeons they now open the doors and gates, and they walk around OOO&#x27;s furniture. New navigation data lets NPCs walk around OOO objects in Tamriel too, and the Smoke Hole rangers follow new road points to an Oblivion gate. RAX fixes three more base-game bugs: NPCs woken by combat no longer fight without their cuirass, NPCs show the cuirass they wear instead of a shirt, and objects that a mod adds with their own model in the map, such as OOO&#x27;s snow-covered tents, do not appear twice.</p>
@@ -497,7 +590,7 @@
           <div class="date">2026-12-22</div>
           <h3>Three pak sets</h3>
           <p>alpha93 installed its UE5 content as 97 loose pak sets, and beta1 would have needed 154. They are now merged into three: <code>OOO_Maps_P</code> for dungeons, camps, ground and navigation data, <code>OOO_Items_P</code> for armor, weapons and objects, and <code>OOO_Creatures_P</code> for creatures. A fix to a map can be tested and released without the other two. An old map pak left from an alpha can win over the new one, so the archive has a list of every old file to delete.</p>
-          <p class="xlinks">Install: <a href="install.html#upgrade-beta1">Upgrading from an alpha to beta1</a></p>
+          <p class="xlinks">Install: <a href="install.html#upgrade-beta1">Upgrading from an alpha</a></p>
         </div>
         <div class="milestone" id="dl-2026-12-23-seranpen">
           <div class="date">2026-12-23</div>
