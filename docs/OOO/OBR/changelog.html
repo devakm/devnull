@@ -47,6 +47,30 @@
 <h3>In detail</h3>
 
 <ul>
+<li><strong>Drop Lit Torches:</strong> if you hold a torch and draw a two-handed weapon, a staff or a bow, OOO makes you drop the torch. beta2 fixes four problems:
+<ul>
+<li>Your shield no longer shows next to a two-handed weapon.</li>
+<li>The dropped torch no longer returns to your hand when you put the weapon away.</li>
+<li>If you carry a shield and draw a one-handed weapon, you drop the torch at once. Before, you dropped the torch later, when you closed the inventory.</li>
+<li>OOO shows far fewer messages when you drop a torch or pick up a torch.</li>
+</ul>
+If you draw a one-handed weapon and carry no shield, you keep the torch in your hand.</li>
+<li><strong>Names and icons for OOO&#x27;s script effects:</strong> some of OOO&#x27;s magic effects run a script. The <a href="new-stuff.html#Gargoyle">Gargoyle</a> shards, the <a href="new-stuff.html#non-journal-quests">Geomancy</a> spells and unique weapons such as <a href="new-stuff.html#LightOfDawn">Light of Dawn</a> have script effects. Before, all of OOO&#x27;s script effects had the generic Script Effect icon, and 75 of them had only the name &quot;Script Effect&quot;.
+<ul>
+<li>Names: the 75 effects now show the names that OOO gave them. For example, the effect of the Gust Shard is called &quot;Gust of Wind&quot;.</li>
+<li>Icons: RAX now gives 191 script effects an icon that fits the effect. For example, the effect of the Windfist Shard has the Telekinesis icon. The effect &quot;Geomancy&quot; has the icon of the gem or metal that gives you the spell.</li>
+<li>Spells with more than one effect: the spell shows the icon of the effect with the highest magicka cost. This is the rule of the base game, and beta2 does not change it.</li>
+</ul>
+RAX reads the icons from the new file <code>EffectIcons/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>. beta2 installs the <code>EffectIcons</code> folder next to the <code>SyncMap</code> folder.</li>
+<li><strong>Texts:</strong> the game shows the tag <code>[NL]</code> in front of a text that it does not find in its text files.
+<ul>
+<li>Messages without <code>[NL]</code>: the messages after the death of Eregor, the message about the jewel from <a href="new-stuff.html#Narind">Narind</a>, and the message at the locked cupboard in Ma&#x27;zaddha&#x27;s house. The messages of the Arcane Theft Shard, the Elemental Shard and the mortar and pestle are fixed too.</li>
+<li>Menu choices without <code>[NL]</code>: the weather menu of the Elemental Shard, and the menu for grinding gems with the mortar and pestle.</li>
+<li>Item names: more than 40 items did not have their name in the text files. They have it now, for example Long Fang&#x27;s Pelt and the Luminary Shoes.</li>
+<li>Special letters: nine books and the names of five creatures in <a href="new-stuff.html#LipsandTarn">Lipsand Tarn</a> now show letters such as &quot;ë&quot; correctly, for example in &quot;Tulwë&quot;.</li>
+<li>Blood Golem: the golem that vampires summon is now called Blood Golem. Before, it was called Flesh Golem.</li>
+<li><a href="new-stuff.html#find-quests">Notices</a> in Anvil: the notices now say &quot;Countess Umbranox&quot;, and we corrected the spelling.</li>
+</ul></li>
 <li><strong>Dungeons:</strong>
 <ul>
 <li><a href="new-stuff.html#Yeleri">Yeleri</a>, entrance: grass no longer grows through the stone floor.</li>
@@ -64,14 +88,6 @@
 <li><a href="new-stuff.html#BloodClot">Blood Clot Cave</a>: two barrels next to a fire were sunk into the ground. They stand on the ground now.</li>
 <li>Local map: in 12 dungeons, north on the local map pointed in the wrong direction. It is correct now in these dungeons: <a href="new-stuff.html#BloodClot">Blood Clot Cave</a>, <a href="new-stuff.html#BrokenTooth">Broken Tooth Cave</a>, <a href="new-stuff.html#Dostares">Dostares</a>, <a href="new-stuff.html#caves">Drowned Hopes Cave</a>, <a href="new-stuff.html#GloomWay">Gloom Way Cave</a>, <a href="new-stuff.html#GraveGround">Grave Ground Cave</a>, <a href="new-stuff.html#LipsandTarn">Lipsand Tarn Sacred Halls</a>, <a href="new-stuff.html#Narind">Narind</a>, <a href="new-stuff.html#caves">Red Gill Cave</a>, <a href="new-stuff.html#Rosulas">Rosulas</a>, <a href="new-stuff.html#Varastal">Varastal</a> and <a href="new-stuff.html#Yeleri">Yeleri</a>.</li>
 </ul></li>
-<li><strong>Torches:</strong> if you hold a torch and draw a two-handed weapon, a staff or a bow, OOO makes you drop the torch. beta2 fixes four problems:
-<ul>
-<li>Your shield no longer shows next to a two-handed weapon.</li>
-<li>The dropped torch no longer returns to your hand when you put the weapon away.</li>
-<li>If you carry a shield and draw a one-handed weapon, you drop the torch at once. Before, you dropped the torch later, when you closed the inventory.</li>
-<li>OOO shows far fewer messages when you drop a torch or pick up a torch.</li>
-</ul>
-If you draw a one-handed weapon and carry no shield, you keep the torch in your hand.</li>
 <li><strong>Two custom lights replaced:</strong> a custom light in a plugin can crash Oblivion Remastered. OOO still had two custom lights: the lantern in Ocato&#x27;s chambers in the Imperial City, and the light of a dropped torch. beta2 replaces these two lights with base-game lights. We have no report of a crash from these two lights.</li>
 <li><strong>Items that had no model:</strong> most of these items used classic OOO art that does not exist in Oblivion Remastered. Each item now has the model and the icon of a similar item. The items keep the damage and the enchantments that OOO gave them.
 <ul>
@@ -85,23 +101,7 @@ If you draw a one-handed weapon and carry no shield, you keep the torch in your 
 <li>Gargoyle shards: the ten shards that <a href="new-stuff.html#Gargoyle">Gargoyles</a> can carry, for example the Windfist Shard, now have a gem as their model. Their icons already showed gems.</li>
 <li>Single items in the Shivering Isles: Bregor&#x27;s Helmet, the Baliwog Mace, the Obelisk Shard and the Dark Crystals.</li>
 <li>Single items in Cyrodiil: the Hestarius Family Crest Shield, the Boots of the Void, the Valen Hood, and the Imperial Watch, Imperial Elite and Unfinished Blackwood Cuirasses.</li>
-<li>Capes and cloaks: the base game has no capes. OOO&#x27;s capes and cloaks, for example the Crimson Cape, show as a hood.</li>
-</ul></li>
-<li><strong>Names and icons for OOO&#x27;s script effects:</strong> some of OOO&#x27;s magic effects run a script. The <a href="new-stuff.html#Gargoyle">Gargoyle</a> shards, the <a href="new-stuff.html#non-journal-quests">Geomancy</a> spells and unique weapons such as <a href="new-stuff.html#LightOfDawn">Light of Dawn</a> have script effects. Before, all of OOO&#x27;s script effects had the generic Script Effect icon, and 75 of them had only the name &quot;Script Effect&quot;.
-<ul>
-<li>Names: the 75 effects now show the names that OOO gave them. For example, the effect of the Gust Shard is called &quot;Gust of Wind&quot;.</li>
-<li>Icons: RAX now gives 191 script effects an icon that fits the effect. For example, the effect of the Windfist Shard has the Telekinesis icon. The effect &quot;Geomancy&quot; has the icon of the gem or metal that gives you the spell.</li>
-<li>Spells with more than one effect: the spell shows the icon of the effect with the highest magicka cost. This is the rule of the base game, and beta2 does not change it.</li>
-</ul>
-RAX reads the icons from the new file <code>EffectIcons/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>. beta2 installs the <code>EffectIcons</code> folder next to the <code>SyncMap</code> folder.</li>
-<li><strong>Texts:</strong> the game shows the tag <code>[NL]</code> in front of a text that it does not find in its text files.
-<ul>
-<li>Messages without <code>[NL]</code>: the messages after the death of Eregor, the message about the jewel from <a href="new-stuff.html#Narind">Narind</a>, and the message at the locked cupboard in Ma&#x27;zaddha&#x27;s house. The messages of the Arcane Theft Shard, the Elemental Shard and the mortar and pestle are fixed too.</li>
-<li>Menu choices without <code>[NL]</code>: the weather menu of the Elemental Shard, and the menu for grinding gems with the mortar and pestle.</li>
-<li>Item names: more than 40 items did not have their name in the text files. They have it now, for example Long Fang&#x27;s Pelt and the Luminary Shoes.</li>
-<li>Special letters: nine books and the names of five creatures in <a href="new-stuff.html#LipsandTarn">Lipsand Tarn</a> now show letters such as &quot;ë&quot; correctly, for example in &quot;Tulwë&quot;.</li>
-<li>Blood Golem: the golem that vampires summon is now called Blood Golem. Before, it was called Flesh Golem.</li>
-<li><a href="new-stuff.html#find-quests">Notices</a> in Anvil: the notices now say &quot;Countess Umbranox&quot;, and we corrected the spelling.</li>
+<li>Capes and cloaks: the base game has no capes. OOO&#x27;s capes and cloaks, for example the Crimson Cape, show as a hood (for now).</li>
 </ul></li>
 <li><strong>Changed item values:</strong>
 <ul>
