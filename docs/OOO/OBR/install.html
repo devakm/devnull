@@ -45,7 +45,7 @@
     <h1 id="top">Installation</h1>
     <div id="ns-sentinel"></div>
     <div class="ns-sticky" id="ns-sticky">
-      <nav class="section-nav" aria-label="Sections"><a href="#quick-steps">Quick steps</a><a href="#check-ue4ss">UE4SS</a><a href="#get-the-archive">Get the archive</a><a href="#mo2">MO2</a><a href="#manual">Manual</a><a href="#standard-edition">Standard Edition</a><a href="#load-order">Load order</a><a href="#verify">Verify</a><a href="#update-beta2">Upgrade</a><a href="#uninstall">Uninstall</a></nav>
+      <nav class="section-nav" aria-label="Sections"><a href="#quick-steps">Quick steps</a><a href="#check-ue4ss">UE4SS</a><a href="#get-the-archive">Get the archive</a><a href="#mo2">MO2</a><a href="#manual">Manual</a><a href="#standard-edition">Standard Edition</a><a href="#load-order">Load order</a><a href="#verify">Verify</a><a href="#patch-beta2.1">Patch</a><a href="#update-beta2">Upgrade</a><a href="#uninstall">Uninstall</a></nav>
     </div>
 
 <div class="highlight quick">
@@ -67,6 +67,7 @@
 <ol>
 <li>Install UE4SS, MagicLoader and TesSyncMapInjector as their pages say.</li>
 <li>Copy the <code>OblivionRemastered</code> folder from the OOORF archive into your game folder and let it merge.</li>
+<li>Install the <a href="#patch-beta2.1">patch beta2.1</a> in the same way, and replace <code>main.dll</code>.</li>
 <li>Open <code>Plugins.txt</code> in <code>OblivionRemastered\<wbr>Content\<wbr>Dev\<wbr>ObvData\<wbr>Data\</code> and add this line at the end: <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (<a href="#load-order">example</a>).</li>
 <li><strong class="lo-warn">Standard Edition only:</strong> in the same file, change <code>AltarDeluxe.esp</code> to <code>#AltarDeluxe.esp</code>, or the game can crash (<a href="#standard-edition">why</a>). If you use Vortex, follow <a href="#vortex">the steps for Vortex</a>.</li>
 <li>Run MagicLoader, then start the game.</li>
@@ -267,6 +268,7 @@ OOO_DeluxeEdition.esp
 [RAX][formsplit] one form object per creature on
 [RAX][pairfix] on (...)
 [RAX][consolefix] console click crash fix on
+[RAX][xaagfix] spawn point pairing ID fix on
 [RAX][equipfix] slot fix on
 [RAX][equipfix] torso fix on (...)
 [RAX][efficon] Oscuro&#x27;s_Oblivion_Overhaul.esp (load index ...): 148 effects with the icon of their line, ...
@@ -274,7 +276,7 @@ OOO_DeluxeEdition.esp
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] --[[ Got Oblivion&#x27;s Unreal Sync Map! ]]--
 [Lua] [BB&#x27;s TesSyncMapInjector v0.1.8] Applying Oscuro&#x27;s_Oblivion_Overhaul.ini...</code></pre>
 
-<p>With UE4SS v4.0.0, the first line is <code>UE4SS - v4.0.0 - Git SHA #30afe5ff</code>. The lines <code>[RAX][consolefix]</code> and <code>[RAX][efficon]</code> are new in beta2.</p>
+<p>With UE4SS v4.0.0, the first line is <code>UE4SS - v4.0.0 - Git SHA #30afe5ff</code>. The lines <code>[RAX][consolefix]</code> and <code>[RAX][efficon]</code> are new in beta2, and the line <code>[RAX][xaagfix]</code> is new in the patch beta2.1.</p>
 
 <p>If the log looks different:</p>
 
@@ -289,6 +291,19 @@ OOO_DeluxeEdition.esp
 <p>MagicLoader is a separate program that runs before the game. It writes its own log at <code>&lt;game&gt;\MagicLoader\Log.txt</code>, not the UE4SS log.</p>
 
 <p>In-game smoke test: spawn into the world (any new game or existing save). Encountering OOO-only creatures, items, or the Obsidian armor / weapons confirms records loaded; teleporting to one of the new <code>L_*_Map</code> cells confirms the engine paks loaded.</p>
+
+<h2 id="patch-beta2.1">Installing the patch beta2.1</h2>
+
+<p>beta2.1 is a patch with one file (0.5 MB), the RAX mod file <code>main.dll</code>. What it fixes is on the <a href="changelog.html#beta2.1">Changelog</a>. You need beta2, and the same UE4SS as for beta2.</p>
+
+<ol>
+<li>Close the game.</li>
+<li>Download the patch from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2.1" target="_blank" rel="noopener">GitHub</a> or <a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Nexus Mods</a> (the file &quot;OOORF Beta2.1 Patch&quot;).</li>
+<li>Copy the <code>OblivionRemastered</code> folder from the archive into your game folder, and replace <code>main.dll</code>. With a mod manager, install the patch as a new mod and let it overwrite the files of OOORF. We did not test the patch with a mod manager.</li>
+<li>Start the game, open <code>UE4SS.log</code> and look for the line <code>[RAX] build 17f3d4d</code>. With beta2 alone, the line says <code>[RAX] build 55dfd55</code>.</li>
+</ol>
+
+<p>An existing save works.</p>
 
 <h2 id="update-beta2">Updating from beta1 or beta1.1 to beta2</h2>
 

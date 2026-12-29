@@ -16,6 +16,18 @@
     <nav class="sticky-nav"><a href="../../index.html">devnull</a> | <a href="index.html">Home</a> | <a href="overview.html">Overview</a> | <a href="new-stuff.html">New Stuff</a> | <a href="devlog.html">Devlog</a> | <a href="changelog.html" class="highlight-text">Changelog</a> | <a href="install.html">Install</a> | <a href="dependencies.html">Dependencies</a> | <a href="spawn-danger.html">Spawn Danger</a> | <a href="install.html#get-the-archive">Downloads</a></nav>
     <h2>Per-release changes</h2>
 <p>Newest first. Click a release name in the index to jump to it.</p>
+<hr><h2 id="beta2.1">beta2.1</h2>
+<p>Download from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2.1" target="_blank" rel="noopener">GitHub</a> or <a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Nexus Mods</a> (the file &quot;OOORF Beta2.1 Patch&quot;)</p>
+
+<p><strong>beta2.1 is a small patch for beta2.</strong> It replaces one file, the RAX mod file <code>main.dll</code>. It is not a full install: install beta2 first, then this patch. An existing save works. See <a href="install.html#patch-beta2.1">Installing the patch beta2.1</a>.</p>
+
+<ul>
+<li><strong>OOORF and OblivionPerfFix 2.1.0 work together now.</strong> Both change the same two places in the game. In beta2, RAX then switched off two of its fixes: some creatures showed the name, stats and loot of another creature with the same model, and the tents in snowy bandit camps showed twice, one inside the other. With beta2.1 both fixes work. Other versions of OblivionPerfFix are not tested.</li>
+<li><strong>RAX prevents a crash at spawn points with a wrong XAAG entry.</strong> XAAG is the pairing ID that connects an object in a plugin to an object of the UE5 map. A spawn point must not have one. No spawn point in <code>Oblivion.esm</code> or <code>AltarESPMain.esp</code> has one. A popular xEdit script for modders adds XAAG to every placed reference in a plugin, spawn points (LVLC) included. Such a spawn point can crash the game. The fault is not in OOORF: any plugin that was made with this script can have it. RAX now clears the entry when the game loads the spawn point. It should also work with a save that already has the entry, so you should not need a new game.</li>
+<li><strong>Two mods that we know:</strong> <code>Sheep.esp</code> has two such bandit spawn points near Barren Cave. <code>Little Quests.esp</code> has two such conjurer spawn points in Fort Black Boot, and this mod has had no update since June 2025. We tested the patch in the game with both mods.</li>
+<li><strong>If you make mods:</strong> remove XAAG and XACN from every spawn point (LVLC) in your plugin.</li>
+</ul>
+
 <hr><h2 id="beta2">beta2</h2>
 <p>Download from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">GitHub</a> or <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a></p>
 
