@@ -59,7 +59,7 @@
 <li><a href="https://www.nexusmods.com/oblivionremastered/mods/32?tab=files" target="_blank" rel="noopener">UE4SS</a>: the file <strong>&quot;UE4SS new&quot;</strong>, under Update files. Do not use &quot;stable&quot; (<a href="#check-ue4ss">why</a>).</li>
 <li><a href="https://www.nexusmods.com/oblivionremastered/mods/1966?tab=files" target="_blank" rel="noopener">MagicLoader</a></li>
 <li><a href="https://www.nexusmods.com/oblivionremastered/mods/1272?tab=files" target="_blank" rel="noopener">TesSyncMapInjector</a>: the file for Steam</li>
-<li><strong>OOORF:</strong> the main file on <a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Nexus Mods</a>, or the large <code>.7z</code> on <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/latest" target="_blank" rel="noopener">GitHub</a>. You do not need the debugging tools.</li>
+<li><strong>OOORF:</strong> the large <code>.7z</code> on <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/latest" target="_blank" rel="noopener">GitHub</a>. You do not need the debugging tools. <a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Nexus Mods</a> still has beta1.</li>
 </ol>
 
 <p><strong>Then:</strong></p>
@@ -107,13 +107,14 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 
 <h2 id="get-the-archive">Get the archive</h2>
 
-<p class="section-nav"><a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">Download from Nexus Mods</a><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/latest" target="_blank" rel="noopener">Download from GitHub</a><a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">All releases</a></p>
+<!-- TODO-BETA2-nexus: Nexus Mods has beta1. When beta2 is there, revert the commit that brought this comment -->
+<p class="section-nav"><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/latest" target="_blank" rel="noopener">Download from GitHub</a><a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">All releases</a><a href="https://www.nexusmods.com/oblivionremastered/mods/5928?tab=files" target="_blank" rel="noopener">beta1 on Nexus Mods</a></p>
 
 <p>You also need UE4SS, MagicLoader and TesSyncMapInjector: see <a href="#quick-steps">Quick steps</a> for the links.</p>
 
-<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a> or from <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a>. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha</a>).</p>
+<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a>. <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a> still has beta1. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha</a>).</p>
 
-<p>The main file on Nexus Mods has the same game files, without <code>OOOInstallerFloydian1.jpg</code>. The test mods <code>Begone</code> and <code>OOO_REFRFix</code> and the log settings are a separate download in both places. You do not need them to play.</p>
+<p>The main file on Nexus Mods is beta1. The test mods <code>Begone</code> and <code>OOO_REFRFix</code> and the log settings are a separate download in both places. You do not need them to play.</p>
 
 <p>OOORF installs three pak sets in <code>…\Content\Paks\~mods\</code>: <code>OOO_Maps_P</code> (dungeons, camps, ground and navigation data), <code>OOO_Items_P</code> (armor, weapons and objects) and <code>OOO_Creatures_P</code> (creatures). Each set is three files: <code>.pak</code>, <code>.ucas</code> and <code>.utoc</code>. They replace the loose paks of the alphas, 97 sets in alpha93.</p>
 
@@ -301,7 +302,7 @@ OOO_DeluxeEdition.esp
 
 <h2>Updating to a newer release</h2>
 
-<p>1. Download the new <code>.7z</code> from GitHub Releases or <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a>.</p>
+<p>1. Download the new <code>.7z</code> from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
 <p>2. <strong>Recommended:</strong> review the diff doc on the release page (auto-generated from the manifest) to see which files changed — useful for spotting breaking changes ahead of time.</p>
 <p>3. From an alpha, follow <a href="#upgrade-beta1">Upgrading from an alpha</a> instead of these steps. From beta1 on, install the new release on top of the existing one (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
 <p>4. <strong>Save compatibility</strong>: most updates are compatible with existing saves, but check the per-release notes — any release that changes ESP record FormIDs or removes ESPs may require a clean save or a new game.</p>
