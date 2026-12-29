@@ -68,7 +68,7 @@
 <li>Install UE4SS, MagicLoader and TesSyncMapInjector as their pages say.</li>
 <li>Copy the <code>OblivionRemastered</code> folder from the OOORF archive into your game folder and let it merge.</li>
 <li>Open <code>Plugins.txt</code> in <code>OblivionRemastered\<wbr>Content\<wbr>Dev\<wbr>ObvData\<wbr>Data\</code> and add this line at the end: <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (<a href="#load-order">example</a>).</li>
-<li><strong class="lo-warn">Standard Edition only:</strong> in the same file, change <code>AltarDeluxe.esp</code> to <code>#AltarDeluxe.esp</code>, or the game can crash (<a href="#standard-edition">why</a>).</li>
+<li><strong class="lo-warn">Standard Edition only:</strong> in the same file, change <code>AltarDeluxe.esp</code> to <code>#AltarDeluxe.esp</code>, or the game can crash (<a href="#standard-edition">why</a>). If you use Vortex, follow <a href="#vortex">the steps for Vortex</a>.</li>
 <li>Run MagicLoader, then start the game.</li>
 <li>Open <code>UE4SS.log</code> in <code>OblivionRemastered\<wbr>Binaries\<wbr>Win64\<wbr>ue4ss\</code> and look for <code>Git SHA #5e627997</code> and <code>[RAX] build</code>. If one is missing, see <a href="#verify">Verifying the install</a>.</li>
 </ol>
@@ -120,13 +120,14 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 
 <p><strong>If you installed beta1 from GitHub with Mod Organizer 2:</strong> beta1 held the optional test mods in the main archive, and MO2 installed them although you did not choose them, because it moves every <code>ue4ss\Mods</code> folder that it finds in an archive into the mod. Later releases do not hold them: replace beta1 with beta2. Or delete <code>UE4SS\Begone\</code> from the OOORF mod folder, and <code>UE4SS\OOO_REFRFix\</code> too unless you play a save from an old alpha.</p>
 
+<p><strong class="lo-warn">Standard Edition:</strong> MO2 keeps <code>AltarDeluxe.esp</code> switched on, and you cannot uncheck it. There is no tested way to use OOORF with MO2 on the Standard Edition. <a href="#manual">Install by hand</a> (see <a href="#standard-edition">why</a>).</p>
+
 <p>1. In MO2, <strong>Add a new mod</strong> → <strong>Install a new mod from archive</strong>.</p>
 <p>2. Select the OOORF <code>.7z</code> you downloaded.</p>
 <p>3. MO2 will detect the <code>OblivionRemastered\</code> root and offer to install it as a &quot;Game data&quot; mod. Accept.</p>
 <p>4. Activate the mod (check it in the left pane).</p>
 <p>5. In the right-pane plugin list, ensure <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> is checked. Optionally check any of the OptionalPatches that match your other mods.</p>
 <p>6. Sort load order with LOOT (or your preferred tool).</p>
-<p>7. <strong>Standard Edition only:</strong> uncheck <code>AltarDeluxe.esp</code>. If MO2 does not let you, move it below OOORF and all other mods (see <a href="#standard-edition">why</a>).</p>
 
 <h3 id="test-mods">Optional test mods</h3>
 
@@ -196,10 +197,29 @@ OOO_BUR_compatibility.esp</code></pre>
 <p>Steam installs this file with the Standard Edition too, but the game does not load it. TesSyncMapInjector still counts it. Every plugin below it then gets the wrong number, and OOORF&#x27;s creatures and items do not get their models. The game can crash when the first OOORF creature appears, for example as soon as you leave the starter dungeon.</p>
 
 <ul>
-<li>If your mod manager changes the line back, move <code>AltarDeluxe.esp</code> to the end of the list, below OOORF and all other mods.</li>
+<li>Keep the line at its place in the list.</li>
 <li>You can do this with an existing save.</li>
-<li>If you own the Deluxe Edition, leave the line as it is.</li>
+<li>If you own the Deluxe Edition, do not change the line.</li>
 </ul>
+
+<h4 id="vortex">Standard Edition with Vortex</h4>
+
+<p>Vortex writes <code>Plugins.txt</code> itself. A change that you make by hand can be lost. Make the change in Vortex:</p>
+
+<ol>
+<li>Open the <strong>Load order</strong> page for Oblivion Remastered.</li>
+<li>Uncheck <code>AltarDeluxe.esp</code>. Do not move it. Vortex saves the change immediately.</li>
+<li>Vortex shows the warning &quot;Native plugins are disabled, this may cause crashes!&quot;. Ignore this warning. Do not click <strong>Fix</strong>, because <strong>Fix</strong> switches <code>AltarDeluxe.esp</code> on again.</li>
+<li>Do not use <strong>Sort via LOOT</strong> or <strong>Reset Plugins File</strong>. Each of these buttons switches <code>AltarDeluxe.esp</code> on again.</li>
+</ol>
+
+<h4>Standard Edition with Mod Organizer 2</h4>
+
+<p>MO2 keeps <code>AltarDeluxe.esp</code> switched on, and you cannot uncheck it. There is no tested way to use OOORF with MO2 on the Standard Edition. Use the <a href="#manual">manual install</a>.</p>
+
+<h4>Check the change</h4>
+
+<p>Start the game and wait at the main menu. <code>UE4SS.log</code> must contain this line: <code>#AltarDeluxe.esp skipped! No esp found.</code></p>
 
 <h3 id="load-order">Example load order</h3>
 
