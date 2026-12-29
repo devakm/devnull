@@ -73,18 +73,15 @@
 <li>Open <code>UE4SS.log</code> in <code>OblivionRemastered\<wbr>Binaries\<wbr>Win64\<wbr>ue4ss\</code> and look for <code>Git SHA #5e627997</code> and <code>[RAX] build</code>. If one is missing, see <a href="#verify">Verifying the install</a>.</li>
 </ol>
 
-<p>Have beta1 or beta1.1? See <a href="#update-beta2">Updating to beta2</a>. Coming from an OOORF alpha? <a href="#upgrade-beta1">Delete the old paks first</a>. Using Mod Organizer 2? See <a href="#mo2">its steps</a>.</p>
+<p>Have beta1 or beta1.1? See <a href="#update-beta2">Updating to beta2</a>. Using Mod Organizer 2? See <a href="#mo2">its steps</a>.</p>
 </div>
 
 <p><strong>First time?</strong> Install the <a href="dependencies.html">dependencies</a> (the Steam version of Oblivion Remastered, UE4SS, MagicLoader, TesSyncMapInjector) before installing OOORF.</p>
 
-<p><strong>What you need:</strong> the Steam version of the game (Game Pass is not supported) and about 4 GB of free space. An existing save works (see <a href="#saves">Saves</a>). You do not need the Deluxe Edition. Do not install OOORF together with <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">OOO Slim</a>: use one or the other, not both.</p>
+<p><strong>What you need:</strong> the Steam version of the game (Game Pass is not supported) and about 4 GB of free space. An existing save works. You do not need the Deluxe Edition. Do not install OOORF together with <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">OOO Slim</a>: use one or the other, not both.</p>
 
 <div class="update">
 <p><strong>Updating from beta1 or beta1.1:</strong> install beta2 over the old release and replace all files. You do not need to delete files first, and an existing save works. See <a href="#update-beta2">Updating to beta2</a>.</p>
-<p><strong>Upgrading from any alpha:</strong> delete the old OOO paks before you install, and start a new game to see every fix. The steps are in <a href="#upgrade-beta1">Upgrading from an alpha</a>.</p>
-<p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later cannot load on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
-<p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. The betas do not: they are optional test mods, from beta1.1 in a separate download (see <a href="#test-mods">Optional test mods</a>). Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy in the new versions from that download.</p>
 </div>
 
 <h2 id="check-ue4ss">Check UE4SS first</h2>
@@ -112,7 +109,7 @@ UE4SS - v4.0.0 - Git SHA #30afe5ff</code></pre>
 
 <p>You also need UE4SS, MagicLoader and TesSyncMapInjector: see <a href="#quick-steps">Quick steps</a> for the links.</p>
 
-<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a>. <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a> still has beta1. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (the alpha paks to delete, see <a href="#upgrade-beta1">Upgrading from an alpha</a>).</p>
+<p>Download the latest <code>.7z</code> from the <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases page</a>. <a href="https://www.nexusmods.com/oblivionremastered/mods/5928" target="_blank" rel="noopener">Nexus Mods</a> still has beta1. Each release archive&#x27;s contents mirror the structure of the game install — the <code>.7z</code> on GitHub holds the folder <code>OblivionRemastered\</code> and two files that the game does not need: <code>OOOInstallerFloydian1.jpg</code> (the installer banner image) and <code>old_pak_files.txt</code> (a list for <a href="#upgrade-beta1">alpha testers</a>).</p>
 
 <p>The main file on Nexus Mods is beta1. The test mods <code>Begone</code> and <code>OOO_REFRFix</code> and the log settings are a separate download in both places. You do not need them to play.</p>
 
@@ -279,15 +276,24 @@ OOO_DeluxeEdition.esp
 <p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">beta2</a> is a full install. What it fixes is on the <a href="changelog.html#beta2">Changelog</a>.</p>
 
 <ul>
-<li><strong>Manual install:</strong> extract the beta2 archive into your game folder and replace all files. You do not need to delete files first.</li>
+<li><strong>Manual install:</strong> extract the beta2 archive into your game folder and replace all files. beta2 has the same three pak sets as beta1, so the new files replace the old files. You do not need to delete files first.</li>
 <li><strong>Mod Organizer 2:</strong> replace the old OOORF mod with beta2.</li>
 <li><strong>Saves:</strong> an existing save works. A save can keep the old position of an object in a place that you visited before beta2. In such a place, a chest can still hang in the air.</li>
 <li><strong>Standard Edition:</strong> make sure that the line in <code>Plugins.txt</code> is <code>#AltarDeluxe.esp</code> (see <a href="#standard-edition">Standard Edition</a>).</li>
 </ul>
 
-<h2 id="upgrade-beta1">Upgrading from an alpha</h2>
+<h2>Updating to a newer release</h2>
 
-<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">beta2</a> is a full install. Delete the old OOO paks first. If an old map pak stays in <code>~mods</code>, the game can load the old map instead of the new map. It requires &quot;UE4SS new&quot; (v3.0.1-1164) or UE4SS v4.0.0, see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
+<p>1. Download the new <code>.7z</code> from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+<p>2. <strong>Recommended:</strong> review the diff doc on the release page (auto-generated from the manifest) to see which files changed — useful for spotting breaking changes ahead of time.</p>
+<p>3. Install the new release on top of the existing one (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
+<p>4. <strong>Save compatibility</strong>: most updates are compatible with existing saves, but check the per-release notes — any release that changes ESP record FormIDs or removes ESPs may require a clean save or a new game.</p>
+
+<h2 id="upgrade-beta1">For alpha testers: upgrading from an alpha</h2>
+
+<p>You need this section only if an OOORF alpha is installed.</p>
+
+<p><a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">beta2</a> is a full install. Delete the old OOO paks first: alpha93 installed 97 loose pak sets, and beta2 installs three. If an old map pak stays in <code>~mods</code>, the game can load the old map instead of the new map. beta2 requires &quot;UE4SS new&quot; (v3.0.1-1164) or UE4SS v4.0.0, see <a href="#check-ue4ss">Check UE4SS first</a>.</p>
 
 <p><strong>Mod Organizer 2:</strong> install the beta2 archive as a new mod, and disable or remove the old OOO mod. Do not merge them.</p>
 
@@ -300,12 +306,9 @@ OOO_DeluxeEdition.esp
 
 <p id="saves"><strong>Saves:</strong> an existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all. OOOR Slim makes no world changes, so it does not count as an alpha.</p>
 
-<h2>Updating to a newer release</h2>
+<p><strong>Upgrading from alpha91 or earlier:</strong> install &quot;UE4SS new&quot; (v3.0.1-1164, see <a href="dependencies.html">dependencies</a>) <strong>before</strong> you install alpha92 or later. Install the UE4SS update and the OOORF archive together. The <code>RAX</code> DLL in alpha92 and later cannot load on the old UE4SS, and the old <code>RAX</code> DLL is not safe on the new UE4SS.</p>
 
-<p>1. Download the new <code>.7z</code> from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
-<p>2. <strong>Recommended:</strong> review the diff doc on the release page (auto-generated from the manifest) to see which files changed — useful for spotting breaking changes ahead of time.</p>
-<p>3. From an alpha, follow <a href="#upgrade-beta1">Upgrading from an alpha</a> instead of these steps. From beta1 on, install the new release on top of the existing one (overwrite). MO2 users: install the new archive as a separate mod and disable the old one, OR overwrite the existing mod entry.</p>
-<p>4. <strong>Save compatibility</strong>: most updates are compatible with existing saves, but check the per-release notes — any release that changes ESP record FormIDs or removes ESPs may require a clean save or a new game.</p>
+<p>alpha91 also installed <code>Begone</code> and <code>OOO_REFRFix</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code> by default. The betas do not: they are optional test mods, from beta1.1 in a separate download (see <a href="#test-mods">Optional test mods</a>). Installing over alpha91 does <strong>not</strong> remove the old copies. Delete <code>Mods\Begone\</code> and <code>Mods\OOO_REFRFix\</code> unless you want them; to use them, copy in the new versions from that download.</p>
 
 <h2 id="uninstall">Uninstalling</h2>
 
