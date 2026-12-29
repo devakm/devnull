@@ -79,12 +79,40 @@
     <p>Knights of the Nine, Mehrunes&#x27; Razor and the Shivering Isles are balanced to match.</p>
     <p>Want the new balance without the new places, quests and people? That is <a href="https://www.nexusmods.com/oblivionremastered/mods/2759" target="_blank" rel="noopener">OOO Slim</a>. Use one or the other, not both.</p>
 
-    <h2>What&#x27;s new in beta1</h2>
+    <h2 id="new-in-beta2">What&#x27;s new in beta2</h2>
 
     <div class="update">
-      <p><strong>Upgrading from an alpha:</strong> delete the old OOO paks before you install beta1, and start a new game to see every fix. See <a href="install.html#upgrade-beta1">Upgrading from an alpha to beta1</a>.</p>
-      <p><strong>beta1 still requires &quot;UE4SS new&quot;</strong> (v3.0.1-1164) for RAX. UE4SS v4.0.0 works too. See <a href="install.html">Install</a>.</p>
+      <p><strong>beta2 is a bug-fix release for beta1.</strong> It adds no new creatures, items or quests. It is a full install.</p>
+      <p><strong>Updating from beta1 or beta1.1:</strong> install beta2 over the old release and replace all files. You do not need to delete files first, and an existing save works. See <a href="install.html#update-beta2">Updating to beta2</a>.</p>
+      <p><strong>beta2 requires &quot;UE4SS new&quot;</strong> (v3.0.1-1164) for RAX, as beta1 did. UE4SS v4.0.0 works too. See <a href="install.html#check-ue4ss">Install</a>.</p>
     </div>
+
+    <p>The main fixes:</p>
+    <ul>
+      <li><strong>The droppable torch works as intended</strong> when you draw a two-handed weapon, or a weapon with a shield. When you pick the torch up again with your weapon sheathed, you automatically start carrying it again. Message spam from the process is suppressed.</li>
+      <li><strong>OOO&#x27;s added script magic effects have their own names and icons in the menus.</strong> Before, many of them were just called &quot;Script Effect&quot;, and they all had the generic Script Effect icon. These are fixed now using an extensible system in RAX that works much like SyncMap to define the script effect icons for any mod.</li>
+      <li><strong>More script messages and menus show without the <code>[NL]</code> tag,</strong> for example after the death of Eregor. More also show variable values now, such as your current gem count during grinding and the amount of gem dust you received.</li>
+      <li><strong>168 weapons, staves, robes and other items have a SyncMap model and an icon now.</strong> Most of them are from the Shivering Isles.</li>
+      <li><strong>More chests sit flat on solid surfaces.</strong> After recent build process changes, 47 chests, barrels and other containers in 10 dungeons hung in the air, leaned or were sunk into the floor. These are fixed now.</li>
+      <li><strong>Objects that OOO removed are actually gone again.</strong> Recent build process changes to pair UE5 and TES4 objects caused removed items to reappear. More than 70 objects are now removed again in the OOO dungeons.</li>
+      <li><strong>A crash in the console is fixed.</strong> Using the console to get the id of some objects (vanilla or modded) can cause the game to crash. This is especially true for containers and doors. This is a base game engine bug, and <a href="#rax">RAX</a> now prevents it.</li>
+    </ul>
+    <p>Other changes in beta2:</p>
+    <ul>
+      <li><strong>Local map:</strong> in 12 dungeons, north on the local map pointed in the wrong direction. It is correct now. The <a href="changelog.html#beta2">Changelog</a> names the dungeons.</li>
+      <li><strong>Changed item values:</strong> Cirion&#x27;s Helmet and bone arrows have the same values at every level. The Bound Bow does more damage.</li>
+      <li><strong>New optional patch:</strong> <code>OOO_BUR_compatibility.esp</code> lets you use <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a> together with OOORF (steps on <a href="install.html#bur-patch">Install</a>).</li>
+    </ul>
+    <p>See the <a href="changelog.html#beta2">beta2 changelog</a> for the fixes in each dungeon, and the <a href="devlog.html#beta2">devlog</a> for the story behind the fixes.</p>
+
+    <p><strong>Known issues:</strong> This is a beta. It is feature complete, but only a small group has played it so far, and your reports will help.</p>
+    <ul>
+      <li><strong>Crash at the end of a loading screen:</strong> this crash happens most often in the first few loads after you install new map files. The crash was routine for our alpha versions. We have not seen this crash since beta1, but the reason is not clear. It can be the smaller number of pak files (3 sets since beta1, 97 in alpha93), the removal of the test mods <code>Begone</code> and <code>OOO_REFRFix</code> from our setup, or the different kind of changes in recent builds. If you get this crash, keep trying and the issue will stop after a few attempts. As a general precaution for playing any mods, save often and always keep more than one save.</li>
+      <li><strong>Strid River and West Kvatch camps:</strong> one or two rangers float a little above their bedrolls when they sleep.</li>
+      <li><strong>Blood Golem:</strong> after a hit, a fire-and-shock vapour can stay around the golem for up to a minute, even after the golem dies.</li>
+    </ul>
+
+    <h2>Previously: what was new in beta1</h2>
 
     <p>The main changes:</p>
     <ul>
@@ -146,12 +174,7 @@
       <li><strong>Spawn level range (<a href="changelog.html#alpha93">since alpha93</a>):</strong> the game picks a spawn from the entries within 8 levels. Classic Oblivion counts those 8 levels down from the highest entry you qualify for. The remaster counts them down from your own level, so when your level falls between two entries it leaves out weaker creatures that should still appear. RAX uses the classic rule. This fix has no off switch.</li>
       <li><strong>Log settings:</strong> the default install has no RAX config file, so every fix is on and every debug log is off; ready-made log settings are in the separate debugging tools download (steps on <a href="install.html#log-settings">Install</a>). <strong>The game may crash more often while logging is on</strong>, so make a separate save first and turn the log off again directly after the test.</li>
     </ul>
-    <p><strong>Known issues:</strong> This is a beta. It is feature complete, but only a small group has played it so far, and your reports will help.</p>
-    <ul>
-      <li>The game can crash at the end of loading a save file, most often in the first few loads after you install, because UE4SS is rebuilding its cached changes. This crash is older than beta1. Keep trying and the issue will stop after a few attempts. As a general precaution for playing any mods, save often and always keep more than one save.</li>
-      <li>At the Strid River and West Kvatch camps, one or two rangers can float a little above their bedrolls when they sleep.</li>
-      <li>A Blood Golem that has been hit can keep a fire-and-shock vapour around it for up to a minute, including after it dies.</li>
-    </ul>
+    <p>See the <a href="changelog.html#beta1">beta1 changelog</a> for the full file-level diff, or the <a href="devlog.html#beta1">devlog</a> for the story behind it. <a href="changelog.html#beta1.1">beta1.1</a> has the same game files.</p>
 
     <h2>Previously: what was new in alpha93</h2>
 
@@ -214,7 +237,7 @@
 
     <h2>What is included in an OOORF release</h2>
 
-    <p>An OOORF release is a directory tree the user merges into their <code>Oblivion Remastered\</code> install. The latest build (<code>beta1.1</code> · 47 files · 1.3 GiB download, 3.6 GiB unpacked) includes:</p>
+    <p>An OOORF release is a directory tree the user merges into their <code>Oblivion Remastered\</code> install. The latest build (<code>beta2</code> · 49 files · 1.3 GiB download, 3.6 GiB unpacked) includes:</p>
 
     <h3>Game-data overlay (<code>OblivionRemastered/Content/Dev/ObvData/Data/</code>)</h3>
 
@@ -251,6 +274,10 @@
           <td>Compatibility for the <a href="https://www.nexusmods.com/oblivionremastered/mods/2457" target="_blank" rel="noopener"> Unlimited Rings Redux mod.</a></td>
         </tr>
         <tr>
+          <td><code>OptionalPatches/OOO_BUR_compatibility.esp</code></td>
+          <td>Compatibility for <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a>, from beta2. Quest rewards that OOO changes keep OOO&#x27;s values (load order on <a href="install.html#bur-patch">Install</a>).</td>
+        </tr>
+        <tr>
           <td><code>OptionalPatches/SyncMap - DeluxeEdition/Oscuro&#x27;s_Oblivion_Overhaul.ini</code></td>
           <td>Alternate SyncMap for the Deluxe Edition. From beta1 it is the same as the standard file, so you do not need to swap it. In the alphas it gave several sets the models of the Deluxe Edition; those sets now have their own.</td>
         </tr>
@@ -261,6 +288,10 @@
         <tr>
           <td><code>SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code></td>
           <td>TES4 FormID → UE5 SoftObjectPath mappings consumed by <strong>TesSyncMapInjector</strong> at load time. This is used to ensure proper asset references in the UE5 layer of Oblivion Remastered. Required.</td>
+        </tr>
+        <tr>
+          <td><code>EffectIcons/Oscuro&#x27;s_Oblivion_Overhaul.ini</code></td>
+          <td>Menu icons for OOO&#x27;s script effects, read by the bundled <strong>RAX</strong> mod at game start. From beta2.</td>
         </tr>
       </tbody>
     </table>
@@ -283,7 +314,7 @@
 
     <h4>Per-dungeon validation status</h4>
 
-    <p>Each new dungeon goes through in-game validation passes (NPC pathfinding, water surface/swim behavior, REFR placement, ghost-object suppression, surface-flicker) before we mark it shippable. The four generic &quot;blank-room&quot; maps (<code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>) are utility shells and are not validated per-dungeon. <strong>Current state: all 17 dungeons are fully validated</strong> as of alpha92, and all 17 are rebuilt for beta1.</p>
+    <p>Each new dungeon goes through in-game validation passes (NPC pathfinding, water surface/swim behavior, REFR placement, ghost-object suppression, surface-flicker) before we mark it shippable. The four generic &quot;blank-room&quot; maps (<code>L_OOOR1waterCave_Map</code>, <code>L_OOOR2waterCave02_Map</code>, <code>L_OOORCastleInterior_Map</code>, <code>L_OscuroWaterCellCHMGWell0_Map</code>) are utility shells and are not validated per-dungeon. <strong>Current state: all 17 dungeons are fully validated</strong> as of alpha92, and all 17 are rebuilt for beta1. beta2 corrects the places of chests and other objects in these dungeons. The <a href="changelog.html#beta2">Changelog</a> lists the corrections for each dungeon.</p>
 
     <table>
       <thead>
@@ -464,14 +495,14 @@
       <tbody>
         <tr>
           <td><code>RAX/</code></td>
-          <td>Loads OOO&#x27;s fully custom UE5 dungeons from their own pak files. That was its first job: <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> created it to allow OOO to load custom UE5 maps. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. All seven fixes are on by default. Native DLL helper (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; the one in beta1 and beta1.1 works with UE4SS v4.0.0 too. Do not use it with any other UE4SS version. Required.</td>
+          <td>Loads OOO&#x27;s fully custom UE5 dungeons from their own pak files. That was its first job: <a href="https://www.nexusmods.com/profile/Antrix/mods?gameId=7587" target="_blank" rel="noopener">Antrix</a> created it to allow OOO to load custom UE5 maps. It also makes leveled spells work, fixes how the game handles leveled lists, and corrects creatures that show the wrong look or level: each creature gets its own name, stats and loot when creatures share a model. It pairs objects that a mod places with their models, and keeps NPCs in the clothing and armor they put on, so people do not fight without the cuirass they own. From beta2 it also prevents a game crash when you click some chests and doors in the console, and gives 191 of OOO&#x27;s script effects an icon that fits the effect. All nine fixes are on by default. Native DLL helper (<code>dlls/main.dll</code>) plus Lua glue. The DLL in alpha92 and later is built for &quot;UE4SS new&quot; v3.0.1-1164; the one in beta1 and later works with UE4SS v4.0.0 too. Do not use it with any other UE4SS version. Required.</td>
         </tr>
       </tbody>
     </table>
 
     <h4>Optional test mods (separate download)</h4>
 
-    <p><strong>Not required for normal play</strong>, and from alpha92 <strong>not installed by default</strong>. These exist to support the OOORF alpha-testing workflow. From beta1.1 they are not in the release archive: they are in <code>beta1.1_debugging_tools.7z</code> on GitHub and &quot;OOORF Debugging Tools&quot; on Nexus Mods. To use one, extract the download somewhere and copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The download also holds two ready-made sets of log settings for RAX, Begone and OOO_REFRFix, <code>logging\light\</code> and <code>logging\heavy\</code> (steps on <a href="install.html#log-settings">Install</a>). <strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test.</p>
+    <p><strong>Not required for normal play</strong>, and from alpha92 <strong>not installed by default</strong>. These exist to support the OOORF alpha-testing workflow. From beta1.1 they are not in the release archive: they are in <code>beta2_debugging_tools.7z</code> on GitHub and &quot;OOORF Debugging Tools&quot; on Nexus Mods. To use one, extract the download somewhere and copy its folder from <code>alpha92_test_optional\Binaries\Win64\ue4ss\Mods\</code> into <code>…\Binaries\Win64\ue4ss\Mods\</code>. The download also holds two ready-made sets of log settings for RAX, Begone and OOO_REFRFix, <code>logging\light\</code> and <code>logging\heavy\</code> (steps on <a href="install.html#log-settings">Install</a>). <strong>Warning: the game may crash more often while logging is on.</strong> Logging is for troubleshooting only, and it is off by default. Make a separate save before you turn a log on, turn on one log at a time, and turn it off again directly after the test.</p>
 
     <table>
       <thead>

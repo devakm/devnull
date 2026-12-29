@@ -16,6 +16,187 @@
     <nav class="sticky-nav"><a href="../../index.html">devnull</a> | <a href="index.html">Home</a> | <a href="overview.html">Overview</a> | <a href="new-stuff.html">New Stuff</a> | <a href="devlog.html">Devlog</a> | <a href="changelog.html" class="highlight-text">Changelog</a> | <a href="install.html">Install</a> | <a href="dependencies.html">Dependencies</a> | <a href="spawn-danger.html">Spawn Danger</a> | <a href="install.html#get-the-archive">Downloads</a></nav>
     <h2>Per-release changes</h2>
 <p>Newest first. Click a release name in the index to jump to it.</p>
+<hr><h2 id="beta2">beta2</h2>
+<!-- TODO-BETA2-nexus: Nexus Mods has beta1. When beta2 is there, put back the Nexus lines that commit 0446c9b changed -->
+<p>Download from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta2" target="_blank" rel="noopener">GitHub</a></p>
+
+<p><strong>beta2 is a bug-fix release for beta1.</strong> It fixes bugs that players and testers found in beta1. It adds no new creatures, items or quests. It is a full install, for new players and for everyone who has beta1 or beta1.1.</p>
+
+<h3>The main fixes</h3>
+
+<ul>
+<li><strong>The droppable torch works as intended</strong> when you draw a two-handed weapon, or a weapon with a shield. When you pick the torch up again with your weapon sheathed, you automatically start carrying it again. Message spam from the process is suppressed.</li>
+<li><strong>OOO&#x27;s added script magic effects have their own names and icons in the menus.</strong> Before, many of them were just called &quot;Script Effect&quot;, and they all had the generic Script Effect icon. These are fixed now using an extensible system in RAX that works much like SyncMap to define the script effect icons for any mod.</li>
+<li><strong>More script messages and menus show without the <code>[NL]</code> tag,</strong> for example after the death of Eregor. More also show variable values now, such as your current gem count during grinding and the amount of gem dust you received.</li>
+<li><strong>168 weapons, staves, robes and other items have a SyncMap model and an icon now.</strong> Most of them are from the Shivering Isles.</li>
+<li><strong>More chests sit flat on solid surfaces.</strong> After recent build process changes, 47 chests, barrels and other containers in 10 dungeons hung in the air, leaned or were sunk into the floor. These are fixed now.</li>
+<li><strong>Objects that OOO removed are actually gone again.</strong> Recent build process changes to pair UE5 and TES4 objects caused removed items to reappear. More than 70 objects are now removed again in the OOO dungeons.</li>
+<li><strong>A crash in the console is fixed.</strong> Using the console to get the id of some objects (vanilla or modded) can cause the game to crash. This is especially true for containers and doors. This is a base game engine bug, and RAX now prevents it.</li>
+</ul>
+
+<h3>Installing over beta1 or beta1.1</h3>
+
+<ul>
+<li><strong>Manual install:</strong> extract the beta2 archive into your game folder and replace all files. You do not need to delete files first.</li>
+<li><strong>Mod Organizer 2:</strong> replace the old OOORF mod with beta2.</li>
+<li><strong>An existing save works.</strong> A save can keep the old position of an object in a place that you visited before beta2. In such a place, a chest can still hang in the air.</li>
+<li><strong>Standard Edition:</strong> if you do not own the Deluxe Edition, change the line <code>AltarDeluxe.esp</code> in <code>Plugins.txt</code> to <code>#AltarDeluxe.esp</code>. If you do not change this line, OOORF&#x27;s creatures and items do not get their models. The game can then crash as soon as you leave the starter dungeon. The change also works with an existing save. See <a href="install.html#standard-edition">Install</a>.</li>
+</ul>
+
+<h3>In detail</h3>
+
+<ul>
+<li><strong>Drop Lit Torches:</strong> if you hold a torch and draw a two-handed weapon, a staff or a bow, OOO makes you drop the torch. beta2 fixes four problems:
+<ul>
+<li>Your shield no longer shows next to a two-handed weapon.</li>
+<li>The dropped torch no longer returns to your hand when you put the weapon away.</li>
+<li>If you carry a shield and draw a one-handed weapon, you drop the torch at once. Before, you dropped the torch later, when you closed the inventory.</li>
+<li>OOO shows far fewer messages when you drop a torch or pick up a torch.</li>
+</ul>
+If you draw a one-handed weapon and carry no shield, you keep the torch in your hand.</li>
+<li><strong>Names and icons for OOO&#x27;s script effects:</strong> some of OOO&#x27;s magic effects run a script. The <a href="new-stuff.html#Gargoyle">Gargoyle</a> shards, the <a href="new-stuff.html#non-journal-quests">Geomancy</a> spells and unique weapons such as <a href="new-stuff.html#LightOfDawn">Light of Dawn</a> have script effects. Before, all of OOO&#x27;s script effects had the generic Script Effect icon, and 75 of them had only the name &quot;Script Effect&quot;.
+<ul>
+<li>Names: the 75 effects now show the names that OOO gave them. For example, the effect of the Gust Shard is called &quot;Gust of Wind&quot;.</li>
+<li>Icons: RAX now gives 191 script effects an icon that fits the effect. For example, the effect of the Windfist Shard has the Telekinesis icon. The effect &quot;Geomancy&quot; has the icon of the gem or metal that gives you the spell.</li>
+<li>Spells with more than one effect: the spell shows the icon of the effect with the highest magicka cost. This is the rule of the base game, and beta2 does not change it.</li>
+</ul>
+RAX reads the icons from the new file <code>EffectIcons/Oscuro&#x27;s_Oblivion_Overhaul.ini</code>. beta2 installs the <code>EffectIcons</code> folder next to the <code>SyncMap</code> folder.</li>
+<li><strong>Texts:</strong> the game shows the tag <code>[NL]</code> in front of a text that it does not find in its text files.
+<ul>
+<li>Messages without <code>[NL]</code>: the messages after the death of Eregor, the message about the jewel from <a href="new-stuff.html#Narind">Narind</a>, and the message at the locked cupboard in Ma&#x27;zaddha&#x27;s house. The messages of the Arcane Theft Shard, the Elemental Shard and the mortar and pestle are fixed too.</li>
+<li>Menu choices without <code>[NL]</code>: the weather menu of the Elemental Shard, and the menu for grinding gems with the mortar and pestle.</li>
+<li>Item names: more than 40 items did not have their name in the text files. They have it now, for example Long Fang&#x27;s Pelt and the Luminary Shoes.</li>
+<li>Special letters: nine books and the names of five creatures in <a href="new-stuff.html#LipsandTarn">Lipsand Tarn</a> now show letters such as &quot;ë&quot; correctly, for example in &quot;Tulwë&quot;.</li>
+<li>Blood Golem: the golem that vampires summon is now called Blood Golem. Before, it was called Flesh Golem.</li>
+<li><a href="new-stuff.html#find-quests">Notices</a> in Anvil: the notices now say &quot;Countess Umbranox&quot;, and we corrected the spelling.</li>
+</ul></li>
+<li><strong>Dungeons:</strong>
+<ul>
+<li><a href="new-stuff.html#Yeleri">Yeleri</a>, entrance: grass no longer grows through the stone floor.</li>
+<li><a href="new-stuff.html#Yeleri">Yeleri</a>, Eregor&#x27;s room: two sarcophagi that OOO removed are gone. One of them stood around a brazier, so the brazier is free now. The statue and its six candles hung in the air above another sarcophagus. They stand on it now.</li>
+<li><a href="new-stuff.html#Cehani">Cehani</a>: a closed gate stood in a hall where OOO has no gate. Six chests were behind the gate. The gate is gone. Ten chests that hung in the air or were sunk into the stone now stand on the stone.</li>
+<li><a href="new-stuff.html#Arondar">Arondar</a>: in Arondar Arestenia, a base-game chest stood on a pedestal, and OOO&#x27;s armory chest was hidden inside the pedestal. The base-game chest is gone. The armory chest stands on the pedestal now.</li>
+<li><a href="new-stuff.html#caves">Deep Cover Cave</a>: OOO removed two campfires and two traps, but some parts of them still showed. The stone rings of the campfires are gone. The maces and the pressure plates of the traps are gone too.</li>
+<li><a href="new-stuff.html#caves">Drowned Hopes Cave</a>: the stone ring of a campfire that OOO removed is gone.</li>
+<li><a href="new-stuff.html#caves">Red Gill Cave</a>: OOO moved four trap planks, a candle and a bowl, but copies of them still stood at the old places. These copies are gone. A chest that hung in the air now stands on the floor.</li>
+<li>Broken crates and barrels that OOO removed are gone from <a href="new-stuff.html#caves">Deep Cover Cave, Drowned Hopes Cave</a>, <a href="new-stuff.html#GraveGround">Grave Ground Cave</a> and <a href="new-stuff.html#caves">Red Gill Cave</a>.</li>
+<li><a href="new-stuff.html#ThunderingSteps">Thundering Steps Cave</a>: there were two copies of the exit ladder. Now there is one ladder.</li>
+<li><a href="new-stuff.html#Varastal">Varastal</a>: OOO removed a door, but the glow of the door still hung in the empty arch. The glow is gone.</li>
+<li><a href="new-stuff.html#Narind">Narind</a>: the spikes of a trap that OOO removed are gone. Nine chests that hung in the air or were sunk into the floor now stand on the floor.</li>
+<li><a href="new-stuff.html#Barastas">Barastas</a>: a chest that was sunk deep into the floor now stands on the floor.</li>
+<li><a href="new-stuff.html#BloodClot">Blood Clot Cave</a>: two barrels next to a fire were sunk into the ground. They stand on the ground now.</li>
+<li>Local map: in 12 dungeons, north on the local map pointed in the wrong direction. It is correct now in these dungeons: <a href="new-stuff.html#BloodClot">Blood Clot Cave</a>, <a href="new-stuff.html#BrokenTooth">Broken Tooth Cave</a>, <a href="new-stuff.html#Dostares">Dostares</a>, <a href="new-stuff.html#caves">Drowned Hopes Cave</a>, <a href="new-stuff.html#GloomWay">Gloom Way Cave</a>, <a href="new-stuff.html#GraveGround">Grave Ground Cave</a>, <a href="new-stuff.html#LipsandTarn">Lipsand Tarn Sacred Halls</a>, <a href="new-stuff.html#Narind">Narind</a>, <a href="new-stuff.html#caves">Red Gill Cave</a>, <a href="new-stuff.html#Rosulas">Rosulas</a>, <a href="new-stuff.html#Varastal">Varastal</a> and <a href="new-stuff.html#Yeleri">Yeleri</a>.</li>
+</ul></li>
+<li><strong>Two custom lights replaced:</strong> a custom light in a plugin can crash Oblivion Remastered. OOO still had two custom lights: the lantern in Ocato&#x27;s chambers in the Imperial City, and the light of a dropped torch. beta2 replaces these two lights with base-game lights. We have no report of a crash from these two lights.</li>
+<li><strong>Items that had no model:</strong> most of these items used classic OOO art that does not exist in Oblivion Remastered. Each item now has the model and the icon of a similar item. The items keep the damage and the enchantments that OOO gave them.
+<ul>
+<li>Golden Saints: the one-handed Aureal weapons and the Lustrous Aureal Arrow. Golden Saints now always carry a one-handed weapon. OOO could also give them a two-handed weapon, but Oblivion Remastered has no two-handed model for Golden Saints.</li>
+<li>Dark Seducers: the Mazken bows, daggers and staves, and the Beguiling Mazken Arrow.</li>
+<li>Priests of Order: the robes, the masks, and the dagger that the priests conjure. The spell that conjures the dagger has its name and icon now.</li>
+<li>Heretics and zealots: the axes, blades, robes and hoods.</li>
+<li>Staves: 57 staves that Grummites and heretics can carry, for example the Welkynd Staff of Frost.</li>
+<li>Ghostly weapons: the longsword, war axe, battle axe, mace and warhammer.</li>
+<li>Amber and Madness matrices: the 14 matrices that OOO adds have a model, an icon and a name. OOO gave 22 base-game matrices an icon that does not exist in Oblivion Remastered. These matrices have the base-game icon again.</li>
+<li>Gargoyle shards: the ten shards that <a href="new-stuff.html#Gargoyle">Gargoyles</a> can carry, for example the Windfist Shard, now have a gem as their model. Their icons already showed gems.</li>
+<li>Single items in the Shivering Isles: Bregor&#x27;s Helmet, the Baliwog Mace, the Obelisk Shard and the Dark Crystals.</li>
+<li>Single items in Cyrodiil: the Hestarius Family Crest Shield, the Boots of the Void, the Valen Hood, and the Imperial Watch, Imperial Elite and Unfinished Blackwood Cuirasses.</li>
+<li>Capes and cloaks: the base game has no capes. OOO&#x27;s capes and cloaks, for example the Crimson Cape, show as a hood (for now).</li>
+</ul></li>
+<li><strong>Changed item values:</strong>
+<ul>
+<li>Cirion&#x27;s Helmet has the same armor rating and the same enchantment at every level. Before, your level decided how strong the helmet was.</li>
+<li>Bone arrows do the same damage at every level. Before, your level decided the damage.</li>
+<li>The Bound Bow does more damage. It now does the same damage as in the <a href="https://www.nexusmods.com/oblivionremastered/mods/477" target="_blank" rel="noopener">Unofficial Oblivion Remastered Patch</a>.</li>
+</ul></li>
+<li><strong>New optional patch, <code>OOO_BUR_compatibility.esp</code>:</strong> <a href="https://www.nexusmods.com/oblivionremastered/mods/157" target="_blank" rel="noopener">Balanced Unleveled Rewards</a> gives quest rewards the same values at every level. The new optional plugin <code>OOO_BUR_compatibility.esp</code> lets you use Balanced Unleveled Rewards together with OOORF:
+<ul>
+<li>Load <code>Balanced Unleveled Rewards.esp</code> below OOORF. Load <code>OOO_BUR_compatibility.esp</code> at the end of the list. The full order is on <a href="install.html#bur-patch">Install</a>.</li>
+<li>If OOO changes a quest reward, the reward keeps OOO&#x27;s values. All other quest rewards get the values of Balanced Unleveled Rewards.</li>
+<li>The Diadem of Euphoria and the Thorn Shield are exceptions. With the patch, their values are the same at every level. In OOORF without Balanced Unleveled Rewards, their values depend on your level.</li>
+</ul>
+The patch is in <code>Data/OptionalPatches</code>. You need the patch only if you use Balanced Unleveled Rewards.</li>
+<li><strong>SyncMap:</strong> 179 new rows, 4,139 in all. No old row changed.</li>
+<li><strong>ESP records:</strong> <code>Oscuro&#x27;s_Oblivion_Overhaul.esp</code> changes 386 records. It adds no records and removes no records.</li>
+</ul>
+
+<h3>Known issues</h3>
+
+<ul>
+<li><strong>Crash at the end of a loading screen:</strong> this crash happens most often in the first few loads after you install new map files. The crash was routine for our alpha versions. We have not seen this crash since beta1, but the reason is not clear. It can be the smaller number of pak files (3 sets since beta1, 97 in alpha93), the removal of the test mods <code>Begone</code> and <code>OOO_REFRFix</code> from our setup, or the different kind of changes in recent builds. If you get this crash, keep trying and the issue will stop after a few attempts. Save often and always keep more than one save.</li>
+<li><strong><a href="new-stuff.html#StridRiverCamp">Strid River</a> and <a href="new-stuff.html#WestKvatchCamp">West Kvatch</a> camps:</strong> one or two rangers float a little above their bedrolls when they sleep.</li>
+<li><strong>Blood Golem:</strong> after a hit, a fire-and-shock vapour can stay around the golem for up to a minute, even after the golem dies.</li>
+</ul>
+
+<h3>Files</h3>
+
+<ul>
+<li><strong>Added:</strong> 2</li>
+<li><strong>Removed:</strong> 0</li>
+<li><strong>Changed:</strong> 47</li>
+<li><strong>Unchanged:</strong> 478</li>
+</ul>
+
+<p>These numbers count the separate files behind the release, not the files in the download. The map files are inside the pak set <code>OOO_Maps_P</code>. The pak sets <code>OOO_Items_P</code> and <code>OOO_Creatures_P</code> are the same files as in beta1.1.</p>
+
+<h2>Added</h2>
+
+<ul>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/EffectIcons/Oscuro&#x27;s_Oblivion_Overhaul.ini</code> (19.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/OptionalPatches/OOO_BUR_compatibility.esp</code> (110.1 KiB)</li>
+</ul>
+
+<h2>Changed</h2>
+
+<ul>
+<li><code>OblivionRemastered/Binaries/Win64/ue4ss/Mods/RAX/dlls/main.dll</code> (1.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_AMMO.json</code> (2.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_ARMO.json</code> (53.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_BOOK.json</code> (910.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_CLOT.json</code> (7.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_CREA.json</code> (23.1 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_MISC.json</code> (10.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/MagicLoader/Oscuro&#x27;s_Oblivion_Overhaul_SCPT.json</code> (95.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/OptionalPatches/SyncMap - DeluxeEdition/Oscuro&#x27;s_Oblivion_Overhaul.ini</code> (588.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/Oscuro&#x27;s_Oblivion_Overhaul.esp</code> (16.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Dev/ObvData/Data/SyncMap/Oscuro&#x27;s_Oblivion_Overhaul.ini</code> (588.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Arondar_Map.ucas</code> (22.5 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Arondar_Map.utoc</code> (6.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Baras_Map.ucas</code> (10.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Baras_Map.utoc</code> (3.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BloodClotCave_Map.ucas</code> (9.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BloodClotCave_Map.utoc</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BrokenToothCaveXX_Map.ucas</code> (7.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_BrokenToothCaveXX_Map.utoc</code> (3.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Cehan_Map.ucas</code> (8.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Cehan_Map.utoc</code> (3.0 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DeepCoverCav_Map.ucas</code> (13.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DeepCoverCav_Map.utoc</code> (4.2 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Dostares_Map.ucas</code> (7.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Dostares_Map.utoc</code> (2.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DrownedHopesCa_Map.ucas</code> (7.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_DrownedHopesCa_Map.utoc</code> (3.3 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GloomWayCaveXX_Map.ucas</code> (9.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GloomWayCaveXX_Map.utoc</code> (3.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GraveGroundCaveXX_Map.ucas</code> (4.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_GraveGroundCaveXX_Map.utoc</code> (1.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_LipsTarn03_Map.ucas</code> (3.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_LipsTarn03_Map.utoc</code> (1.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_NarindXXX_Map.ucas</code> (9.6 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_NarindXXX_Map.utoc</code> (3.4 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RedGillCave_Map.ucas</code> (3.9 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RedGillCave_Map.utoc</code> (1.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RosulasXX_Map.ucas</code> (10.2 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_RosulasXX_Map.utoc</code> (3.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_ThunderingSte_Map.ucas</code> (9.0 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_ThunderingSte_Map.utoc</code> (3.9 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_VarastalXX_Map.ucas</code> (3.8 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_VarastalXX_Map.utoc</code> (1.7 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Yele_Map.ucas</code> (13.1 MiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/L_Yele_Map.utoc</code> (4.5 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/YeleriExterior_P.ucas</code> (112.8 KiB)</li>
+<li><code>OblivionRemastered/Content/Paks/~mods/YeleriExterior_P.utoc</code> (729 B)</li>
+</ul>
+
 <hr><h2 id="beta1.1">beta1.1</h2>
 <p>Download from <a href="https://github.com/devakm/OblivionRemastered_OOO/releases/tag/beta1.1" target="_blank" rel="noopener">GitHub</a></p>
 
@@ -68,7 +249,7 @@ RAX already corrected the level range of spawns <a href="#alpha93">since alpha93
 <h3>In detail</h3>
 
 <ul>
-<li><strong>Upgrading from an alpha:</strong> beta1 installs three pak sets, <code>OOO_Maps_P</code>, <code>OOO_Items_P</code> and <code>OOO_Creatures_P</code>, in place of the loose OOO paks (97 in alpha93). Delete the old paks first; an old map pak can win over the new one. The archive&#x27;s <code>old_pak_files.txt</code> lists every file to delete. In Mod Organizer 2, replace the old OOO mod instead of installing over it. An existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all. See <a href="install.html#upgrade-beta1">Upgrading from an alpha to beta1</a>.</li>
+<li><strong>Upgrading from an alpha:</strong> beta1 installs three pak sets, <code>OOO_Maps_P</code>, <code>OOO_Items_P</code> and <code>OOO_Creatures_P</code>, in place of the loose OOO paks (97 in alpha93). Delete the old paks first; an old map pak can win over the new one. The archive&#x27;s <code>old_pak_files.txt</code> lists every file to delete. In Mod Organizer 2, replace the old OOO mod instead of installing over it. An existing save still works, but start a new game to see every fix. A save records the outdoor world the first time the character leaves the starter dungeon. A save that did that with an OOO alpha installed keeps the old positions of moved camp and entrance objects. A save that never had an OOO alpha shows them all. See <a href="install.html#upgrade-beta1">Upgrading from an alpha</a>.</li>
 <li><strong>Still requires &quot;UE4SS new&quot;</strong> (v3.0.1-1164) for RAX, as alpha93 did.</li>
 <li><strong>New creature art</strong> for thirteen groups of OOO creatures that previously used vanilla art:
 <ul>
